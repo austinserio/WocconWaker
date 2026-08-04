@@ -10,6 +10,7 @@ from panel_api.services.pronunciation import (
 )
 from panel_api.services.pronunciation_audio import (
     is_speakable_pronunciation,
+    manifest_guides_for_labels,
     public_pronunciation_audio_url,
     resolve_pronunciation_with_audio,
 )
@@ -133,14 +134,32 @@ def _pronunciation_for_entry(
             raw_values.append(str(raw).strip())
 
     collect_raw(entry.get("pronunciation"))
-    eng = (entry.get("english") or "").lower()
-    if eng:
+    eng = (entry.get("english") or "").strip()
+    eng_l = eng.lower()
+    woccon = (entry.get("woccon") or "").strip()
+    woc_l = woccon.lower()
+
+    # Same English gloss on base rows (community guides often live there).
+    if eng_l:
         for row in lexicon:
             if not row.get("is_base_entry"):
                 continue
-            if (row.get("english") or "").lower() != eng:
+            if (row.get("english") or "").lower() != eng_l:
                 continue
             collect_raw(row.get("pronunciation"))
+
+    # Same Woccon form elsewhere in the lexicon (soft vs acorns share "roosomme").
+    if woc_l:
+        for row in lexicon:
+            if row is entry:
+                continue
+            if (row.get("woccon") or "").lower() != woc_l:
+                continue
+            collect_raw(row.get("pronunciation"))
+
+    # Pre-generated clips indexed by english gloss (preferred) then woccon.
+    for guide in manifest_guides_for_labels(woccon=woccon or None, english=eng or None):
+        collect_raw(guide)
 
     display_candidates: list[str] = []
     seen: set[str] = set()
@@ -154,6 +173,13 @@ def _pronunciation_for_entry(
         seen.add(key)
         display_candidates.append(guide)
 
+    # Prefer clip-backed guides that match this entry's english gloss first.
+    eng_clip_guides = {
+        g.casefold() for g in manifest_guides_for_labels(english=eng or None)
+    }
+    for guide in display_candidates:
+        if guide.casefold() in eng_clip_guides and resolve_pronunciation_with_audio(guide):
+            return guide
     for guide in display_candidates:
         if resolve_pronunciation_with_audio(guide):
             if re.fullmatch(r"[a-z][a-z-]*", guide, re.I):
