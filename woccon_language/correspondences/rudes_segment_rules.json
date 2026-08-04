@@ -52,7 +52,8 @@
       "grammar_lineage": "proto_catawban",
       "source": "Rudes Lawson no b/d in Woccon",
       "notes": "C b -> W p",
-      "provenance_text": "Lawson orthography: Woccon lacks b"
+      "provenance_text": "Lawson orthography: Woccon lacks b",
+      "scholar_pinned": true
     },
     {
       "id": "rudes_c_d_to_w_t_medial",
@@ -65,7 +66,8 @@
       "grammar_lineage": "proto_catawban",
       "source": "Rudes 2000; come along #8",
       "notes": "C medial d -> W t",
-      "provenance_text": "kuwade -> kú wate"
+      "provenance_text": "kuwade -> kú wate",
+      "scholar_pinned": true
     },
     {
       "id": "rudes_c_nasal_to_w_oral",
@@ -124,14 +126,14 @@
       "rule_kind": "sister_wc",
       "lhs": "í",
       "rhs": "i",
-      "environment": "word-initial",
+      "environment": "compound-first",
       "direction": "w_to_c",
       "correspondence_status": "established",
       "grammar_lineage": "proto_catawban",
       "source": "Boulder #5; íti trú",
-      "notes": "C word-initial i -> W í",
+      "notes": "C word-initial i -> W í on the first morpheme of a compound only; excludes simplex iktare (bread) and iták (wampum)",
       "provenance_text": "íti trú boulder cognate",
-      "example_cognate_ids": ["rudes2000_app1_005", "rudes2000_app1_037"]
+      "example_cognate_ids": ["rudes2000_app1_005"]
     },
     {
       "id": "rudes_c_r_to_w_r_medial",

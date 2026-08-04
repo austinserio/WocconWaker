@@ -1,0 +1,108 @@
+{
+  "source_path": "Articles/Woccon by Carter",
+  "source_url": "https://drive.google.com/file/d/1SHgTiE2opMYW0amfBBI5Fst1Zdmb7WeMPdWJ49n6YuY/view",
+  "content_language": "woccon",
+  "lexicon_entries": [],
+  "grammar_notes": [
+    {
+      "text": "Claim: The Woccon suffix -wa (or -a) functions as a modal suffix, likely indicating nominalization or a specific grammatical mood associated with natural phenomena or states. Evidence: The form 'Yawowa' (rain) is analyzed as containing this modal suffix, paralleling the structure of 'Wawawa' (snow). This suggests a derivational pattern where a root (e.g., *yaw- or *waw-) combines with the modal suffix -wa to form nouns for weather elements. Structure: Root + Modal Suffix (-wa). Use: To analyze or coin terms for natural elements or states that may derive from verbal or adjectival roots via modal nominalization. Caveats: The exact semantic scope of 'modal' in this context is not fully defined in the excerpt, but the parallel between 'rain' and 'snow' suggests a consistent morphological process for these specific lexical items.",
+      "source_page": 174,
+      "source_page_end": 174,
+      "source_excerpt": "(20) W Yup-se rum, Yawowa rain; C ya, yqhe, ye, yehiyq water. The Woccon form Yawowa rain parallels the form Wawawa snow and again contains the modal suffix.",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 6,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: The Woccon suffix -he (or -he/-au variants) functions as a plural marker or a marker for specific collective nouns, cognate with Catawba plural/collective markers. Evidence: Woccon 'Tauh-he' (dog) vs Catawba 'tasi' (dog); Woccon 'Yauh-he' (Indians) vs Catawba 'yq' (man/person) and 'yqye' (Indians). Structure: Stem + -he. Use: To form plurals or collective references for animate nouns. Caveats: The exact phonological realization may vary (e.g., -he vs -au), and the Catawba cognate for 'Indians' is 'yqye', suggesting a potential correspondence between Woccon -he and Catawba -ye or similar pluralizing morphology.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "(8) W Tauh-he dog; C tasi dog. ... (15) W Yauh-he Indians; C yq man, person, yqye Indians.",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: The suffix -mu is a locative case marker in Woccon, cognate with Catawba locative suffixes. Evidence: Woccon 'Yau' (fire) appears in Catawba as 'yamu' (in the fire). Structure: Stem + -mu. Use: To indicate location or 'in/at' a place or thing. Caveats: The text notes that 'yamu' appears to be a relic form in Catawba, with the usual root for fire being [ipi?]. The locative suffix [-mu] is attested in Catawba texts with other roots, confirming its grammatical function.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "(13) W Yau fire; C yamu in the fire. This appears to be a relic form in Catawba, the usual root for fire being [ipi?]. The locative suffix [-mu] appears in the texts with other roots.",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: The suffix -we (or cognate forms) is a modal suffix marking potential states or possibility. Evidence: Woccon 'Wawawa' (snow) is compared to Catawba 'wa?' (snow) and 'wa?wowe' (it may snow). Structure: Stem + -we. Use: To express potentiality, possibility, or future tense ('it may X'). Caveats: The text identifies the Woccon form as containing a suffix cognate to the Catawba [-we].",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "(19) W Wawawa snow, C wa?, wa?wo snow, wa?wowe it may snow. The Woccon word apparently contains a suffix cognate to the Catawba [-we], a modal suffix marking potential states.",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Proto-Catawban (Coastal Catawban) reconstructed the citation form of the number 'two' as incorporating the predicative suffix *-re. Evidence: Both attested Woccon and Catawba share this innovation, where the root for 'two' is combined with the predicative suffix [-re] in the citation form. Structure: Root (two) + Predicative Suffix *-re. Use: This indicates a shared morphological innovation distinguishing the Catawba-Woccon branch from other Siouan languages. Caveat: While the citation form includes the suffix, various compounds in Woccon show the root alone, suggesting the suffix may be omitted in certain syntactic environments or compound formations.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "For example, the citation form of the number two in both languages has incorporated the predicative suffix [-re], although various compounds in Woccon show the root alone.",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 16,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "CLAIM: Proto-Catawban (PC) possessed a root for 'ten' reconstructed as *pi or *wi, which served as the base for compound numerals (e.g., twenty). EVIDENCE: Woccon 'Winnop' (twenty) is analyzed as a compound of [pi ~ wi] (ten) and [nlp] (two). This root is cognate with Catawba [picano] (ten). The Woccon form 'Tonne hauk pea' (eleven) also contains this root in the element 'pea'. STRUCTURE: The numeral 'ten' functions as a stem in compounds. In 'Winnop', it combines with 'two'. In 'Tonne hauk pea', it appears as 'pea' following a plus marker. USE: This reconstruction allows for the analysis of higher numerals in Woccon and related languages by identifying the *pi/*wi stem. CAVEATS: The Lakhota form [wikcemna] contains [wi-], but the author notes this may not be cognate due to unusual sound correspondences. The Woccon form 'Soone noponne' (recorded as ten) is argued to be erroneous or unrelated, likely containing a root for 'one' instead.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "The Woccon Tonne hauk pea looks quite plausible as eleven in the light of the fact that the Catawba word for ten is [picano]. The Woccon form thus looks like Tonne one, hauk plus, and pea ten, where the latter root is cognate, in part, with the corresponding form in Catawba. Support for this latter possibility is seen in the Woccon form Winnop twenty, which can now be analyzed as a compound of [pi ~ wi] ten and [nlp] two. ... First, the root for ten is [pi ~ wi] and appears in Tonne hauk pea eleven and Winnop twenty.",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 13,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "CLAIM: Proto-Catawban (PC) possessed a connector or additive particle meaning 'plus' or 'and', reconstructed from Woccon 'hauk'. EVIDENCE: Woccon 'Tonne hauk pea' (eleven) is analyzed as 'Tonne' (one) + 'hauk' (plus) + 'pea' (ten). The author suggests 'hauk' is possibly cognate with Lakhota [akhe] (plus/and), which appears in Lakhota forms like [wikcemna akhe w,zi] (eleven). STRUCTURE: The additive particle is placed between the unit and the ten in the construction 'one plus ten'. USE: This particle is used to form numerals eleven through nineteen by connecting the unit to the base ten. CAVEATS: The author notes 'hauk' is 'possibly' cognate with Lakhota [akhe]. The Woccon form 'Soone noponne' is argued to be a misrecorded form for eleven using a different connector ('Soone' cognate with Lakhota [sapa] 'more than'), but 'hauk' is the primary additive identified for the 'ten plus one' structure.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "The Woccon form thus looks like Tonne one, hauk plus, and pea ten... First, the root for ten is [pi ~ wi] and appears in Tonne hauk pea eleven and Winnop twenty. ... Third, Lawson recorded two different forms for eleven: Tonne hauk pea, where hauk is possibly cognate with Lakhota [akhe]...",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 13,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Woccon [r] corresponds to Catawba [n] in cognate forms, suggesting a regular sound correspondence within the Catawban branch. Evidence: The text notes that 'Woccon [r] corresponds with Catawba [n] in other forms'. This is presented in the context of deriving Eastern Siouan forms from a Proto-Macro-Siouan root [*n(y)akw?], where the Woccon reflex involves [r] while the Catawba reflex involves [n]. Use: When reconstructing Proto-Catawban or analyzing cognates, treat Woccon [r] and Catawba [n] as potential reflexes of the same proto-segment. Caveats: The text implies this is a known correspondence ('as noted above') but does not provide specific word examples in this excerpt. The correspondence is distinct from the [k]/[m] correspondence discussed subsequently.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "A Proto-Macro-Siouan root [*n(y)akw?] is immediately suggested, from which both of the Eastern Siouan forms could be derived. Woccon [r] corresponds with Catawba [n] in other forms, as noted above.",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 20,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Woccon [k] corresponds to Catawba [m], likely as reflexes of an earlier labiovelar stop. Evidence: The text states 'The correspondence of Woccon [k] with Catawba [m] would not be unusual if both were reflexes of an earlier labiovelar stop.' This is discussed in the context of deriving forms from Proto-Macro-Siouan [*n(y)akw?]. Use: When analyzing cognates where Woccon has [k] and Catawba has [m], consider them derived from a proto-labiovelar stop. This helps in reconstructing Proto-Catawban phonology and identifying cognate sets. Caveats: The text presents this as a plausible phonological explanation ('would not be unusual') rather than a definitive rule, but it is the proposed mechanism for the observed correspondence.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "The correspondence of Woccon [k] with Catawba [m] would not be unusual if both were reflexes of an earlier labiovelar stop.",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 20,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "pronunciation_notes": [],
+  "cultural_notes": [],
+  "audit": {
+    "raw_lexicon_count": 0,
+    "kept_lexicon_count": 0,
+    "dropped_missing_fields": [],
+    "dropped_duplicates": [],
+    "dropped_non_dict": 0,
+    "kept_catawba_count": 0
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "source_path": "Articles/Rudes-UniversalversusParticular-1985.pdf",
+  "source_url": "https://drive.google.com/file/d/1lQ-qeuw991MC9MY9rOwxZx1mmryssq4V/view",
+  "content_language": "woccon",
+  "lexicon_entries": [],
+  "grammar_notes": [
+    {
+      "text": "CLAIM: The formation of numbers seven and eight in Woccon follows a pattern common to Siouan languages, where these numbers are derived from the roots for two and three respectively, often within a quinary or partial quinary system. EVIDENCE: The text cites Woccon forms Num-perre ('two'), Nupsau ('eight'), Nam-mee ('three'), and Nommis-sau ('seven'). It notes that while Carter (1980) suggested an 'apparent reversal' (where eight seems derived from two and seven from three, or vice versa depending on interpretation of the suffixes), this pattern of deriving 7 and 8 from 2 and 3 is a family-specific feature of Southeastern Siouan languages rather than just an areal one. STRUCTURE: The derivation involves combining the base numerals for 2 and 3 with a suffix (likely -sau, seen in Nupsau and Nommis-sau) to form 8 and 7. The text implies a standard Siouan pattern where 7 = 5+2 and 8 = 5+3, or similar quinary logic, though the specific Woccon attestation shows a potential anomaly or error in Lawson's recording regarding which base maps to which derived form. USE: When analyzing or reconstructing Woccon numerals, apply the Siouan comparative constraint that 7 and 8 are composite forms based on 2 and 3. CAVEATS: The text highlights that early recordings (Lawson, 1709) may contain errors. The 'reversal' noted by Carter might be a transcription error rather than a genuine historical restructuring. The presence of this system is identified as a family-specific feature of Siouan languages in the Southeast.",
+      "source_page": 567,
+      "source_page_end": 567,
+      "source_excerpt": "most of the native languages of the southeastern United States possessed quinary, or partial quinary, number systems. It is normally the case in such languages that the numbers for seven and eight are derived from the roots for two and three, respectively. Woccon also shows this pattern, but with an apparent reversal; Num-perre ‘two’, Nupsau ‘eight’, Nam-mee ‘three’, Nommis-sau ‘seven’. ... the presence of quinary or partial quinary number systems in the languages of the Southeast is less an areal than a family-specific feature of these languages.",
+      "grammar_lineage": "siouan_comparative",
+      "source_chunk_index": 1,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Woccon and Catawba exhibit a decimal number system, contrasting with the quinary systems found in Algonquian and Muskogean languages of the Southeast. Evidence: The text notes that while many Southeastern languages are quinary, Siouan languages like Catawba and Woccon are decimal. Specifically, Woccon forms for seven and eight are analyzed as additive formations based on roots for two and three (implied by the comparison to quinary patterns), whereas Catawba retains a distinct Proto-Siouan root for seven (*sakuwĩ > wasignúre) but shares an exact cognate for eight with Woccon (Catawba dâwasa). Structure: Woccon seven/eight are additive compounds (2+5 or 5+3 logic implied by the quinary comparison context, though the text argues against a simple quinary derivation for the whole family, it accepts the additive nature of the Woccon forms). Catawba eight is cognate with Woccon eight. Catawba seven is a separate lexical item from Proto-Siouan *sakuwĩ. Use: When reconstructing or analyzing Woccon numerals, assume a decimal base. The form for eight is cognate with Catawba dâwasa. The form for seven is likely an additive compound distinct from the Proto-Siouan *sakuwĩ reflex found in Catawba. Caveats: The text argues that assuming a common pre-Catawba-Woccon additive system for seven/eight that later diverged is unlikely; instead, it suggests Woccon's additive forms may be independent or that Catawba replaced its inherited additive form with the Proto-Siouan root. The exact Woccon forms for seven and eight are not explicitly spelled out in this excerpt, but their structural relationship to Catawba dâwasa (eight) and the Proto-Siouan *sakuwĩ (seven) is the key comparative data.",
+      "source_page": 1,
+      "source_page_end": 1,
+      "source_excerpt": "The remaining southeastern languages show, for the most part, decimal number systems. Included in this latter group is Catawba which, as amply demonstrated by Carter himself, is the language most closely related genetically to Woccon. An examination of Catawba number words reveals that there is an exact cognate for the Woccon word for eight, Catawba dâwasa. The Catawba word for seven, on the other hand, is distinct from that found in Woccon and derives instead from a Proto-Siouan root, *sakuwĩ, Catawba wasignúre.",
+      "grammar_lineage": "siouan_comparative",
+      "source_chunk_index": 2,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "CLAIM: In Siouan languages, including Woccon and Catawba, the numerals for 'seven', 'eight', and 'nine' often utilize subtractive formations rather than additive ones. Specifically, 'eight' is derived from the root for 'two' with the semantic value of '(ten) lacking two' or 'two away from (ten)'.\n\nEVIDENCE & STRUCTURE:\n- Woccon 'eight': Nupsau. Derived from the root for 'two'.\n- Catawba 'eight': dâwasa (also cited as dowësaré, dâwussa, dâwësa, lubbosa). Derived from the root for 'two'.\n- Comparative Siouan Context: This subtractive pattern is attested in Crow, Dakota, Hidatsa, Mandan, Winnebago, Catawba, and Woccon for numbers 7, 8, and/or 9.\n\nMORPHEME BREAKDOWN (Conceptual):\n- Root: *two*\n- Semantic Operation: Subtraction from 10 (10 - 2 = 8).\n- Note on Catawba Phonology: The Catawba form preserves a medial labial stop (from the 'two' root) which may be unlenited in older forms (lubbosa) vs lenited in others (dâwasa).\n\nUSE: When analyzing or reconstructing Siouan numerals, particularly for 7-9, look for roots corresponding to 1-3 combined with a subtractive semantic marker or construction, rather than simple addition. For Woccon 'eight', the form is directly linked to the 'two' root.\n\nCAVEATS: The author notes that while subtractive formations are infrequent globally, they are common in Siouan. The specific morphological realization of the 'subtraction' (e.g., specific affixes for 'lacking') is not detailed in this excerpt, but the semantic derivation is the key comparative pattern.",
+      "source_page": 568,
+      "source_page_end": 568,
+      "source_excerpt": "Given the existence of Catawba dâwasa ‘eight’ alongside Woccon Nupsau ‘eight’, and the fact that both appear to derive from the root of the word for two... the most logical explanation of their origin would be that they represent subtractive formations, and originally meant something like ‘(ten) lacking two’ or ‘two away from (ten)’. While infrequent in general among the languages of the world, subtractive formations are not at all uncommon in the Siouan languages. Zeyrek and Rankin (1982) note the existence of such constructions for one or more of the number words ‘seven’, ‘eight’, and ‘nine’ in Crow, Dakota, Hidatsa, Mandan, and Winnebago, as well as Catawba and Woccon.",
+      "grammar_lineage": "siouan_comparative",
+      "source_chunk_index": 3,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "CLAIM: The Siouan numeral for 'seven' involves a complex historical derivation from Proto-Siouan *sakup/wa, involving specific phonological reductions and potential affixation in Catawba/Woccon lineages. The form may involve a prefix and a modal suffix.\n\nEVIDENCE & STRUCTURE:\n- Proto-Siouan reconstruction: *sakup/wa (noted as potentially insufficient by the author due to Tutelo/Ofo data).\n- Proposed Pre-Catawba-Woccon form: *wa-sakuwĩ-re.\n- Catawba 'seven': wasignúre (Gatschet 1900).\n- Phonological Reduction Path: *wasakuwĩre > *wasakumĩre > *wasagmũre > wasignúre.\n- Unaffixed/Shortened Root: 'sig' (seen in yabsigré).\n\nMORPHEME BREAKDOWN (Catawba/Woccon Comparative):\n- Prefix: *wa- (proposed in pre-Catawba-Woccon stage).\n- Root: *sakuwĩ / sig (seven).\n- Suffix: -re (independent modal).\n- Example: yabsigré napéré ‘twice a week’.\n  - yab: ‘day’\n  - sig: ‘seven’ (shortened root)\n  - re: ‘independent modal’\n\nUSE: When analyzing Siouan 'seven', consider the root *sakuw/sig. In Catawba and potentially Woccon, this root may appear with a *wa- prefix and/or a -re modal suffix. The phonological evolution involves nasalization and consonant shifts (k > g > gn).\n\nCAVEATS: The author critiques the standard Proto-Siouan reconstruction *sakup/wa for failing to account for final nasals in Tutelo and Ofo. The specific Woccon form for 'seven' is not explicitly spelled out in this excerpt, but the Catawba derivation is presented as the comparative model for the Woccon/Catawban branch.",
+      "source_page": 568,
+      "source_page_end": 568,
+      "source_excerpt": "Zeyrek and Rankin (1982) reconstruct Proto-Siouan *sakup/wa ‘seven’. This reconstruction, however, fails to account for the final nasal consonant and vowel... For Catawba I propose that Proto-Siouan *sakuwĩ became pre-Catawba-Woccon *wa-sakuwĩ-re, which underwent phonological reduction... wasignúre... An unaffixed, and somewhat shortened form of the root for seven is perhaps to be seen in yabsigré napéré ‘twice a week’... where yabsigré may be analyzed as yab ‘day’ + sig ‘seven’ + re ‘independent modal’.",
+      "grammar_lineage": "siouan_comparative",
+      "source_chunk_index": 3,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "pronunciation_notes": [],
+  "cultural_notes": [],
+  "audit": {
+    "raw_lexicon_count": 0,
+    "kept_lexicon_count": 0,
+    "dropped_missing_fields": [],
+    "dropped_duplicates": [],
+    "dropped_non_dict": 0,
+    "kept_catawba_count": 0
+  }
+}

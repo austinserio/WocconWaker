@@ -1,14 +1,15 @@
 {
   "source_path": "Meeting Notes/Meeting Notes 10/19/2025",
   "source_url": "https://drive.google.com/file/d/1vfL6M0rQMiab8rrcOawgEEsRXe224sfsg4Lat8UpqrE/view",
+  "content_language": "woccon",
   "lexicon_entries": [
     {
       "woccon": "kill",
-      "english": "kettle",
+      "english": "Kettle",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": "Kettle= kill",
+      "source_page": 1,
+      "source_excerpt": "1. We continued through pronunciation of words 1. Kettle= kill",
       "source_chunk_index": 0,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
@@ -19,9 +20,9 @@
   "pronunciation_notes": [
     {
       "text": "Michelle needs to practice rolling her R’s. Though she did get it right once tonight.",
-      "source_page": null,
+      "source_page": 1,
       "source_page_end": null,
-      "source_excerpt": "Michelle needs to practice rolling her R’s Though she did get it right once tonight",
+      "source_excerpt": "2. Michelle needs to practice rolling her R’s 1. Though she did get it right once tonight 🙂",
       "source_chunk_index": 0,
       "_chunk_page_start": null,
       "_chunk_page_end": null
@@ -33,6 +34,7 @@
     "kept_lexicon_count": 1,
     "dropped_missing_fields": [],
     "dropped_duplicates": [],
-    "dropped_non_dict": 0
+    "dropped_non_dict": 0,
+    "kept_catawba_count": 0
   }
 }

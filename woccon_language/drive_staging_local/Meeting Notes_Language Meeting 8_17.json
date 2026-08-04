@@ -1,14 +1,15 @@
 {
   "source_path": "Meeting Notes/Language Meeting 8/17",
   "source_url": "https://drive.google.com/file/d/1ijdZUu28whU5w-IzaPUTCyx2hA1dBmnaLqRiJWsTGUY/view",
+  "content_language": "woccon",
   "lexicon_entries": [
     {
       "woccon": "yecauau",
-      "english": "wife",
+      "english": "Wife",
       "pos": "noun",
       "pronunciation": null,
       "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "Wife= yecauau",
       "source_chunk_index": 0,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
@@ -16,11 +17,11 @@
     },
     {
       "woccon": "yicau",
-      "english": "old woman",
+      "english": "Old Woman",
       "pos": "noun",
       "pronunciation": null,
       "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "Old Woman= yicau",
       "source_chunk_index": 0,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
@@ -29,27 +30,27 @@
   ],
   "grammar_notes": [
     {
-      "text": "Reduplication in Woccon, as in other Siouan languages, can indicate emphasis or plurality. This pattern is attested and may be applied to coin new forms.",
+      "text": "The prefix 'he=' is not animistic. This distinguishes it from animacy markers found in other Siouan languages, indicating that this specific morpheme does not mark the noun as animate or inanimate.",
       "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "Reduplication happens often in Siouan languages. Indicates emphasis or plurality.",
-      "grammar_lineage": "siouan_comparative",
-      "source_chunk_index": 0,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "The use of 'ye' and 'yi' followed by reduplication could indicate an idiolectual difference or dialectal variation.",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "If you find ones with ye and yi and then reduplication could be an indicator of something.",
+      "source_excerpt": "-he= is not animistic",
       "grammar_lineage": "woccon_attested",
       "source_chunk_index": 0,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "Gender in Woccon is not marked on nouns but rather indicated by the verb, reflecting who (man or woman) is speaking.",
+      "text": "Reduplication is a frequent morphological process in Siouan languages, including Woccon. It serves to indicate emphasis or plurality. The text notes that forms involving 'ye' and 'yi' combined with reduplication may indicate specific semantic nuances, potentially reflecting idiolectal differences or dialectal variation.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Reduplication happens often in Siouan languages. Indicates emphasis or plurality. If you find ones with ye and yi and then reduplication could be an indicator of something. Could be an idiolectual difference, or dialect…",
+      "grammar_lineage": "siouan_comparative",
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Gender marking in Siouan languages is based on the speaker's gender, not the gender of the noun. The verb morphology changes to reflect whether the speaker is male or female. This is a speaker-oriented gender system rather than a noun-class system.",
       "source_page": null,
       "source_page_end": null,
       "source_excerpt": "Gendered Siouan- based on who is the speaker. It is not the noun, but the verb that shows the gender of the man or woman speaking.",
@@ -62,10 +63,10 @@
   "pronunciation_notes": [],
   "cultural_notes": [
     {
-      "text": "The article 'Who Were the Waccamaw/Wachesaw?' was found to be biased and problematic. It is neither linguistically based nor historically accurate.",
+      "text": "The article 'Who Were the Waccamaw/Wachesaw?' was reviewed by the committee and deemed biased, problematic, and lacking linguistic or historical basis. Cheryl Cail shared a list of various historical spellings of 'Waccamaw' to address orthographic variations.",
       "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "Biased, problematic. Not linguistically based, or historically.",
+      "source_excerpt": "Went over the article of “Who Were the Waccamaw/Wachesaw?” Biased, problematic. Not linguistically based, or historically. Cheryl shared list of various spellings of “Waccamaw”",
       "source_chunk_index": 0,
       "_chunk_page_start": null,
       "_chunk_page_end": null
@@ -76,6 +77,7 @@
     "kept_lexicon_count": 2,
     "dropped_missing_fields": [],
     "dropped_duplicates": [],
-    "dropped_non_dict": 0
+    "dropped_non_dict": 0,
+    "kept_catawba_count": 0
   }
 }

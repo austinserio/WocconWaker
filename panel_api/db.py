@@ -96,13 +96,17 @@ class SourceDocument(Base):
     extraction_focus: Mapped[str] = mapped_column(String(32), default="general")
     grammar_lineage: Mapped[str | None] = mapped_column(String(32), nullable=True)
     content_hash: Mapped[str | None] = mapped_column(String(64), nullable=True, index=True)
-    # woccon | catawba | context. Only Woccon documents may produce Woccon lexicon rows;
-    # Catawba sources are comparative evidence and must never enter the lexicon.
+    # woccon | catawba | context. Only Woccon documents may produce Woccon pending rows
+    # (PendingLexicon, PendingRule). Catawba sources are comparative evidence and stay in
+    # catawba_staging / pending_catawba_lexicon; their grammar notes remain in staging JSON.
     content_language: Mapped[str] = mapped_column(String(16), default="woccon")
+    # Relative repo path to drive_staging / catawba_staging JSON (e.g. woccon_language/catawba_staging/…)
+    staging_path: Mapped[str | None] = mapped_column(String(1024), nullable=True, index=True)
 
     uploader: Mapped["User | None"] = relationship("User")
     pending_lexicon: Mapped[list["PendingLexicon"]] = relationship(back_populates="source_document")
     pending_rules: Mapped[list["PendingRule"]] = relationship(back_populates="source_document")
+    pending_catawba: Mapped[list["PendingCatawbaLexicon"]] = relationship(back_populates="source_document")
 
 
 class PendingLexicon(Base):
@@ -136,6 +140,32 @@ class PendingLexicon(Base):
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=_utcnow)
 
     source_document: Mapped["SourceDocument | None"] = relationship(back_populates="pending_lexicon")
+
+
+class PendingCatawbaLexicon(Base):
+    """Catawba comparative lexicon awaiting human review — never merged into Woccon lexicon."""
+
+    __tablename__ = "pending_catawba_lexicon"
+
+    id: Mapped[str] = mapped_column(String(36), primary_key=True, default=_new_id)
+    source_document_id: Mapped[str | None] = mapped_column(
+        String(36), ForeignKey("source_documents.id"), nullable=True, index=True
+    )
+    catawba: Mapped[str] = mapped_column(String(512))
+    english: Mapped[str] = mapped_column(String(1024))
+    pos: Mapped[str] = mapped_column(String(64), default="unknown")
+    woccon_cited: Mapped[str | None] = mapped_column(String(512), nullable=True)
+    source_url: Mapped[str | None] = mapped_column(String(1024), nullable=True)
+    status: Mapped[str] = mapped_column(String(32), default="pending")
+    reviewer_notes: Mapped[str | None] = mapped_column(Text, nullable=True)
+    source_page: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    source_page_end: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    source_excerpt: Mapped[str | None] = mapped_column(Text, nullable=True)
+    source_chunk_index: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    provenance_status: Mapped[str | None] = mapped_column(String(16), nullable=True)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=_utcnow)
+
+    source_document: Mapped["SourceDocument | None"] = relationship(back_populates="pending_catawba")
 
 
 class PendingRule(Base):
@@ -601,6 +631,43 @@ def _ensure_comparative_tables() -> None:
     )
 
 
+def _ensure_content_language_column() -> None:
+    """Add content_language to source_documents (migration 010)."""
+    from sqlalchemy import inspect, text
+
+    engine = get_engine()
+    insp = inspect(engine)
+    with engine.connect() as conn:
+        if "source_documents" not in insp.get_table_names():
+            return
+        existing = {c["name"] for c in insp.get_columns("source_documents")}
+        if "content_language" not in existing:
+            conn.execute(
+                text("ALTER TABLE source_documents ADD COLUMN content_language VARCHAR(16) DEFAULT 'woccon'")
+            )
+        conn.commit()
+
+
+def _ensure_staging_path_column() -> None:
+    """Add staging_path to source_documents."""
+    from sqlalchemy import inspect, text
+
+    engine = get_engine()
+    insp = inspect(engine)
+    with engine.connect() as conn:
+        if "source_documents" not in insp.get_table_names():
+            return
+        existing = {c["name"] for c in insp.get_columns("source_documents")}
+        if "staging_path" not in existing:
+            conn.execute(text("ALTER TABLE source_documents ADD COLUMN staging_path VARCHAR(1024)"))
+        conn.commit()
+
+
+def _ensure_pending_catawba_table() -> None:
+    """Create pending_catawba_lexicon on existing DBs."""
+    Base.metadata.create_all(bind=get_engine(), tables=[PendingCatawbaLexicon.__table__])
+
+
 def init_db() -> None:
     """Create tables if missing."""
     settings = get_settings()
@@ -622,6 +689,9 @@ def init_db() -> None:
     _ensure_rule_kind_columns()
     _ensure_users_auth_schema()
     _ensure_comparative_tables()
+    _ensure_content_language_column()
+    _ensure_staging_path_column()
+    _ensure_pending_catawba_table()
 
 
 def get_db():

@@ -77,6 +77,7 @@ def validate_set(row: Dict[str, Any], index: int) -> List[str]:
         "rudes_appendix",
         "rudes_item",
         "carter_set_ids",
+        "carter_catawba_forms",
         "notes",
         "citation_short",
         "source_path",

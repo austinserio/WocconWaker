@@ -39,6 +39,15 @@ def repair_ocr(s: Optional[str]) -> str:
     return out.strip()
 
 
+def strip_parenthetical_for_scoring(s: Optional[str]) -> str:
+    """Remove optional parenthetical segments before holdout segment compare."""
+    if not s:
+        return ""
+    text = repair_ocr(s)
+    text = re.sub(r"\([^)]*\)", "", text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
 def normalize_for_scoring(s: Optional[str]) -> str:
     """Fold diacritics and punctuation for lenient comparison."""
     if not s:

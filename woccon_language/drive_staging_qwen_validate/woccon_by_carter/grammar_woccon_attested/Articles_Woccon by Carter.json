@@ -1,0 +1,108 @@
+{
+  "source_path": "Articles/Woccon by Carter",
+  "source_url": "https://drive.google.com/file/d/1SHgTiE2opMYW0amfBBI5Fst1Zdmb7WeMPdWJ49n6YuY/view",
+  "content_language": "woccon",
+  "lexicon_entries": [],
+  "grammar_notes": [
+    {
+      "text": "Claim: Woccon utilizes a modal suffix, evidenced by its presence in nominal forms for natural phenomena. Evidence: The form 'Yawowa' (rain) parallels 'Wawawa' (snow). Both forms contain this modal suffix. Structure: Root + Modal Suffix. Use: This suffix appears to mark specific semantic categories, possibly related to weather or natural states, distinguishing these nouns from other lexical items. Caveats: The exact phonological shape of the suffix is not explicitly isolated in the text, but its presence is noted as a parallel feature between 'Yawowa' and 'Wawawa'.",
+      "source_page": 174,
+      "source_page_end": 174,
+      "source_excerpt": "(20) W Yup-se rum, Yawowa rain; C ya, yqhe, ye, yehiyq water. The Woccon form Yawowa rain parallels the form Wawawa snow and again contains the modal suffix.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 6,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Woccon uses the suffix [-he] to mark plurality or collective reference for animate nouns (specifically 'dog' and 'Indians'). Evidence: The text provides the Woccon form 'Tauh-he' for 'dog' (singular root 'Tauh') and 'Yauh-he' for 'Indians' (singular root 'Yauh', meaning 'man/person'). Structure: Root + [-he]. Use: Attach [-he] to animate noun stems to indicate plural or collective groups. Caveats: The text notes that Catawba uses different strategies (e.g., 'tasi' for dog, 'yqye' for Indians), suggesting this specific [-he] pluralizer is a Woccon-specific retention or innovation distinct from modern Catawba patterns.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "(8) W Tauh-he dog; C tasi dog. ... (15) W Yauh-he Indians; C yq man, person, yqye Indians.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Woccon uses the suffix [-au] to mark the first-person singular subject ('I') in verbal or stative constructions. Evidence: The text lists 'Aucummato' as 'I remember it' and 'Reheshiwau' as 'Afraid' (implied 'I am afraid' or stative 'afraid' with 1sg marking). Additionally, 'Yicauau' is listed as 'wife', derived from 'Yicau' (old woman/wife), suggesting [-au] may also serve as a nominalizer or specific relational marker, but the verbal example 'Aucummato' strongly supports a 1sg agentive role. Structure: Stem + [-au]. Use: Append [-au] to verb stems to indicate the speaker is the subject/agent. Caveats: The text notes final letters are often ambiguous ('filled'), so [-au] might be [-a] or [-o], but [-au] is the reconstructed form given. Compare with Catawba which may use different pronominal markers.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Reheshiwau Reheshiwan Afraid ... Aucummato Aucummate I remember it ... * The final letters of these forms are almost completely \"filled,\" so that it is not clear whether e or o was intended.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Woccon uses a modal suffix [-we] (cognate with Catawba) to mark potential states or possibility. Evidence: The text cites 'Wawawa' for 'snow' and notes it contains a suffix cognate to Catawba [-we], seen in 'wa?wowe' ('it may snow'). Structure: Root + [-we]. Use: Attach [-we] to nominal or verbal roots to indicate potentiality, possibility, or a state that may occur. Caveats: This is identified as a relic or shared feature with Catawba. The Woccon form 'Wawawa' is analyzed as containing this suffix, implying the root for snow is 'Wawa' or similar.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "(19) W Wawawa snow, C wa?, wa?wo snow, wa?wowe it may snow. The Woccon word apparently contains a suffix cognate to the Catawba [-we], a modal suffix marking potential states.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Woccon exhibits a quinary (base-5) number system structure where numbers seven and eight are derived from the roots for three and two, respectively, consistent with broader Southeastern Siouan patterns, though the specific attested forms show an apparent reversal or transcription error.\n\nEvidence: The text cites attested Woccon forms: 'Num-perre' (two), 'Nupsau' (eight), 'Nam-mee' (three), and 'Nommis-sau' (seven).\n\nStructure: In typical quinary systems of this region, 7 is derived from 3 (e.g., 5+2 or similar logic depending on specific dialect) and 8 from 2. The text notes that Woccon 'shows this pattern, but with an apparent reversal': Nupsau is glossed as eight (derived from the root for two, Num-perre) and Nommis-sau is glossed as seven (derived from the root for three, Nam-mee). \n\nUse: When analyzing or coining new numerical forms, one should expect derivational morphology linking higher numbers to lower roots (2 and 3). However, caution is required: the author suggests the 'reversal' (8 from 2, 7 from 3) may be a transcription error by Lawson, who may have transposed the glosses for seven and eight. If the error hypothesis is accepted, the standard pattern (7 from 2, 8 from 3) might be the intended underlying structure, or vice versa. The presence of the suffix '-sau' in Nupsau and Nommis-sau suggests a derivational marker for these composite numbers.\n\nCaveats: The author explicitly states that whether this 'confusion' represents historical restructuring or a misunderstanding by Lawson is an 'open question.' Therefore, the mapping of 'Nupsau' to 8 and 'Nommis-sau' to 7 is attested but potentially erroneous in the source record. Revitalization efforts should treat the derivational relationship (composite numbers built from 2 and 3) as robust, but the specific assignment of which root maps to 7 vs 8 as uncertain.",
+      "source_page": 178,
+      "source_page_end": 178,
+      "source_excerpt": "Most of the native languages of the southeastern United States possessed quinary, or partial quinary, number systems.19 It is normally the case in such languages that the numbers for seven and eight are derived from the roots for two and three, respectively. Woccon also shows this pattern, but with an apparent reversal: Num-perre two, Nupsau eight, Nam-mee three, Nommis-sau seven. While it might be the case that this reversal represents a genuine historical restructuring of the number system, a simpler explanation is that this situation represents an error by Lawson, who could easily have transposed the numbers for seven and eight.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 12,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Woccon exhibits a morphological innovation where the citation form of the numeral 'two' incorporates the predicative suffix [-re]. Evidence: The text states that 'the citation form of the number two in both languages [Woccon and Catawba] has incorporated the predicative suffix [-re]'. Structure: Numeral Root + [-re] (predicative suffix). Use: This form is used as the standard citation form for the number two. Caveats: While the citation form includes the suffix, the text notes that 'various compounds in Woccon show the root alone', indicating that the bare root is still active in compounding contexts. This pattern is a shared innovation with Catawba, distinguishing it from other Siouan languages.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "For example, the citation form of the number two in both languages has incorporated the predicative suffix [-re], although various compounds in Woccon show the root alone.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 16,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "CLAIM: Woccon forms the numeral 'eleven' using a compound structure consisting of the root for 'one', a connector meaning 'plus', and the root for 'ten'.\n\nEVIDENCE & STRUCTURE:\nThe attested Woccon form for eleven is 'Tonne hauk pea'.\nMorpheme breakdown:\n- Tonne: 'one' (Woccon root for 1)\n- hauk: 'plus' (connector; cognate with Lakhota [akhe] and Tutelo [ake-])\n- pea: 'ten' (Woccon root for 10; cognate with Catawba [picano] and proto-form *[pi ~ wi])\n\nUSE: This pattern follows the general Siouan strategy of 'ten plus one', but specifically utilizes the Woccon connector 'hauk' and the specific Woccon root 'pea' for ten. The root 'pea' is also found in the attested form for twenty, 'Winnop' (analyzed as [pi ~ wi] 'ten' + [nlp] 'two'), confirming 'pea/pi/wi' as the Woccon stem for ten in higher numerals.\n\nCAVEATS: The text notes that Lawson recorded another form, 'Soone noponne', which was initially thought to be ten but is hypothesized to be a recording error or a different construction involving 'Soone' (cognate with Lakhota [sapa] 'more than') and 'noponne' (another root for 'one'). However, 'Tonne hauk pea' is the primary attested form for eleven demonstrating the 'plus' connector.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Lawson's Woccon forms are as follows: Tonne one... Soone noponne ten, Tonne hauk pea eleven... The Woccon Tonne hauk pea looks quite plausible as eleven... where the latter root is cognate, in part, with the corresponding form in Catawba... First, the root for ten is [pi ~ wi] and appears in Tonne hauk pea eleven... Second, Woccon had two roots for one, Tonne and noponne. Third, Lawson recorded two different forms for eleven: Tonne hauk pea, where hauk is possibly cognate with Lakhota [akhe]...",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 13,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "CLAIM: Woccon forms the numeral 'twenty' as a compound of the root for 'ten' and the root for 'two'.\n\nEVIDENCE & STRUCTURE:\nThe attested Woccon form for twenty is 'Winnop'.\nMorpheme breakdown:\n- Win-: 'ten' (variant of [pi ~ wi], cognate with Catawba [picano])\n- -nop: 'two' (cognate with Lakhota [nipa] and proto-Siouan *[nlp])\n\nUSE: This confirms that the root for ten in Woccon is *[pi ~ wi] (appearing as 'pea' in 'Tonne hauk pea' and 'Win-' in 'Winnop'). The form demonstrates a multiplicative or additive compounding strategy typical of Siouan languages for higher numerals.\n\nCAVEATS: The text contrasts this with the form 'Soone noponne', which was recorded as 'ten' but is argued to be unrelated to the 'ten' root [pi ~ wi]. 'Winnop' is the key evidence for the 'ten' root in Woccon.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Support for this latter possibility is seen in the Woccon form Winnop twenty, which can now be analyzed as a compound of [pi ~ wi] ten and [nlp] two. The Woccon Soone noponne ten shows no relationship to this form... First, the root for ten is [pi ~ wi] and appears in Tonne hauk pea eleven and Winnop twenty.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 13,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "CLAIM: Woccon possesses a distinct root for 'more than' (used in numeral constructions), cognate with Lakhota [sapa].\n\nEVIDENCE & STRUCTURE:\nThe attested Woccon form is 'Soone'.\nMorpheme breakdown:\n- Soone: 'more than' (cognate with Lakhota [sapa] and proto-Siouan *[sapa])\n\nUSE: The text hypothesizes that 'Soone' was used in numeral constructions, potentially explaining the form 'Soone noponne' (initially recorded as 'ten', but argued to be a misrecorded 'eleven' or similar construction involving 'more than' + 'one'). This distinguishes it from the 'plus' connector 'hauk'.\n\nCAVEATS: The text states 'Lawson recorded no word for twelve, the form Sonne nomme meaning thirteen.' It suggests 'Soone' is cognate with Lakhota [sapa] 'more than'. The exact syntactic role of 'Soone' in Woccon numerals is reconstructed based on comparative evidence and the hypothesis that Lawson's recordings contained errors regarding higher numerals.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Examination of another Lakhota pattern... [sam] is a regular contraction of [sapa] more than... Third, Lawson recorded two different forms for eleven: Tonne hauk pea... and Sonne noponne, where Sonne is possibly cognate with Lakhota [sapa]. Fourth, Lawson recorded no word for twelve, the form Sonne nomme meaning thirteen... More than: W Soone; L sqpa.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 13,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "pronunciation_notes": [],
+  "cultural_notes": [],
+  "audit": {
+    "raw_lexicon_count": 0,
+    "kept_lexicon_count": 0,
+    "dropped_missing_fields": [],
+    "dropped_duplicates": [],
+    "dropped_non_dict": 0,
+    "kept_catawba_count": 0
+  }
+}

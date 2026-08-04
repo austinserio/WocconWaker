@@ -1,0 +1,261 @@
+{
+  "source_path": "Catawba Language/Grimm-ComparisonCatawbaBiloxi-1987.pdf",
+  "source_url": null,
+  "content_language": "catawba",
+  "lexicon_entries": [],
+  "grammar_notes": [],
+  "pronunciation_notes": [
+    {
+      "text": "The system of phonemes used is in general agreement with that of Taylor (1976) and other Siouan linguists. Two differences are to be noted with regard to Taylor's system: x is used for his hʰ and pᶜ for his ph.",
+      "source_page": 176,
+      "source_page_end": null,
+      "source_excerpt": "The system of phonemes used is in general agreement with that of Taylor (1976) and other Siouan linguists. Two differences are to be noted with regard to Taylor's system: x is used for his hʰ and pᶜ f",
+      "source_chunk_index": 1,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "cultural_notes": [],
+  "catawba_entries": [
+    {
+      "catawba": "yači",
+      "english": "ashes",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 177,
+      "source_excerpt": "ashes yači ayusi wrašuṭe* čaxota*"
+    },
+    {
+      "catawba": "pą",
+      "english": "belly",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 177,
+      "source_excerpt": "belly pą ayixi* tepar ikpi*"
+    },
+    {
+      "catawba": "kučin",
+      "english": "bird",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 177,
+      "source_excerpt": "bird kučin kudeska wąrek* zitkadaą*"
+    },
+    {
+      "catawba": "it",
+      "english": "blood",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 177,
+      "source_excerpt": "blood it hai ire we*"
+    },
+    {
+      "catawba": "pu",
+      "english": "blow",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": 177,
+      "source_excerpt": "blow pu puhe puxąh poąą"
+    },
+    {
+      "catawba": "čihi",
+      "english": "cold",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": 177,
+      "source_excerpt": "cold čihi snihi srih sni"
+    },
+    {
+      "catawba": "hu?",
+      "english": "come",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": 177,
+      "source_excerpt": "come hu? hu hur u"
+    },
+    {
+      "catawba": "ką?",
+      "english": "cut",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": 177,
+      "source_excerpt": "cut ką? ksa traš* ksa"
+    },
+    {
+      "catawba": "yap",
+      "english": "day",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 177,
+      "source_excerpt": "day yap napi hąp ape"
+    },
+    {
+      "catawba": "manu",
+      "english": "earth",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 177,
+      "source_excerpt": "earth manu ma wą?ąk maka"
+    },
+    {
+      "catawba": "wotkanoh",
+      "english": "egg",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 177,
+      "source_excerpt": "egg wotkanoh¹ įti* wąriąka* witka"
+    },
+    {
+      "catawba": "įmpi?",
+      "english": "fire",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 177,
+      "source_excerpt": "fire įmpi? peti wra* peta"
+    },
+    {
+      "catawba": "ku",
+      "english": "give",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": 177,
+      "source_excerpt": "give ku ku kur k?u"
+    },
+    {
+      "catawba": "si",
+      "english": "hair",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 177,
+      "source_excerpt": "hair si hį hį hį"
+    },
+    {
+      "catawba": "dura?",
+      "english": "hold",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": 177,
+      "source_excerpt": "hold dura? dusi še* yuza"
+    },
+    {
+      "catawba": "mą?",
+      "english": "in",
+      "pos": "preposition",
+      "woccon_cited": null,
+      "source_page": 177,
+      "source_excerpt": "in mą? itka* rok* mahen"
+    },
+    {
+      "catawba": "kaha?",
+      "english": "laugh",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": 177,
+      "source_excerpt": "laugh kaha? haxahe ikxąh ixa"
+    },
+    {
+      "catawba": "yapʃha",
+      "english": "leaf",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 177,
+      "source_excerpt": "leaf yapʃha hapi ape ape"
+    },
+    {
+      "catawba": "pi",
+      "english": "liver",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 177,
+      "source_excerpt": "liver pi pi pi?r pi"
+    },
+    {
+      "catawba": "yẹ",
+      "english": "man",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 177,
+      "source_excerpt": "man yẹ aya ruwąk* wičaąsta*"
+    },
+    {
+      "catawba": "pįsu?",
+      "english": "nose",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 177,
+      "source_excerpt": "nose pįsu? pčọ paxu pasu"
+    },
+    {
+      "catawba": "sẹką",
+      "english": "red",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": 177,
+      "source_excerpt": "red sẹką čti* sE ša"
+    },
+    {
+      "catawba": "ču",
+      "english": "seed",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 177,
+      "source_excerpt": "seed ču su oro* su"
+    },
+    {
+      "catawba": "wahpeeh",
+      "english": "sky",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 177,
+      "source_excerpt": "sky wahpeeh² nači* ha?akita* maxpiya"
+    },
+    {
+      "catawba": "wa?",
+      "english": "snow",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 177,
+      "source_excerpt": "snow wa? wahu wa wa"
+    },
+    {
+      "catawba": "heya",
+      "english": "that",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": 177,
+      "source_excerpt": "that heya he qt* he"
+    },
+    {
+      "catawba": "yi",
+      "english": "thou",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": 177,
+      "source_excerpt": "thou yi ayindi* ni niye"
+    },
+    {
+      "catawba": "naməne",
+      "english": "three",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": 177,
+      "source_excerpt": "three naməne Dani rąwri yamni"
+    },
+    {
+      "catawba": "nąpre",
+      "english": "two",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": 177,
+      "source_excerpt": "two nąpre nọpa rupa nọpa"
+    }
+  ],
+  "audit": {
+    "raw_lexicon_count": 0,
+    "kept_lexicon_count": 0,
+    "dropped_missing_fields": [],
+    "dropped_duplicates": [],
+    "dropped_non_dict": 0,
+    "kept_catawba_count": 29
+  }
+}

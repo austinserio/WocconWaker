@@ -53,8 +53,12 @@ def load_staging_files(staging_dir: str) -> List[Dict[str, Any]]:
             language = data.get("content_language") or classify_path(data.get("source_path"))
             if not allows_woccon_lexicon(language):
                 log.warning(
-                    "Refusing %s: content_language=%s is not Woccon (%d lexicon_entries skipped)",
-                    p.name, language, len(data.get("lexicon_entries") or []),
+                    "Refusing %s: content_language=%s is not Woccon "
+                    "(%d lexicon_entries, %d grammar_notes skipped)",
+                    p.name,
+                    language,
+                    len(data.get("lexicon_entries") or []),
+                    len(data.get("grammar_notes") or []),
                 )
                 continue
             files_data.append(data)
@@ -101,7 +105,11 @@ def build_community_lexicon(files_data: List[Dict[str, Any]]) -> List[Dict[str, 
 
 
 def build_community_notes(files_data: List[Dict[str, Any]]) -> Dict[str, List[Dict[str, str]]]:
-    """Build grammar_notes, pronunciation_notes, cultural_notes each as list of { text, source_url }."""
+    """Build grammar_notes, pronunciation_notes, cultural_notes each as list of { text, source_url }.
+
+    Callers must pass only Woccon staging files (see load_staging_files); Catawba grammar notes
+    stay in catawba_staging JSON and never reach rules_unified.json.
+    """
     grammar: List[Dict[str, str]] = []
     pronunciation: List[Dict[str, str]] = []
     cultural: List[Dict[str, str]] = []

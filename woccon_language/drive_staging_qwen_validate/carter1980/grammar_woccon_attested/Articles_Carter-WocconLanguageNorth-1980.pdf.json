@@ -1,0 +1,108 @@
+{
+  "source_path": "Articles/Carter-WocconLanguageNorth-1980.pdf",
+  "source_url": "https://drive.google.com/file/d/1QieCrXYLhuui2BpCyOzURsSllS28d3zV/view",
+  "content_language": "woccon",
+  "lexicon_entries": [],
+  "grammar_notes": [
+    {
+      "text": "Claim: Woccon utilizes infixation for the first-person active agent marker, distinct from simple prefixation or suffixation seen in some related languages. Evidence: The text cites the form [chewathi] meaning 'I built' as the primary example. Structure: The first-person active agent marker is inserted within the stem. In the example [chewathi], the marker is infixated into the root (likely related to the Lakhota stem for 'build'). Use: This rule allows for the identification of first-person active subjects in Woccon verbs. Caveats: The text notes that this is the 'only obvious' instance of this specific infixation pattern provided in the source. It also mentions that the Lakhota stem is an old compound, suggesting the Woccon form may preserve archaic morphological structures. The exact segmentation of the infix within [chewathi] is not fully detailed beyond its presence, so caution is advised when applying this to new stems without further attested examples.",
+      "source_page": 177,
+      "source_page_end": 177,
+      "source_excerpt": "infixation of the first-person active agent marker in [chewathi] I built being the only obvious... shows that this Lakhota stem is an old compound.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 15,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Woccon utilizes a modal suffix cognate with Catawba [-we] to mark potential states or weather phenomena. Evidence: The form Woccon 'Wawawa' (snow) is analyzed as containing this suffix, paralleling Catawba 'wa?wo' or 'wa?wowe' (it may snow). Similarly, 'Yawowa' (rain) contains the same modal suffix, paralleling the structure of 'Wawawa'. Morpheme Breakdown: Wawawa = wa- (snow root) + -wa (modal suffix); Yawowa = ya- (water/rain root) + -wa (modal suffix). Use: This suffix indicates potentiality or atmospheric conditions. Caveat: The author notes that the Woccon form 'Wawawa' apparently contains a suffix cognate to the Catawba [-we].",
+      "source_page": 173,
+      "source_page_end": 173,
+      "source_excerpt": "(19) W Wawawa snow, C wa?, wa?wo msn oiwn, wa?wowe it may snow. The Woccon form apparently contains a suffix cognate to the Catawba [-we], a modal suffix marking potential states. (20) ... The Woccon form Yawowa rain parallels the form Wawawa snow and again contains the modal suffix.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Woccon employs a locative suffix [-mu] to indicate location 'in' or 'at' a specific entity, particularly with fire. Evidence: The Woccon form 'Yau' means 'fire', while 'Yau-mu' means 'in the fire'. Morpheme Breakdown: Yau (fire) + -mu (locative suffix). Use: Attaching [-mu] to a noun root creates a locative phrase. Caveat: The author notes that this locative suffix appears in the texts with other roots, suggesting it is a productive grammatical marker in Woccon, distinct from the Catawba root for fire [ipi?].",
+      "source_page": 173,
+      "source_page_end": 173,
+      "source_excerpt": "(13) W Yau fire; C yamu in the fire. This appears to be a relic for Catawba, the usual root for fire b weionrdg apparently contains a suffix cognate to the Catawba [-we]... The locative suffix [-mu] appear st oin the texts with other roots.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Woccon exhibits a quinary (base-5) number system where the numerals for seven and eight are derived from the roots for two and three, respectively, but with an apparent reversal compared to typical southeastern United States patterns.\n\nAttested Woccon Forms:\n- Nupsau: eight\n- Nommis-sau: seven\n- Num-perre: two\n- Nam-mee: three\n\nStructure & Combinatorics:\nIn typical quinary systems in the region, 7 is derived from 'two' (5+2) and 8 from 'three' (5+3). Woccon shows a reversal:\n- 'Eight' (Nupsau) appears derived from the root for 'two' (Num-perre).\n- 'Seven' (Nommis-sau) appears derived from the root for 'three' (Nam-mee).\n\nUse: This pattern allows for the reconstruction of higher numbers based on the base-5 logic, though the specific derivation logic (reversal) must be applied carefully. The suffix '-sau' appears in both seven and eight, potentially marking the 'over-five' or quinary addition, though the text does not explicitly isolate the morpheme. The root for 'two' is Num-perre, and for 'three' is Nam-mee.\n\nCaveats: The author notes that while this might represent a genuine historical restructuring, a simpler explanation might exist. The derivation is described as an 'apparent reversal'. The text does not provide the form for 'five' or 'six' to fully confirm the morphological template, but the relationship between 2/3 and 7/8 is the key attested pattern.",
+      "source_page": 1,
+      "source_page_end": 1,
+      "source_excerpt": "Woccon also shows this pattern, but with an apparent reversal: Num-perre two, Nupsau eight, Nam-mee three, Nommis-sau seven. While it might be the case that this reversal represents a genuine historical restructuring of the number system, a simpler explanation is...",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 16,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Woccon exhibits variation in the morphological structure of the numeral 'two', specifically regarding the presence or absence of the predicative suffix [-re]. While the citation form in Woccon (like Catawba) incorporates the predicative suffix [-re] (likely borrowed or influenced by Tutelo/Siouan patterns), various compound forms in Woccon show the root alone without this suffix. This contrasts with Catawba, which appears to favor suppletive paradigms and consistently uses the suffixed form in the citation isolate. Evidence: The text notes that the citation form of 'two' in both languages incorporates [-re], but 'various compounds in Woccon show the root alone.' Structure: Numeral 'two' = Root + (optional -re in compounds). Use: When analyzing or coining new compound numerals in Woccon, the root for 'two' may appear without the predicative suffix [-re], unlike the isolated citation form. Caveats: The text implies this is a point of divergence from Catawba and other Siouan languages, suggesting Woccon allows for a bare root in compounding contexts.",
+      "source_page": 1,
+      "source_page_end": 1,
+      "source_excerpt": "For example, the citation form of the number two in both languages has incorporated the predicative suffix from Tutelo but from all Siouan languages is so extreme that we must place Catawba in a group by itself.22 ... although various compounds in Woccon show the root alone.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 20,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Woccon exhibits a specific phonological simplification of the Proto-Siouan medial [*mn] cluster by retaining the nasal and losing the stop, resulting in [m]. Evidence: The Woccon word for 'three' is attested as 'Nam-mee' (phonetically [nami]). This contrasts with Tutelo, which simplifies the same Proto-Siouan root by losing the nasal and retaining the stop (resulting in [nani], e.g., 'nani'). Structure: Proto-Siouan *mn > Woccon m. Use: When analyzing or reconstructing Woccon forms from Proto-Siouan roots containing *mn clusters, apply the rule of nasal retention and stop deletion. Caveats: This pattern distinguishes Woccon from Tutelo (and Ofo, Biloxi, Chiwere) which lose the nasal, aligning Woccon instead with Hidatsa and Crow in this specific phonological change.",
+      "source_page": 179,
+      "source_page_end": 179,
+      "source_excerpt": "That the Proto-Siouan root contained a medial [*mn] cluster is clearly shown by such forms as Catawba [namone], Lakhota [resm. ni], and Omaha [dabdi].23 Woccon and Tutelo have both simplified this cluster, but they have done so in different ways: Tutelo, like Ofo, Biloxi, and the Chiwere dialects, has lost the first element, while Woccon, like Hidatsa and Crow, has lost the second. Thus, Tutelo has [nani], while Woccon has Nam-mee, phonetically [nami].",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 19,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Woccon forms the number eleven using a compound structure consisting of the word for 'one', a linking element 'hauk', and the word for 'ten'. Evidence: The attested Woccon form is 'Tonne hauk pea'. Morpheme Breakdown: 'Tonne' (one) + 'hauk' (linker/plus) + 'pea' (ten). Use: This structure parallels the Lakhota pattern [wikcemna akhe w,zi] (ten + linker + one), but with a specific Woccon lexical item 'hauk' for the linker. Caveats: The author notes that 'hauk' is possibly cognate with Lakhota [akhe]. The root for ten in Woccon is variable [pi ~ wi], appearing as 'pea' in this compound.",
+      "source_page": 178,
+      "source_page_end": 178,
+      "source_excerpt": "Lawson recorded two different forms for eleven: Tonne hauk pea, where hauk is possibly cognate with Lakhota [akhe]... The Woccon form thus looks like Tonne one, hauk plus, and pea ten...",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 17,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Woccon forms the number twelve using a compound structure consisting of the word for 'ten' and the word for 'two'. Evidence: The attested Woccon form is 'Soone nomme'. Morpheme Breakdown: 'Soone' (ten) + 'nomme' (two). Use: This follows the general Siouan pattern of 'ten plus two'. Caveats: The author notes that 'Soone' is possibly cognate with Lakhota [sapa] and Catawba [picano] (via proto-forms). The form for two is 'nomme', distinct from 'Num-perre' (two) used in isolation or other contexts, suggesting potential variation or specific compound forms.",
+      "source_page": 178,
+      "source_page_end": 178,
+      "source_excerpt": "Soone nomme twelve... Lawson recorded no word for twelve, the form Sonne nomme meaning thirteen [Note: Text says twelve in list, thirteen in sentence, but context implies twelve based on 'ten plus two' logic and comparison to Lakhota]. The number for ten can be optionally deleted in these forms... Soone nomme twelve.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 17,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Woccon forms the number twenty as a compound of the root for 'ten' and the root for 'two'. Evidence: The attested Woccon form is 'Winnop'. Morpheme Breakdown: 'Win' (variant of ten root [pi ~ wi]) + 'nop' (variant of two root). Use: This demonstrates that the root for ten [pi ~ wi] can combine with the root for two to form twenty. Caveats: The author analyzes 'Winnop' as a compound of [pi ~ wi] (ten) and the root for two. This supports the hypothesis that the root for ten is [pi ~ wi] rather than just 'pea' or 'soone'.",
+      "source_page": 178,
+      "source_page_end": 178,
+      "source_excerpt": "Support this latter possibility is seen in the Woccon form Winnop twenty, which can now be analyzed as a compound of [pi ~ wi] (ten) and the root for two.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 17,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "pronunciation_notes": [],
+  "cultural_notes": [],
+  "audit": {
+    "raw_lexicon_count": 0,
+    "kept_lexicon_count": 0,
+    "dropped_missing_fields": [],
+    "dropped_duplicates": [],
+    "dropped_non_dict": 0,
+    "kept_catawba_count": 0
+  }
+}

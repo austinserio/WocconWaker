@@ -42,9 +42,19 @@ def _usable_rules(rules: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
     return out
 
 
-def _environment_ok(env: str, pos: int, length: int, is_vowel: bool, word: str = "") -> bool:
+def _environment_ok(
+    env: str,
+    pos: int,
+    length: int,
+    is_vowel: bool,
+    word: str = "",
+    *,
+    compound_first: bool = False,
+) -> bool:
     if env in ("default", "", None):
         return True
+    if env == "compound-first":
+        return pos == 0 and compound_first
     if env == "word-initial":
         return pos == 0
     if env == "word-initial-long":
@@ -91,6 +101,8 @@ def _tokenize(form: str) -> List[Tuple[str, int, int]]:
 def _apply_rules_once(
     catawba_form: str,
     inv: List[Tuple[str, str, str, str]],
+    *,
+    compound_first: bool = False,
 ) -> Tuple[str, List[str]]:
     """Single-pass longest-match substitution on catawba string."""
     if not catawba_form:
@@ -122,7 +134,14 @@ def _apply_rules_once(
                 _is_vowel_char(chars[i]) and lhs and _is_vowel_char(lhs[0])
             ):
                 continue
-            if not _environment_ok(env, pos_norm, len(chars), _is_vowel_char(chars[i]), word=form):
+            if not _environment_ok(
+                env,
+                pos_norm,
+                len(chars),
+                _is_vowel_char(chars[i]),
+                word=form,
+                compound_first=compound_first,
+            ):
                 continue
             replacement = list(lhs) if lhs else []
             chars[i : i + len(rhs)] = replacement
@@ -154,6 +173,7 @@ def project_c_to_w_nbest(
     rules: List[Dict[str, Any]],
     *,
     n_best: int = 3,
+    compound_first: bool = False,
 ) -> ProjectionResult:
     """Return n-best candidate projections with provenance."""
     if not catawba_form:
@@ -163,8 +183,13 @@ def project_c_to_w_nbest(
         parts = form.split()
         preds: List[str] = []
         all_rules: List[str] = []
-        for part in parts:
-            sub = project_c_to_w_nbest(part, rules, n_best=1)
+        for idx, part in enumerate(parts):
+            sub = project_c_to_w_nbest(
+                part,
+                rules,
+                n_best=1,
+                compound_first=idx == 0,
+            )
             preds.append(sub.candidates[0] if sub.candidates else part)
             all_rules.extend(sub.rules_used)
         combined = " ".join(preds)
@@ -179,12 +204,14 @@ def project_c_to_w_nbest(
     all_rules: List[str] = []
 
     # Primary pass
-    pred1, rules1 = _apply_rules_once(catawba_form, inv)
+    pred1, rules1 = _apply_rules_once(catawba_form, inv, compound_first=compound_first)
     candidates.append(pred1)
     all_rules.extend(rules1)
 
     # Second pass on original (catch rules blocked by first pass ordering)
-    pred2, rules2 = _apply_rules_once(catawba_form, list(reversed(inv)))
+    pred2, rules2 = _apply_rules_once(
+        catawba_form, list(reversed(inv)), compound_first=compound_first
+    )
     if pred2 not in candidates:
         candidates.append(pred2)
     all_rules.extend(rules2)
@@ -192,7 +219,9 @@ def project_c_to_w_nbest(
     # Vowel-focused pass
     vowel_inv = [t for t in inv if t[3] == "vowel_correspondence"]
     if vowel_inv:
-        pred3, rules3 = _apply_rules_once(catawba_form, vowel_inv + inv)
+        pred3, rules3 = _apply_rules_once(
+            catawba_form, vowel_inv + inv, compound_first=compound_first
+        )
         if pred3 not in candidates:
             candidates.append(pred3)
         all_rules.extend(rules3)

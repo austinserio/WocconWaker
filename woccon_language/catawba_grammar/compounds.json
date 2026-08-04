@@ -1,0 +1,28 @@
+{
+  "content_language": "catawba",
+  "version": 1,
+  "description": "Comparative evidence only — not Woccon teaching rules.",
+  "updated_at": "2026-08-03T00:02:34+00:00",
+  "items": [
+    {
+      "id": "94a8ae8b-03bd-40b3-ad96-ca6e43cec62a",
+      "surface_form": "yéhu",
+      "gloss": "wind",
+      "components": [
+        {
+          "form": "ye",
+          "gloss": "air"
+        },
+        {
+          "form": "hu",
+          "gloss": "come"
+        }
+      ],
+      "confidence": "scholar_stated",
+      "source_path": "Resurrecting Coastal Catawban",
+      "source_excerpt": "yéhu· derived from ye (air) and hu· (come)",
+      "status": "approved",
+      "approved_at": "2026-08-03T00:02:34+00:00"
+    }
+  ]
+}

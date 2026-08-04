@@ -1,0 +1,135 @@
+{
+  "source_path": "Articles/Carter-WocconLanguageNorth-1980.pdf",
+  "source_url": "https://drive.google.com/file/d/1QieCrXYLhuui2BpCyOzURsSllS28d3zV/view",
+  "content_language": "woccon",
+  "lexicon_entries": [],
+  "grammar_notes": [],
+  "pronunciation_notes": [
+    {
+      "text": "The Woccon form for 'old woman' is attested as Yicau (Lawson). The initial consonant is [y], which corresponds to the Catawba [y] in the equivalent word. This contrasts with erroneous transcriptions in comparative lists such as Zicau or Ticau, which do not reflect the correct phonological correspondence with Catawba.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "For example, in the reproduction of Lawson's vocabulary the Woccon equivalent for the gloss old woman is given as Zicau, while the comparative list has Ticau. The actual form given by Lawson is Yicau,",
+      "source_chunk_index": 4,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Lawson's orthographic letter 'j' is interpreted phonetically as the palatal approximant [y]. This interpretation is supported by the analysis of the Woccon word for 'bark' (or 'wood'), which appears as a relic form. In Catawba, this concept is expressed by the compound of [yana] (tree) and [pis] (skin). The assumption that Lawson's 'j' corresponds to [y] allows for the identification of the Woccon form as cognate with the Catawba root [yana].",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "bark. This also appears to be a relic form and Schoolcraft, possibly on the assumption that Lawson's j is phonetically [y]. On the other hand, Lawson's orthography... in Catawba, a compound of [yana] ",
+      "source_chunk_index": 8,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The author notes that the linguistic data presented in the study are restricted to consonants. This restriction is applied because the historical source (Lawson) was apparently less consistent in his recording of vowels compared to consonants.",
+      "source_page": 29,
+      "source_page_end": 29,
+      "source_excerpt": "15 The data are restricted here to consonants, as Lawson was apparently less consistent in his recording of vowels.",
+      "source_chunk_index": 10,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Orthographic Ambiguity of Final Vowels: In the 1709 Woccon forms recorded by Lawson, the final letters of certain words are described as 'almost completely filled,' creating ambiguity between the vowels 'e' and 'o'. This orthographic uncertainty affects the reconstruction of the final vowel in forms such as 'Punnum-punne' (Four), 'Toc-koor' (Tobacco-Tongues), 'Yossoo' (A Mortar), 'Wittau' (A Rat), 'Monwittetau' (Alligator), 'Rooesoo possoo' (Stockings), 'Reheshiwau' (Afraid), and 'Aucummato' (I remember it). The source notes that it is not clear whether 'e' or 'o' was intended in these instances.",
+      "source_page": 173,
+      "source_page_end": 173,
+      "source_excerpt": "* The final letters of these forms are almost completely \"filled,\" so that it is not clear whether e or o was intended.",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Orthographic Correction of 'Ynpyupseunne': The Woccon form 'Ynpyupseunne' (recorded for 'a small cask or barrel') is identified as containing a misprint. The first 'n' is interpreted as an inverted 'u', correcting the initial sequence to '[yup-]'. This correction aligns the form with the root for 'wood' ([yup-]), which is also attested in 'Yonne' (wood) and 'Yopoonitsa' (box). The subsequent sequence '[-yupse-]' is identified as the form for 'rum'.",
+      "source_page": 173,
+      "source_page_end": 173,
+      "source_excerpt": "Ynpyupseunne rtuhnedlet; C yap wood, tree. The form for a small cask or barrel, apparently contains a misprint. The first n is almost certainly an inverted u, and the first sequence [yup-] thus appear",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon orthography in Lawson's vocabulary uses the letter 'y' frequently, while 'j' appears only twice. Both letters are very infrequent in Tuscarora and Pamlico lists. The phonetic value of Lawson's 'j' is considered an open question due to its rarity and lack of clear parallel in related languages.",
+      "source_page": 174,
+      "source_page_end": 174,
+      "source_excerpt": "uses y a great deal, while j appears oTnhel yfact that thirty-four of the 143 items twice. Both letters are very infreque nint Lianwson's Woccon vocabulary have plau- the Tuscarora and Pamlico lists. ",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "There are recurrent sound correspondences between Woccon and Catawba lexical sets, suggesting a historical relationship. Specific correspondences include: Woccon 'p' corresponds to Catawba 'p' (sets 1,4,12,14,18,28); Woccon 't' to Catawba 't' (sets 8,10,12,14,21,25); Woccon 'k' to Catawba 'k' (sets 9,30); Woccon 's' to Catawba 's' (sets 9,10); Woccon 'S' to Catawba 's' (set 31); Woccon 's' to Catawba 's' (set 25); Woccon 'h' to Catawba 's' (set 8); and Woccon 'h' to Catawba 'h' (set 5).",
+      "source_page": 174,
+      "source_page_end": 174,
+      "source_excerpt": "TABLE 2 RECURRENT SOUND CORRESPONDENCES Woccon Catawba Lexical Sets p p 1,4, 12, 14, 18, 28 t t 8, 10, 12, 14, 21, 25 k k 9, 30 s s 9, 10 S s 31 s s 25 h s 8 h h 5",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Phonological Innovation: Simplification of [mn] cluster to [m]. The text notes that Woccon exhibits the simplification of the [mn] cluster to [m], distinguishing it from related forms. This is cited as a phonological innovation represented in table 2 of the source.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Certain of the phonological innovations represented in table 2 (e.g., the simplification of the [mn] cluster to [m] in Woccon and the correspondence of some Woccon [r] to Catawba",
+      "source_chunk_index": 12,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Phonological Correspondence: Woccon [r] vs. Catawba. The text notes a correspondence where some Woccon [r] corresponds to Catawba forms (specific counterpart not detailed in this excerpt, but noted as a divergence point). This supports the observation of considerable divergence between Woccon and Catawba.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Certain of the phonological innovations represented in table 2 (e.g., the simplification of the [mn] cluster to [m] in Woccon and the correspondence of some Woccon [r] to Catawba",
+      "source_chunk_index": 12,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Phonological simplification of Proto-Siouan medial [*mn] cluster: Woccon simplifies the Proto-Siouan root containing a medial [*mn] cluster by losing the second element (the nasal), whereas Tutelo loses the first element. This is evidenced by the word for 'three': Proto-Siouan had [*mn]; Catawba retains it as [namone]; Lakhota has [təysm. ni]; Omaha has [dabdi]. Tutelo simplifies to [nani] (losing the first element, like Ofo, Biloxi, and Chiwere dialects). Woccon simplifies to 'Nam-mee', phonetically [nami] (losing the second element, like Hidatsa and Crow). This pattern supports the classification of Woccon as closer to Catawba than to other Siouan languages.",
+      "source_page": 179,
+      "source_page_end": 179,
+      "source_excerpt": "Proto-Siouan root contained a medial [*mn] cluster is clearly shown by such forms as Catawba [namone], Lakhota [təysm. ni], and Omaha [dabdi]. Woccon and Tutelo have both simplified this cluster, but ",
+      "source_chunk_index": 19,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Phonological Correspondence: Woccon [r] and Catawba [n]. The text notes that Woccon [r] corresponds with Catawba [n] in cognate forms. This is presented as a regular sound correspondence between the two languages, supporting their genetic relationship within the Siouan family.",
+      "source_page": 182,
+      "source_page_end": 182,
+      "source_excerpt": "Woccon [r] corresponds with the Catawba [n] in other forms, as noted above.",
+      "source_chunk_index": 25,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Phonological Correspondence: Woccon [kka] and Catawba [m]. The text suggests that the correspondence of Woccon [kka] with Catawba [m] is not unusual if both are reflexes of an earlier velar stop. This implies a historical phonological shift where a proto-velar stop evolved into [kka] in Woccon and [m] in Catawba.",
+      "source_page": 182,
+      "source_page_end": 182,
+      "source_excerpt": "The correspondence of Woccon [kka] with Catawba [m] would not be unusual if both were reflexes of an earlier velar stop.",
+      "source_chunk_index": 25,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon preserves the Proto-Macro-Siouan initial sound *y (or *w) as [y]. This is attested in cognates across Eastern Siouan languages. In Woccon, this sound appears in words such as 'Snow' (Wawawa), 'Star' (Wattapi untakeer), 'Tree' (Yonne), 'Fire' (Yau), 'Ashes' (Yah-testea), 'Snake' (Yau-huk), 'Fish' (Yacunne), 'Water' (ya-), 'Road' (Yauh), 'Arrow' (Wonsh-shee), and 'String' (Wee-kau). The text notes a correspondence between initial [wa-] or [ma-] in Woccon and Catawba, and initial [hu-] in Proto-North-Caddoan, suggesting that the initial [wa-] in Woccon is a preservation of the older form, while Proto-North-Caddoan [hu-] is an innovation.",
+      "source_page": 181,
+      "source_page_end": 181,
+      "source_excerpt": "TABLE 4 of but one sound from Proto-Macro-SIOUAN: Although the weakest link in the relationships shown in the preceding list is clearly the Caddoan family, other comparisons between Eastern Siouan and",
+      "source_chunk_index": 23,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "cultural_notes": [],
+  "audit": {
+    "raw_lexicon_count": 0,
+    "kept_lexicon_count": 0,
+    "dropped_missing_fields": [],
+    "dropped_duplicates": [],
+    "dropped_non_dict": 0,
+    "kept_catawba_count": 0
+  }
+}

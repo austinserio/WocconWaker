@@ -1,0 +1,951 @@
+{
+  "source_path": "Articles/94-Book Manuscript-445-2-10-20200415 (1).pdf",
+  "source_url": "https://drive.google.com/file/d/1y7iYzy_aTEfHqrFSFUqDB0kwCHLYnRH7/view",
+  "content_language": "woccon",
+  "lexicon_entries": [
+    {
+      "woccon": "yau-huk",
+      "english": "leg",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 21,
+      "source_excerpt": "the presence of a velar in the second syllable of the Woccon word yau-huk ‘leg’ might lend some support",
+      "source_chunk_index": 18,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "*wihté~widée~wedi",
+      "english": "bison, cattle",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 23,
+      "source_excerpt": "There are several items that clearly look to be common to all three language groups found within the data, such as *wiʰté~widée~wedi ‘bison, cattle.’",
+      "source_chunk_index": 20,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "yonne",
+      "english": "tree",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 20,
+      "source_excerpt": "Table 5: Correspondences between PSi *y and Yuchi /’y/ and /š/ Woccon Catawba Yuchi Siouan yonne ‘tree’ yana ‘tree’ ’ya ‘tree’ *wi-yą́ą(PSi) ‘tree’",
+      "source_chunk_index": 17,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "yau",
+      "english": "fire",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 20,
+      "source_excerpt": "yau ‘fire’ ya ’fire’ ’yati ‘fire’ čʰąka(Lak) ‘match’",
+      "source_chunk_index": 17,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "yah-",
+      "english": "black, blue",
+      "pos": "adjective",
+      "pronunciation": null,
+      "source_page": 20,
+      "source_excerpt": "yah- ‘black, testea blue’ yači ‘ashes’ ’yaše ‘ashes,coal’ čʰaxota(Lak) ‘ashes’",
+      "source_chunk_index": 17,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "yau-huk",
+      "english": "snake",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 20,
+      "source_excerpt": "yau-huk ‘snake’ ya ‘snake’ ša ‘snake’ *yeka(PSi) ‘leg(?)’",
+      "source_chunk_index": 17,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "yauh",
+      "english": "road",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 20,
+      "source_excerpt": "yauh ‘road’ yą ‘road’ ’yušt’æ ‘road(?)’ čʰąku(Lak) ‘road’",
+      "source_chunk_index": 17,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "yo",
+      "english": "flesh, meat",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 20,
+      "source_excerpt": "— — - ‘flesh,meat’ šo ‘body,waist *i-yóo(PSi) ‘flesh’ yo",
+      "source_chunk_index": 17,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "wedi",
+      "english": "cow",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 26,
+      "source_excerpt": "Table13:Yuchinon-personalclassifiers wedi ‘cow’ we’ya ‘deer’",
+      "source_chunk_index": 24,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "we'ya",
+      "english": "deer",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 26,
+      "source_excerpt": "Table13:Yuchinon-personalclassifiers wedi ‘cow’ we’ya ‘deer’",
+      "source_chunk_index": 24,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "weɬa",
+      "english": "hawk",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 26,
+      "source_excerpt": "weɬa ‘hawk’ weši ‘sofki,soup’",
+      "source_chunk_index": 24,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "weši",
+      "english": "sofki, soup",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 26,
+      "source_excerpt": "weɬa ‘hawk’ weši ‘sofki,soup’",
+      "source_chunk_index": 24,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "wečhæ'̨læ̨",
+      "english": "lightening",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 26,
+      "source_excerpt": "wečʰæ’̨læ̨ ‘lightening’ wet’æ ‘rainbow’",
+      "source_chunk_index": 24,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "wet'æ",
+      "english": "rainbow",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 26,
+      "source_excerpt": "wečʰæ’̨læ̨ ‘lightening’ wet’æ ‘rainbow’",
+      "source_chunk_index": 24,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Weda",
+      "english": "I'm going (now).",
+      "pos": "verb",
+      "pronunciation": null,
+      "source_page": 32,
+      "source_excerpt": "(3) a. Weda. Yuchi ‘I’m going (now).’ (Linn 2000:279)",
+      "source_chunk_index": 31,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Wedą",
+      "english": "I'm going to go (soon).",
+      "pos": "verb",
+      "pronunciation": null,
+      "source_page": 32,
+      "source_excerpt": "b. Wedą. Yuchi ‘I’m going to go (soon).’ (Linn 2000:279)",
+      "source_chunk_index": 31,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Blé",
+      "english": "I'm going.",
+      "pos": "verb",
+      "pronunciation": null,
+      "source_page": 32,
+      "source_excerpt": "c. Blé. Lakota ‘I’m going.’ (Ullrich 2008:75)",
+      "source_chunk_index": 31,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Mnį́kte",
+      "english": "I'm going to go.",
+      "pos": "verb",
+      "pronunciation": null,
+      "source_page": 32,
+      "source_excerpt": "d. Mnį́kte. Lakota ‘I’m going to go.’ (Ullrich 2008:75)",
+      "source_chunk_index": 31,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "seroo",
+      "english": "to jingle",
+      "pos": "verb",
+      "pronunciation": null,
+      "source_page": 31,
+      "source_excerpt": "In Mandan, two examples of such words are seroo ‘to jingle’ and xeroo ‘to rattle’",
+      "source_chunk_index": 30,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "xeroo",
+      "english": "to rattle",
+      "pos": "verb",
+      "pronunciation": null,
+      "source_page": 31,
+      "source_excerpt": "In Mandan, two examples of such words are seroo ‘to jingle’ and xeroo ‘to rattle’",
+      "source_chunk_index": 30,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "sąsi",
+      "english": "slick",
+      "pos": "adjective",
+      "pronunciation": null,
+      "source_page": 31,
+      "source_excerpt": "or sąsi ‘slick’ and šąši ‘smooth.’",
+      "source_chunk_index": 30,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "šąši",
+      "english": "smooth",
+      "pos": "adjective",
+      "pronunciation": null,
+      "source_page": 31,
+      "source_excerpt": "or sąsi ‘slick’ and šąši ‘smooth.’",
+      "source_chunk_index": 30,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "'ispi",
+      "english": "black",
+      "pos": "adjective",
+      "pronunciation": null,
+      "source_page": 31,
+      "source_excerpt": "In Yuchi, such examples are ’ispi ‘black’ and ’išpi ‘dirty’",
+      "source_chunk_index": 30,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "'išpi",
+      "english": "dirty",
+      "pos": "adjective",
+      "pronunciation": null,
+      "source_page": 31,
+      "source_excerpt": "In Yuchi, such examples are ’ispi ‘black’ and ’išpi ‘dirty’",
+      "source_chunk_index": 30,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "čhaɬa",
+      "english": "pink",
+      "pos": "adjective",
+      "pronunciation": null,
+      "source_page": 31,
+      "source_excerpt": "and čʰaɬa ‘pink’ and tshyaɬa ‘red.’",
+      "source_chunk_index": 30,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "tshyaɬa",
+      "english": "red",
+      "pos": "adjective",
+      "pronunciation": null,
+      "source_page": 31,
+      "source_excerpt": "and čʰaɬa ‘pink’ and tshyaɬa ‘red.’",
+      "source_chunk_index": 30,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "rareeho'š",
+      "english": "you (sg) went",
+      "pos": "verb",
+      "pronunciation": null,
+      "source_page": 31,
+      "source_excerpt": "(2) a. rareeho’š ra-rEEh-o’š 2.agt-go.there-ind.masc ‘you (sg) went’",
+      "source_chunk_index": 30,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "raraahinįto'š",
+      "english": "you (pl) went",
+      "pos": "verb",
+      "pronunciation": null,
+      "source_page": 31,
+      "source_excerpt": "b. raraahinįto’š ra-rEEh-rįt-o’š 2.agt-go.there-2pl-ind.masc ‘you (pl) went’",
+      "source_chunk_index": 30,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    }
+  ],
+  "grammar_notes": [
+    {
+      "text": "The author proposes a distant genetic relationship between Siouan-Catawban and Yuchi, arguing that the connection is more than just geographic. This hypothesis is framed as a 'distant genetic relationship' and is presented as a counterpoint to earlier spurious attempts (like Latham's or Morgan's) that relied on small word lists. The text notes that while Sapir's 'Hokan-Siouan' (later Macro-Siouan) included Yuchi, the specific Siouan-Yuchi link was one of the more accepted relationships within that broader, now largely rejected, framework (citing Campbell & Mithun 1979a).",
+      "source_page": 13,
+      "source_page_end": 13,
+      "source_excerpt": "A distant genetic relationship between Siouan-Catawban and Yuchi... I propose the connection between Yuchi and Siouan-Catawban is more than just geographic... of all the possible relationships put forth, it seems that Siouan-Yuchi was one of the more accepted relationships",
+      "grammar_lineage": "other_comparative",
+      "source_chunk_index": 10,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Catawban is a language family with only two attested members: Woccon and Catawba. Woccon became extinct in the early 1700s and is known only from a list of 143 words printed in 1709. The relationship between Woccon and Catawba was first formally compared by Adelung & Vater (1816) and expanded by Gallatin (1836), who posited common descent.",
+      "source_page": 8,
+      "source_page_end": null,
+      "source_excerpt": "Catawban only has two attested members, Woccon and the eponymous Catawba. Woccon went extinct in the early 1700s, and is only known by a list of 143 words printed in 1709. Carter (1980) identifies the first known attempts to link Woccon and Catawba by Western philologists in the early nineteenth century to Adelung & Vater (1816), who created a side-by-side word list to compare the two languages. Gallatin (1836) builds upon the notion that Woccon and Catawba share a common descent and expands the comparison between the two languages.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 4,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Gallatin (1836) is credited as the first scholar to posit a Siouan language family, named after the Sioux. His initial classification divided the family into four clades: 1) Ho-Chunk (Winnebago); 2) Sioux, Assiniboine, and Cheyenne; 3) Hidatsa, Mandan, and Crow; and 4) Osage, Kaw, Quapaw, Iowa, Otoe-Missouria, and Omaha-Ponca. Note: Cheyenne is now classified as Algonquian, not Siouan.",
+      "source_page": 8,
+      "source_page_end": null,
+      "source_excerpt": "In addition to examining the relationship between Woccon and Catawba, Gallatin (1836) also is credited for being the first scholar to posit a Siouan language family, named after their most well-known members, the Sioux. His first classification breaks the Siouan language family into four clades: 1) Ho-Chunk (also called “Winnebago”); 2) Sioux, Assiniboine, and Cheyenne; 3) Hidatsa (sometimes called “Minetare” in older literature), Mandan, and Crow; and 4) Osage, Kaw, Quapaw, Iowa, Otoe-Missouria, and Omaha-Ponca (Parks & Rankin 2001). His classification of Cheyenne as a Siouan language is now outmoded, as Cheyenne is now uncontroversially classified as an Algonquian language.",
+      "grammar_lineage": "siouan_comparative",
+      "source_chunk_index": 4,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Mandan's classification within Siouan has been historically contentious due to its strong lexical affinity with Hidatsa and Crow, yet distinct morphology. Rankin (2010) advocates recognizing Mandan as its own branch of the Siouan family tree due to its distinct morphology.",
+      "source_page": 8,
+      "source_page_end": null,
+      "source_excerpt": "Mandan started out as something of an issue for early scholars, as it bears a strong lexical affinity to the Missouri Valley languages Hidatsa and Crow. However, it clearly was more distinct from these two languages, both lexically and grammatically. Thus, several groupings done by scholars after Gallatin struggled to place Mandan within the language family, alternatively lumping it with Crow and Hidatsa or giving it a phylum of its own. Regrettably, the status of Mandan is still somewhat suspect even today, as Rankin (2010) advocates recognizing Mandan as its own branch of the Siouan family tree due to its distinct morphology.",
+      "grammar_lineage": "siouan_comparative",
+      "source_chunk_index": 4,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Hale (1883) documented the Tutelo language of Virginia, which bears a strong lexical and morphological affinity to the Siouan languages, representing an additional branch of the Siouan family tree.",
+      "source_page": 8,
+      "source_page_end": null,
+      "source_excerpt": "Hale (1883) breaks new ground by documenting the Tutelo language of Virginia, which bears a strong lexical and morphological affinity to the Siouan languages",
+      "grammar_lineage": "siouan_comparative",
+      "source_chunk_index": 4,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Haas (1951; 1952) compares Wolff’s Proto-Siouan reconstruction *amą́ ‘land, earth’ with her Proto-Gulf reconstruction *(ih)aγʷañi(γa) ‘land’. She notes a correspondence where Proto-Gulf *γʷ corresponds to Proto-Siouan *m, followed by a vowel of the same quality and then a nasal stop.",
+      "source_page": 3,
+      "source_page_end": 3,
+      "source_excerpt": "On the basis of two possible proto-forms, Haas compares Wolff’s Proto-Siouan construction *amą́ ‘land, earth’ and *miní ‘water’ with her Proto-Gulf *(ih)aγʷañi(γa) ‘land’ and*akʷini‘water.’ Haas (1951; 1952) notes that *γʷ and *kʷ correspond to Proto-Siouan *m in both words...",
+      "grammar_lineage": "proto_siouan",
+      "source_chunk_index": 11,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Haas (1951; 1952) compares Wolff’s Proto-Siouan reconstruction *miní ‘water’ with her Proto-Gulf reconstruction *akʷini ‘water’. She notes a correspondence where Proto-Gulf *kʷ corresponds to Proto-Siouan *m, followed by a vowel of the same quality and then a nasal stop.",
+      "source_page": 3,
+      "source_page_end": 3,
+      "source_excerpt": "On the basis of two possible proto-forms, Haas compares Wolff’s Proto-Siouan construction *amą́ ‘land, earth’ and *miní ‘water’ with her Proto-Gulf *(ih)aγʷañi(γa) ‘land’ and*akʷini‘water.’ Haas (1951; 1952) notes that *γʷ and *kʷ correspond to Proto-Siouan *m in both words...",
+      "grammar_lineage": "proto_siouan",
+      "source_chunk_index": 11,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Haas suggests that the Yuchi word tse ‘water’ is analogous to her Proto-Gulf form *akʷini, proposing that Yuchi /ts/ originates from an earlier *kʷ, making it a cognate of the Proto-Gulf form. This implies a potential link between Siouan, Yuchi, and the Gulf family, though Haas does not overtly claim a genetic connection.",
+      "source_page": 3,
+      "source_page_end": 3,
+      "source_excerpt": "She supposes that the Yuchi word tse ‘water’ is likewise analogous to her Proto-Gulf form, suggesting that Yuchi /ts/ originates from an earlier *kʷ, which would make Yuchi tse a cognate of *akʷini. While she does not overtly say that there must be a connection between Siouan-Yuchi and her Gulf family...",
+      "grammar_lineage": "other_comparative",
+      "source_chunk_index": 11,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "An anonymous reviewer points out that similarities between languages in the Lower Mississippi Valley (such as Ofo and Biloxi) and surrounding languages may not be due to common genetic descent, but rather borrowing due to long-term contact. Kaufman (2014) argues these languages form a Sprachbund.",
+      "source_page": 3,
+      "source_page_end": 3,
+      "source_excerpt": "An anonymous reviewer points out that this similarity may not be due to common genetic descent, but borrowing due to long-term contact. Kaufman (2014) argues that the languages of the Lower Mississippi Valley form a Sprachbund, explaining certain similarities of Ofo and Biloxi to surrounding languages.",
+      "grammar_lineage": "other_comparative",
+      "source_chunk_index": 11,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Rankin (1998) argues for a Siouan-Yuchi connection by establishing morphological correspondences, specifically noting that the Proto-Siouan-Catawban word *ree 'go there' and Yuchi ɬa 'go' bear a strong resemblance. This morphological comparison is used to support the hypothesis that Yuchi belongs to the Siouan family, building upon earlier work by Sapir (1929) and Haas (1952).",
+      "source_page": 15,
+      "source_page_end": null,
+      "source_excerpt": "Rankin’s1998mostrecentattempttoshowarelationshipbetweenYuchiand Siouan largely skips over lexical data and concentrates on establishing a cor- respondence between the morphology of Siouan and Yuchi. He notes that the Proto-Siouan-Catawban word *ree ‘go there’ and Yuchi ɬa ‘go’ bear a strong re- semblance,whichKasak(2012;2013)buildsuponbymatchingtheProto-Siouan- CatawbanmotionverbstocognatesinYuchi,tobeexplainedbelow.",
+      "grammar_lineage": "proto_siouan_catawban",
+      "source_chunk_index": 13,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Campbell (2000) reports Rankin's disagreement with Chafe’s (1976) assessment that Caddoan preverbs are related to Siouan instrumentals. The distinction is based on derivation: Siouan instrumental prefixes derive from verbal roots, whereas Caddoan preverbs derive from incorporated nouns. This difference suggests they derive from different sources rather than a common genetic origin.",
+      "source_page": 15,
+      "source_page_end": null,
+      "source_excerpt": "Campbell (2000) reports that Rankin disagrees with Chafe’s assessment of Cad- doanpreverbsbeingrelatedtheSiouaninstrumentals,asthetwomorphological phenomena are believed to derive from different sources; Siouan instrumental prefixesderivefromverbalroots, whileCaddoanpreverbsderivefromincorpo- rated nouns.",
+      "grammar_lineage": "siouan_comparative",
+      "source_chunk_index": 13,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Proto-Siouan is reconstructed with a complex consonant inventory including preaspirated (ʰp, ʰt, ʰk), postaspirated (pʰ, tʰ, kʰ), glottalized (p’, t’, k’, ’), and plain plosives (p, t, k). Fricatives include plain (s, š, x, h) and glottalized (s’, š’, x’) variants. Resonants are divided into sonorants (w, r, y) and obstruents (*W, *R), the latter having distinct reflexes in modern languages but uncertain original sounds. The vowel system consists of five oral vowels (/a, e, i, o, u/) with length distinctions, and three nasal vowels (/ą, į, ų/) also with length distinctions. Proto-Siouan likely featured a pitch accent system marking high versus non-high pitch, and possibly falling pitch.",
+      "source_page": 16,
+      "source_page_end": 17,
+      "source_excerpt": "Rankin, Carter & Jones (n.d.) posit the following sound inventory for Proto-Siouan... Proto-Siouan is assumed to have had five oral vowels /a e i o u/ with two contrasting lengths, as well as three nasal vowels /ą į ų/, which also had a length distinction. Furthermore, Proto-Siouan likely had a pitch accent...",
+      "grammar_lineage": "proto_siouan",
+      "source_chunk_index": 14,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The modern Yuchi language possesses a significantly larger consonant inventory than Proto-Siouan. It includes voiced plosives (b, d, g), affricates (ts, č, dz, j) with postaspirated, glottalized, plain, and voiced variants, lateral fricatives (ɬ, ’ɬ), liquids (l, ’l), nasals (n, ’n), and glides (w, y, ’w, ’y). This inventory is cited in the context of investigating a distant genetic relationship between Siouan-Catawban and Yuchi.",
+      "source_page": 16,
+      "source_page_end": 17,
+      "source_excerpt": "The modern Yuchi language, as described by Linn (2000), carries a much larger consonant inventory than that of Proto-Siouan... 1 A distant genetic relationship between Siouan-Catawban and Yuchi",
+      "grammar_lineage": "other_comparative",
+      "source_chunk_index": 14,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "In motion verbs, Proto-Siouan *r or *rh corresponds to Yuchi /ɬ/. Additionally, Proto-Siouan ablaut vowel *E (likely [e], [a], or [į]) becomes /a/ in both Catawba and Yuchi.",
+      "source_page": 18,
+      "source_page_end": null,
+      "source_excerpt": "Wherever PSi *r or *rh appears in Table 3, or wherever Catawba [d]~/r/ appears, Yuchi /ɬ/ is found. In addition, PSi *E becomes /a/ in Catawba and Yuchi.",
+      "grammar_lineage": "proto_siouan",
+      "source_chunk_index": 15,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "There is a proposed distant genetic relationship between Siouan-Catawban and Yuchi, evidenced by phonological correspondences. Specifically, Proto-Siouan *k corresponds to Yuchi /g/, and Proto-Siouan *uu corresponds to Yuchi /ǫ/. This is illustrated by the cognate pair for 'to go': Proto-Siouan *kúu corresponds to Yuchi /gǫ/. The author suggests a diachronic path for the Yuchi inceptive form /ji/ ('to go') stemming from *kíi via frication (*k > č before front vowels) and voicing (*č > j), parallel to English changes like 'drench' from 'drink'.",
+      "source_page": 19,
+      "source_page_end": null,
+      "source_excerpt": "Likewise, there appears to be a correspondence between PSi *k and Yuchi /g/, as well as PSi *uu and Yu /ǫ/ in *kúu ~ /gǫ/. The form of the inceptive form of ‘to go’ in Yuchi /ji/ could stem from frication of the *k with the *i... giving a possible course of change *kíi > číi > či > ji ‘to go.’",
+      "grammar_lineage": "other_comparative",
+      "source_chunk_index": 16,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Proto-Siouan long vowel *ii corresponds to Yuchi short vowel /i/. This is supported by five cognates, including motion verbs and body parts/colors. Examples: PSi *síi 'yellow' ~ Yuchi ti 'yellow'; PSi *(wa-)'íi 'blood' ~ Yuchi we'i 'blood'; PSi *aʰpíi 'liver' ~ Yuchi y'ǫpičʰi 'liver'; PSi *kíi 'arrive back there' ~ Yuchi ji 'go' (inceptive); PSi *rhíi 'arrive here' ~ Yuchi ɬi 'arrive'. The author notes that Yuchi lacks phonemic long vowels, explaining the shortening.",
+      "source_page": 19,
+      "source_page_end": null,
+      "source_excerpt": "As shown earlier, the Proto-Siouan verbs *kíi ‘arrive back there’ and *rhíi ‘arrive here’ appear to have cognates in Yuchi: ji and ɬi. A few additional examples of *ii to /i/ correspondence appear below in Table 4... Seeing as how Yuchi lacks phonemic long vowels, it is unsurprising that any long vowels in Proto-Siouan would correspond to short vowels in Yuchi.",
+      "grammar_lineage": "proto_siouan",
+      "source_chunk_index": 16,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Proto-Siouan *uu and *ųų correspond to Yuchi /ǫ/. This correspondence supports a distant genetic relationship between Siouan-Catawban and Yuchi. Examples include PSi *kúu ‘come back here’ corresponding to Yuchi gǫ ‘come’, and PSi *ų́ųke ‘hand’ corresponding to Yuchi (di’)ǫkʰi ‘(my) arm’. A common process is that long vowels in Proto-Siouan invariably shorten in Yuchi.",
+      "source_page": 21,
+      "source_page_end": 21,
+      "source_excerpt": "Table 6: Correspondences between PSi *uu and *ųų and Yuchi /ǫ/. Proto-Siouan *kúu ‘come back here’ ... Yuchi gǫ ‘come’. *ų́ųke ‘hand’ ... (di’)ǫkʰi ‘(my) arm’. *’ų́ų ‘be, do’ ... ’ǫ ‘be’. *rų́ųpa ‘two’ ... nǫwę ‘two’. The Yuchi word (di)’ǫkhi ‘(my) arm’ resembles PSi *ų́ųke. This is a likely cognate if the *uu merged with *ųų, and then lost its length distinction and lowered to /ǫ/. A common process shown on Tables 4 and 6 is that long vowels in Proto-Siouan invariably shorten in Yuchi.",
+      "grammar_lineage": "proto_siouan",
+      "source_chunk_index": 18,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon yau-huk ‘leg’ may be related to Proto-Siouan *yek and Yuchi ša. The presence of a velar in the second syllable of yau-huk lends support to this relatedness. Carter’s original correspondence between Siouan-Catawban *y and Yuchi /š/ is revised by swapping out šagę ‘beaver’ with šapa ‘fox’, as šapa is a clearer lexical cognate.",
+      "source_page": 21,
+      "source_page_end": 21,
+      "source_excerpt": "A distant genetic relationship between Siouan-Catawban and Yuchi can correlate to Catawban *a and Yuchi /a/. Furthermore, the presence of a velar in the second syllable of the Woccon word yau-huk ‘leg’ might lend some support to the relatedness of *yek to Woccon yau-huk and Yuchi ša. I have also replaced Carter’s original correspondence between Siouan-Catawban *y and Yuchi /š/ by swapping out šagę ‘beaver’ with šapa ‘fox,’ since šapa is a clearer lexical cognate.",
+      "grammar_lineage": "proto_siouan_catawban",
+      "source_chunk_index": 18,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Table 7 lists miscellaneous cognates between Proto-Siouan, Catawba, and Yuchi. The author notes that these do not fit neatly into specific sound correspondences. A specific observation is made regarding bilabial consonants: the first four items contain bilabials in Proto-Siouan, Catawba, and Yuchi. Three of these four correspond to /p’/ in Yuchi, while the Siouan counterparts have word-initial /ʰp/, /p/, and /pʰ/. The author also suggests a cognate between Mandan ke’mį’ ‘vomit’ and Yuchi k’wæ̨ ‘vomit’, noting no other Siouan connections are known for this Mandan word, so no Proto-Siouan form is established.",
+      "source_page": 22,
+      "source_page_end": null,
+      "source_excerpt": "Table 7: Miscellaneous Siouan-Yuchi cognates... Each of the first four items in Table 7 contains a bilabial consonant in Proto-Siouan, Catawba, and Yuchi. Three out of four of these correspond to /p’/ in Yuchi with the Siouan counterparts all having word-initial /ʰp/, /p/, and /pʰ/.",
+      "grammar_lineage": "proto_siouan",
+      "source_chunk_index": 19,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Sound correspondences between Proto-Siouan-Catawban and Yuchi: *r and *rh map to /ɬ/; *y maps to /’y/ and /š/; *ii maps to /i/; *uu and *ųų map to /ǫ/. Note: The text states that additional investigation is needed before regular sound changes can be firmly posited, but these correspondences are argued as evidence of a genetic relationship.",
+      "source_page": 23,
+      "source_page_end": 23,
+      "source_excerpt": "A small set of sound correspondences can be argued. Namely, *r and *rh can map to /ɬ/, *y can map to /’y/ and /š/, *ii maps to /i/, and *uu and *ųų map to /ǫ/.",
+      "grammar_lineage": "proto_siouan_catawban",
+      "source_chunk_index": 20,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Morphological evidence is considered more resistant to decay than lexical items. Robert Rankin (1996; 1998) argues that while lexical similarities may be borrowings, certain morphological idiosyncrasies (affixes and verbal paradigms) are difficult to wholesale borrow, supporting a genetic relationship between Siouan and Yuchi rather than just contact.",
+      "source_page": 23,
+      "source_page_end": 23,
+      "source_excerpt": "Through side-by-side comparisons of particular affixes and verbal paradigms, Rankin carefully argues that while certain lexical similarities may be chalked up to borrowings, it is difficult for certain morphological idiosyncrasies to be wholesale borrowed as well.",
+      "grammar_lineage": "siouan_comparative",
+      "source_chunk_index": 20,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Proto-Siouan *y corresponds to Woccon /y/ (as in yonne 'tree', yau 'fire', yah- 'black/blue', yau-huk 'snake', yauh 'road', yo 'flesh'). This is compared to Proto-Catawban *y, Yuchi /’y/ or /š/, and Lakota /čʰ/. The text notes that PSi *y has a reflex of /čʰ/ in Lakota. In Yuchi, the reflex is either /’y/ or /š/. The author suggests that Yuchi /š/ may occur instead of /’y/ when Proto-Siouan *y was in an intervocalic environment, potentially causing frication. However, this hypothesis is complicated by 'tree' (yonne), which also has *y between vowels but retains /’y/ in Yuchi, suggesting the *wi- prefix may have been lost before the sound change, or other factors like borrowing or coincidence are at play. The text also adds *yeka 'leg, thigh' as a consistent cognate with yau-huk 'snake' in Woccon/Catawba, though the semantic shift or specific correspondence for 'leg' vs 'snake' is noted with a question mark in the table (*yeka(PSi) ‘leg(?)’).",
+      "source_page": 20,
+      "source_page_end": 20,
+      "source_excerpt": "Carter(1980)suggeststhatthereisarelationshipbetweenPSiandProto-Catawban *y and /’y/ and /š/ in Yuchi... Table5:CorrespondencesbetweenPSi*yandYuchi/’y/and/š/ Woccon Catawba Yuchi Siouan yonne ‘tree’ yana ‘tree’ ’ya ‘tree’ *wi-yą́ą(PSi) ‘tree’ yau ‘fire’ ya ’fire’ ’yati ‘fire’ čʰąka(Lak) ‘match’ yah- ‘black, testea blue’ yači ‘ashes’ ’yaše ‘ashes,coal’ čʰaxota(Lak) ‘ashes’ yau-huk ‘snake’ ya ‘snake’ ša ‘snake’ *yeka(PSi) ‘leg(?)’ yauh ‘road’ yą ‘road’ ’yušt’æ ‘road(?)’ čʰąku(Lak) ‘road’ — — - ‘flesh,meat’ šo ‘body,waist *i-yóo(PSi) ‘flesh’ yo PSi *y has a reflex of /čʰ/ in Lakota, while having reflexes of either /’y/ or /š/ in Yuchi. For ‘flesh’ and ‘beaver’ on Table 5, it is possible that Yuchi /š/ occurs instead of /’y/ due to the fact that Proto-Siouan has *y in an intervocalic environmen",
+      "grammar_lineage": "proto_siouan",
+      "source_chunk_index": 17,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Proto-Siouan *ko- is a productive affix found on kinship terms that are possessive. It functions as a third-person possession marker for family members, particularly robust in Mandan. In Catawba, the prefix ku- has a similar distribution, appearing as part of words denoting people. This suggests a genetic relationship between PSi *ko- and Catawba ku-.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "One particularly productive affix in Siouan languages comes from PSi *ko-, which is found on kinship terms that are possessive... Compare PSi *ko- with ku-, a prefix in Catawba that has a similar distribution. Like PSi *ko-, Catawba ku- appears as part of words denoting people.",
+      "grammar_lineage": "proto_siouan_catawban",
+      "source_chunk_index": 21,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Yuchi go- is a human-specific prefix, often used for people who are Yuchi, with a different marker used for non-Yuchi. Proto-Siouan has analogous prefixes. There is a different third-person singular marker on verbs that is homophonous, marking an impersonal subject or a subject who is not Yuchi. The forms are possibly related.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Yuchi go- is described as being a human-specific prefix, often used for people who are Yuchi, with a different marker used for non-Yuchi. Proto-Siouan similarly has analogous prefixes... It is quite possible that the forms are related.",
+      "grammar_lineage": "other_comparative",
+      "source_chunk_index": 21,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Proto-Siouan *wi- is a classifier marking animals, food, and items in nature. Catawba /wi-~wį-/ has an identical distribution, appearing on animate nouns, certain foods, and natural phenomena. The overlap in phonological shape and semantics strongly suggests inheritance from a common ancestor.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "A second classifier is PSi *wi-, which marks animals, food, and items in nature, as shown on Table 11. An identical distribution can be found in Catawba... where morphology bearing the shape /wi-~wį-/ appears on animate nouns, certain foods, and natural phenomena.",
+      "grammar_lineage": "proto_siouan_catawban",
+      "source_chunk_index": 21,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Siouan and Yuchi both feature fricative sound symbolism to add gradience to a verb. Additionally, there is a strong similarity in the classificatory systems of Proto-Siouan, Catawba, and Yuchi, as well as in their pronominal prefix morphology. That prefix morphology also has a marked interaction with preverbs for first person plural forms.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "A somewhat lesser but noteworthy point is that Siouan and Yuchi both feature fricative sound symbolism to add gradience to a verb... He shows that there is a strong similarity in the classificatory systems of Proto-Siouan, Catawba, and Yuchi, as well as in their pronominal prefix morphology. That prefix morphology also has a marked interaction with preverbs for first person plural forms.",
+      "grammar_lineage": "siouan_comparative",
+      "source_chunk_index": 21,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Siouan languages utilize personal classifiers (prefixes) to indicate the relationship between the speaker and the referent, or the gender/age of the referent. Attested Siouan forms include: košųka 'his younger brother' (MA), sųkaku 'younger brother' (DA), hkóra 'friend' (DH), kosíke 'woman’s brother-in-law' (MA), əkifhųtku 'little brother' (OF), koomihąą 'girl' (TU), hų́ku 'his mother' (DA), hiča-kóro 'friend' (HC), ee-koweei 'their chief' (TU).",
+      "source_page": 1,
+      "source_page_end": 25,
+      "source_excerpt": "Table8:Siouanpersonalclassifiers košųka ‘hisyoungerbrother’(MA) koomihąą ‘girl’(TU) sųkaku ‘youngerbrother’(DA) hų́ku ‘hismother’(DA) hkóra ‘friend’(DH) hiča-kóro ‘friend’(HC) kosíke ‘woman’sbrother-in-law’(MA) əkifhųtku ‘littlebrother’(OF) ee-koweei ‘theirchief’(TU)",
+      "grammar_lineage": "siouan_comparative",
+      "source_chunk_index": 23,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Catawa utilizes personal classifiers for kinship terms. Attested forms include: kurii 'son', kukoo 'girl', kotóne 'host', kəneyana 'his father', yakurenanéwa 'her father', katiyíise 'youngest son'.",
+      "source_page": 1,
+      "source_page_end": 25,
+      "source_excerpt": "Table9:Catawbapersonalclassifiers kurii ‘son’ kukoo ‘girl’ kotóne ‘host’ kəneyana ‘hisfather’ yakurenanéwa ‘herfather’ katiyíise ‘youngestson’",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 23,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Yuchi utilizes personal classifiers for kinship and social roles. Attested forms include: golaha 'grandmother', gojiɬæ̨ 'giant', gotané 'brother', gok’alá 'relatives', go’ę 'baby', got’e 'husband, man'.",
+      "source_page": 1,
+      "source_page_end": 25,
+      "source_excerpt": "Table10:Yuchipersonalclassifiers golaha ‘grandmother’ gojiɬæ̨ ‘giant’ gotané ‘brother’ gok’alá ‘relatives’ go’ę ‘baby’ got’e ‘husband,man’",
+      "grammar_lineage": "other_comparative",
+      "source_chunk_index": 23,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Proto-Siouan utilizes non-personal classifiers (likely prefixes) for animal and natural elements. Reconstructed forms include: *wiyáape 'beaver', *wiʰté 'bison', *wišų́ke 'dog', *wiʰtóxka 'fox', *wiráa 'fire', *wirį́ 'water'.",
+      "source_page": 1,
+      "source_page_end": 25,
+      "source_excerpt": "Table11:Siouannon-personalclassifiers *wiyáape ‘beaver’ *wiʰté ‘bison’ *wišų́ke ‘dog’ *wiʰtóxka ‘fox’ *wiráa ‘fire’ *wirį́ ‘water’",
+      "grammar_lineage": "proto_siouan",
+      "source_chunk_index": 23,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Proto-Catawban utilizes non-personal classifiers for animal and natural elements. Reconstructed forms include: *widée 'bison', *wimba 'barred owl', *witka 'owl', *wídyu 'meat', *wįtą’ 'rat', *wičawa 'night'.",
+      "source_page": 1,
+      "source_page_end": 25,
+      "source_excerpt": "Table12:Catawbanon-personalclassifiers *widée ‘bison’ *wimba ‘barredowl’ *witka ‘owl’ *wídyu ‘meat’ *wįtą’ ‘rat’ *wičawa ‘night’",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 23,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Proto-Siouan and Catawba utilize the non-personal classifier *wi- (reflex /wi-/). This classifier marks not only animals but also common foods and weather- and nature-related words. In contrast, Yuchi uses the prefix we- for similar nominal classifications (e.g., wedi 'cow', we’ya 'deer', weɬa 'hawk', weši 'soup', wečʰæ’̨læ̨ 'lightning', wet’æ 'rainbow'). While the overlap is striking, Rankin (1998) notes that a two-pronged classifier system could potentially be borrowed, though commongenetic descent is supported by further morphological evidence.",
+      "source_page": 26,
+      "source_page_end": 26,
+      "source_excerpt": "BothProto-SiouanandCatawbahavesomereflexof/wi-/astheirnon-personalclassifier. CatawbaandProto-Siouanbothuse*wi-notonlytomarkanimals, but also common foods and weather- and nature-related words. Yuchi, on the otherhand,haswe-;seeTable13.",
+      "grammar_lineage": "proto_siouan_catawban",
+      "source_chunk_index": 24,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon, Catawba, and Yuchi are active-stative languages with SOV (Subject-Object-Verb) word order. Overt subjects are often omitted if clear from discourse or the verb. Yuchi has a robust system of third-person marking, whereas Siouan and Catawban languages generally exhibit zero-marking for the third person.",
+      "source_page": 26,
+      "source_page_end": 26,
+      "source_excerpt": "All three languages at hand are active-stative languages with SOV word order. Often,overtsubjectsareomittedifclearinthediscourseorfromtheverb.Thisis easiertoinYuchi,asYuchihasaratherrobustsystemofthird-personmarking, which stands in stark contrast to the zero-marking of third-person that Siouan andCatawbanlanguagesgenerallyhave.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 24,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Proto-Siouan has four reconstructed person markers: first person singular, second person, inclusive first person plural, and exclusive first person plural. Rankin (1998) posits that pronominal morphology similarity is a strong indicator of genetic relation because morphology is not easily borrowed. Yuchi is compared via two series: a di- series for verbs referring to activities, processes, or motion, and a do- series for transitive verbs with specific objects.",
+      "source_page": 26,
+      "source_page_end": 26,
+      "source_excerpt": "In Proto-Siouan, there are four reconstructed person markers: first person singular, second person, inclusive first person plural, and exclusive firstpersonplural.Rankin(1998)offersupthefollowingsetofcorrespondences, providing two different pronominal series for Yuchi: a di- series for verbs referring to activities, processes, or motion... and a do- series for transitiveverbswithspecificobjects",
+      "grammar_lineage": "proto_siouan",
+      "source_chunk_index": 24,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Proto-Siouan, Catawba, and Yuchi subject prefixes show genetic relationships. Proto-Siouan 1sg is *wa-, 2sg is *ya-, 3sg is *∅-, 1pl.incl is *’ų-, 1pl.excl is *rų-, 2pl is *ya-, 3pl is *∅-. Catawba 1sg is dV-, 2sg is ya-, 3sg is hi-, 1pl.incl is ’ǫ-, 1pl.excl is nǫ-, 2pl is wa-, 3pl is a-/i-. Yuchi 1sg is di-/do-, 2sg is ne-/yo-, 3sg is hę-/se-/we-, 1pl.incl is ’ǫ-, 1pl.excl is nǫ-, 2pl is ’ane-, 3pl is hǫ-/’o-/’i-/we-. All three languages begin their second person with a [y] sound. Variation between *r and *y in second person verbal paradigms in some languages may explain variation between /n/ and /y/ in second person Yuchi pronominals.",
+      "source_page": 27,
+      "source_page_end": null,
+      "source_excerpt": "Table14:Proto-Siouan,Catawba,andYuchisubjectprefixes PSi Yuchi Catawba 1sg *wa- dV- di- do- 2sg *ya- ya- ne- yo- 3sg *∅- hi- hę-/se-/we- hǫ-/syo-/yǫ- 1pl.incl *’ų- ha- ’ǫ- ’ǫ- 1pl.excl *rų- ha- nǫ- nǫ- 2pl *ya- wa- ’ane- ’ąyo- 3pl *∅- a-/i- hǫ-/’o-/’i-/we- ’hǫ-/’o-/’yǫ- tobethemostpromising,withallthreelanguagesbeginningtheirsecondperson witha[y]sound.",
+      "grammar_lineage": "proto_siouan",
+      "source_chunk_index": 25,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Proto-Siouan and Yuchi first person plural markers are extremely similar. *r is usually realized as [n] when followed by a nasal. The correspondence between *ų and /ko/ goes along with the correspondence previously done for *uu and *ųų and /ǫ/ in Yuchi. Catawba has an independent first person pronoun inu, which seems analogous to the first person plural, as well as having the first person plural object marker nų-. The only other evidence for an exclusive pronoun in Siouan comes from Mandan, which has rų- as its sole first person plural marker.",
+      "source_page": 27,
+      "source_page_end": null,
+      "source_excerpt": "TheProto-SiouanandYuchifirstpersonpluralmarkersareextremelysimilar, with *r usually being realized as [n] when followed by a nasal. In addition, the correspondencebetween*ųand/ko/goesalongwiththecorrespondenceprevi- ously done for *uu and *ųų and /ǫ/ in Yuchi. Catawba also has an independent first person pronoun inu, which seems analogous to the first person plural, as wellashavingthefirstpersonpluralobjectmarkernų-(Voorhis1984).Theonly other evidence for an exclusive pronoun in Siouan comes from Mandan, which hasrų-asitssolefirstpersonpluralmarker.",
+      "grammar_lineage": "proto_siouan",
+      "source_chunk_index": 25,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The first person singular for Catawba and Yuchi is extremely similar. Often, [d] in Catawba is the word-initial allophone for /r/, with [r] surfacing intervocalically. If Catawba /d/ does indeed stem from an underlying /r/, then it would mean some opaque path to explain how Proto-Siouan wound up with *w- for first person, while the other two languages had [d-]. Rankin wonders if some ancient system of allophony could be at work here, but it is entirely possible that all three languages started out with the same segment, and there has been a radical change in one or more groups.",
+      "source_page": 27,
+      "source_page_end": null,
+      "source_excerpt": "The first person singular for Catawba and Yuchi is extremely similar. Often, [d]inCatawbaistheword-initialallophonefor/r/,with[r]surfacingintervocal- ically (Rudes 2007). The environments in which Yuchi [d] surfaces are unclear; Gatschet(1885),Wagner(1934),andLinn(2000)donotspendsubstantialportions oftheirworksdealingwithvariationandallophony,preferringtodiverightinto the meat of morphology. If Catawba /d/ does indeed stem from an underlying /r/, then it would mean some opaque path to explain how Proto-Siouan wound upwith*w-forfirstperson,whiletheothertwolanguageshad[d-]. Rankin(1998)wondersifsomeancientsystemofallophonycouldbeatwork here,butitisentirelypossiblethatallthreelanguagesstartedoutwiththesame segment,andtherehasbeenaradicalchangeinoneormoregroups.",
+      "grammar_lineage": "proto_siouan",
+      "source_chunk_index": 25,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Catawba and Yuchi show cognate first person singular and third person plural marking, suggesting a closer affinity between them than to Proto-Siouan. Specifically, Catawba has 'shi-' for third person singular, while Yuchi marks masculine third person subjects with 'hę'. Additionally, Yuchi has an alternate third person plural marker '’i-', which is identical to one of the Catawba allomorphs for third person plural subjects.",
+      "source_page": 1,
+      "source_page_end": 1,
+      "source_excerpt": "Using Rudes’s (2007) description of the Catawba verbal template along with Linn’s (2000) Yuchi grammar, we can add to previous analyses, which does add further evidence of a closer affinity between Catawba and Yuchi than to Proto-Siouan, namely in the third person singular, where Catawba has shi-, while masculine third person subjects in Yuchi are marked with hę. Additional evidence of similarity in the third person marking of Catawba and Yuchi is in Linn’s (2000: 133) description of an alternate third person plural marker ’i-, which is identical to one of the Catawba allomorphs for third person plural subjects.",
+      "grammar_lineage": "other_comparative",
+      "source_chunk_index": 26,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Yuchi and Proto-Siouan share first person plural marking for both inclusive and exclusive. Second person singular marking is shared across all three groups (Catawba, Yuchi, Proto-Siouan). The Yuchi 'ne-' may also be shared with Proto-Siouan second person patient marker '*yį-', given that there could have been nasal assimilation onto the *y where *y > n/[+nasal]. This process yields Mandan and Ho-Chunk 'nį-' and Lakota 'ni-', which are quite similar in shape to Yuchi 'ne-'.",
+      "source_page": 1,
+      "source_page_end": 1,
+      "source_excerpt": "This point notwithstanding, Catawba and Yuchi appear to have cognate first person singular and third person plural marking, while Yuchi and Proto-Siouan share first person plural marking for both inclusive and exclusive. Second person singular marking is shared across all three groups, and the Yuchi ne- may also be shared with Proto-Siouan second person patient marker *yį-, given that there could have been nasal assimilation onto the *y where *y > n/[+nasal]. We see this process yield Mandan and Ho-Chunk nį- and Lakota ni-, which are quite similar in shape to Yuchi ne-.",
+      "grammar_lineage": "proto_siouan",
+      "source_chunk_index": 26,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Both Siouan-Catawban and Yuchi follow a templatic system of morphology. Notably, Siouan and Catawban first-person and second-person pronominals tend to get trapped between the verb and preverbal morphology, while the first person plural is to the left of any other morphology.",
+      "source_page": 1,
+      "source_page_end": 1,
+      "source_excerpt": "5.3 Templatic morphology Both Siouan-Catawban and Yuchi follow a templatic system of morphology. Most notably, Siouan and Catawban first-person and second-person pronominals tend to get trapped between the verb and preverbal morphology, while the first person plural is to the left of any other morphology, as the data on Tables 15 and 16 from Rankin (1998) show.",
+      "grammar_lineage": "proto_siouan_catawban",
+      "source_chunk_index": 26,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The preverb '*ée' demonstrates morphologically marked behavior with respect to pronominals. Only the first-person plural can appear before the preverb '*ée'.",
+      "source_page": 1,
+      "source_page_end": 1,
+      "source_excerpt": "Table 15 demonstrates the morphologically marked behavior of the preverb *ée with respect to pronominals. Only the first-person plural can appear before the",
+      "grammar_lineage": "proto_siouan_catawban",
+      "source_chunk_index": 26,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Proto-Siouan has four main preverbs: *íi-, *áa-, *óo-, and *ée-. These preverbs attract primary stress or high tone, depending on the language. This prominence attraction is also found in the Yuchi instrumental preverb hi-. The prefix k’a- ‘something’ resembles a portmanteau of the Siouan *áa- preverb (denoting comitative action) and the Siouan reflexive marker *ki-.",
+      "source_page": 29,
+      "source_page_end": null,
+      "source_excerpt": "Siouan has four main preverbs: *íi-, *áa-, *óo-, and *ée-. The preverbs all attract primary stress or high tone... The prefix k’a- ‘something’ itself resembles a portmanteau of the Siouan *áa- preverb, which denotes a comitative action and the Siouan reflexive marker *ki-.",
+      "grammar_lineage": "proto_siouan",
+      "source_chunk_index": 28,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "In Siouan and Mandan, pronominals are trapped between the preverb and the verb. Mandan is prone to creating portmanteaux with the first person plural marker and the preverb. A similar process of portmanteau creation is seen in Yuchi, where hi- and ’ǫ- combine to become ’ę-, and hi- and nǫ- combine to become ně. The preverb hi- causes the first-person plural marker to move out of the expected spot next to the verb and migrate to the left of the verb.",
+      "source_page": 29,
+      "source_page_end": null,
+      "source_excerpt": "Every other pronominal is trapped between the preverb and the verb, as demonstrated clearly in Proto-Siouan and Mandan. Mandan, in particular, is prone to creating portmanteaux with the first person plural marker and the preverb... This same process of portmanteau creation can be seen at work in Yuchi... hi-plus ’ǫ- become ’ę-, and hi-plus nǫ- become ně.",
+      "grammar_lineage": "other_comparative",
+      "source_chunk_index": 28,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The presence of high tone on preverb-like elements in Yuchi is reminiscent of the placement of high tone in Mandan when a word contains a preverb. If hi- is a third person singular marker, it bears resemblance to Catawba, which also has hi- for third person singular subjects. If hi- is related to Proto-Siouan preverbs, it may be related to *íi-.",
+      "source_page": 29,
+      "source_page_end": null,
+      "source_excerpt": "The presence of high tone on these preverb-like elements in Yuchi is reminiscent of the placement of high tone in Mandan when a word contains a preverb. If hi- truly is a third person singular marker of some sort, then it bears even more resemblance to Catawba, which also has hi-, but for third person singular subjects. If hi- is related to the Proto-Siouan preverbs, perhaps it is related to *íi-.",
+      "grammar_lineage": "proto_siouan_catawban",
+      "source_chunk_index": 28,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Siouan and Yuchi share a structural similarity in the distribution of inner and outer pronominals. Inner pronominals (1sg, 2sg) appear closer to the verb stem than preverbal elements (e.g., Proto-Siouan applicative preverbs *áa-, *íi-). In Yuchi, morphology with high tone (hi-, k’a-, k’ą-) appears closer to the left edge than these inner pronominals. First person plurals are treated as outer pronominals in both Mandan (Siouan) and Yuchi, appearing further to the left than preverbs.",
+      "source_page": 30,
+      "source_page_end": null,
+      "source_excerpt": "The similarity between Yuchi and Siouan – represented here with Mandan – is that both languages have a set of inner and outer pronominals: inner pronominals are first person singular and second person markers, which appear closer to the verb than preverbal elements like the Proto-Siouan applicative preverbs *áa-, *íi, etc. and morphology in Yuchi that intrinsically bears high tone and appears closer to the left edge of the word than these inner pronominals, such as hi-, k’a-, and k’ą-. First person plurals in both Mandan and Yuchi are treated as outer pronominals, meaning they appear further to the left than a preverb.",
+      "grammar_lineage": "other_comparative",
+      "source_chunk_index": 29,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "There is a potential cognate relationship between the Yuchi inceptive marker k’a and the Mandan inceptive marker ka. This similarity may be coincidental, but Siouan non-pronominal affixes exhibit a large degree of polysemy.",
+      "source_page": 30,
+      "source_page_end": null,
+      "source_excerpt": "An additional potential cognate with Siouan is the inceptive marker in Yuchi, which is also k’a, while the inceptive marker in Mandan is ka. This similarity could be coincidental, but Siouan non-pronominal affixes have a somewhat large degree of polysemy.",
+      "grammar_lineage": "other_comparative",
+      "source_chunk_index": 29,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The author argues for a distant genetic relationship between Siouan-Catawban and Yuchi. The primary evidence cited is not lexical cognates, which are rare, but rather similarities in inflectional morphology and the sequencing of affixes within the verbal template. This structural parallel is compared to the Na-Dené-Yeniseian hypothesis proposed by Vajda (2010). The author concludes there is validity to Rankin’s claim of this distant relation, suggesting that further study of Yuchi grammar and Catawba pronominal morphology (which shares more features with Yuchi than with Proto-Siouan) is warranted.",
+      "source_page": 1,
+      "source_page_end": 1,
+      "source_excerpt": "While these results are not definitive, there is room for some optimism on this front. I believe that there is substance to the idea that Siouan and Yuchi are distant cousins... the most compelling evidence is in the similarity of both the inflectional morphology and the sequencing of affixes within the verbal template. A similar argument occurs in §5 of this paper, by which I conclude that there is some validity to Rankin’s claim that Yuchi is distantly related to Siouan-Catawban.",
+      "grammar_lineage": "other_comparative",
+      "source_chunk_index": 32,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "In Yuchi, nasalizing the final vowel in the stem denotes future tense. This is compared to the į-ablaut process in Siouan languages. The author notes that while there is no overt future marker in Yuchi, the nasality added to the final vowel is reminiscent of Siouan ablaut. This potential morphological cognate suggests a connection between future marking in Yuchi and Siouan ablaut, raising questions about other morphologically conditioned sound changes in Siouan-Catawban.",
+      "source_page": 32,
+      "source_page_end": 32,
+      "source_excerpt": "In Yuchi, Linn (2000) states that nasalizing the final vowel in the stem denotes future tense. A similar process occurs in Lakota. Though there is no overt future marker in Yuchi, the nasality added to the final vowel is very reminiscent of į-ablaut in Siouan. To date, there has been no mention of a connection between future marking in Yuchi and Siouan ablaut, so this potential morphological cognate is deserving of further study.",
+      "grammar_lineage": "other_comparative",
+      "source_chunk_index": 31,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Siouan and Yuchi may share a genetic relationship, evidenced by similarities in non-pronominal morphology and sound symbolism. While some similarities could be due to ancient borrowing or areal features, the summation suggests Sapir's (1929) hypothesis of a genetic link between Siouan and Yuchi may be correct. Further analysis of Yuchi non-pronominal morphology is needed to confirm.",
+      "source_page": 31,
+      "source_page_end": 31,
+      "source_excerpt": "This strong similarity could be due to ancient borrowing or some old areal feature, but when taken as a whole, the summation of these similarities begins to beg the question of whether we are looking at ancient borrowings or ancient features inherited from an ancestral language. Further analysis of non-pronominal morphology in Yuchi is needed, but the preliminary look taken by Rankin (1998) plus the amount added here points to the conclusion that Sapir (1929) might not have been far off the mark in declaring a genetic relationship between Siouan and Yuchi.",
+      "grammar_lineage": "other_comparative",
+      "source_chunk_index": 30,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Siouan and Yuchi share fricative sound symbolism, a relationship between place of articulation and scalar contrast. In Mandan (Siouan), [s š x] show this relationship (e.g., seroo 'to jingle' vs. xeroo 'to rattle'; sąsi 'slick' vs. šąši 'smooth'). In Yuchi, similar contrasts exist (e.g., ’ispi 'black' vs. ’išpi 'dirty'; čʰaɬa 'pink' vs. tshyaɬa 'red').",
+      "source_page": 31,
+      "source_page_end": 31,
+      "source_excerpt": "The final component in Rankin’s (1998) analysis of the relationship between Siouan and Yuchi is that both languages share a fricative sound symbolism. A sound symbolism is a relationship between the place of articulation and some kind of scalar contrast. For example, in Mandan, the sounds [s š x] are in a sound symbolism relationship. In Mandan, two examples of such words are seroo ‘to jingle’ and xeroo ‘to rattle,’ or sąsi ‘slick’ and šąši ‘smooth.’ In Yuchi, such examples are ’ispi ‘black’ and ’išpi ‘dirty,’ and čʰaɬa ‘pink’ and tshyaɬa ‘red.’",
+      "grammar_lineage": "other_comparative",
+      "source_chunk_index": 30,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Yuchi appears to have vestiges of a Siouan-type ablaut system. In Siouan languages, certain vowels (often marked with capital letters in dictionaries) change quality under the influence of following morphology. In Mandan, a class of vowels typically realized as [e] (underlying /E/) are realized as [a] when followed by certain affixes. The second person pluralizer suffix /-rįt/ triggers this ablaut. Example: rareeho’š (ra-rEEh-o’š, 'you (sg) went') vs. raraahinįto’š (ra-rEEh-rįt-o’š, 'you (pl) went'), where the stem vowel changes from e to a before the plural suffix.",
+      "source_page": 31,
+      "source_page_end": 31,
+      "source_excerpt": "In addition to this sound symbolism, Yuchi appears to have some vestiges of a Siouan-type ablaut system. In Siouan languages, there are certain vowels, usually marked with a capital letter in dictionaries, that will change their qualities under the influence of following morphology. In Mandan, there is a class of vowels that typically are realized as [e], but when followed by certain affixes are realized as [a]. Such vowels are marked as /E/ in underlying representation. One suffix that triggers ablaut is the second person pluralizer /-rįt/: (2) a. rareeho’š ra-rEEh-o’š 2.agt-go.there-ind.masc ‘you (sg) went’ b. raraahinįto’š ra-rEEh-rįt-o’š 2.agt-go.there-2pl-ind.masc ‘you (pl) went’",
+      "grammar_lineage": "siouan_comparative",
+      "source_chunk_index": 30,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "In Dakotan languages (a branch of Siouan), the future marker 'kte' triggers ablaut. Lakota has three ablaut grades: a-grade (default), e-grade, and į-grade. The e-grade is triggered when the word is in a specific position (text cuts off, but implies final position or specific syntactic context).",
+      "source_page": 31,
+      "source_page_end": 31,
+      "source_excerpt": "In the Dakotan languages, one such element that triggers ablaut is the future marker kte. In Lakota, there are three ablaut grades: a-grade, e-grade, and į-grade. A-grade is the default form, while e-grade is triggered when the word is the last",
+      "grammar_lineage": "siouan_comparative",
+      "source_chunk_index": 30,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "pronunciation_notes": [
+    {
+      "text": "Yuchi features a large consonant inventory. Glottalized obstruents are ejective consonants, while glottalized sonorants are pronounced with creaky voice. The vowel inventory includes oral front vowels /i e æ/ and back vowels /a o u/, plus nasal vowels /ą ę į ǫ/. /æ/ is argued to be a phoneme despite potential allophonic status.",
+      "source_page": 18,
+      "source_page_end": null,
+      "source_excerpt": "Yuchi features a large consonant inventory. All glottalized obstruents are ejective consonants, while glottalized sonorants are actually pronounced with creaky voice. Yuchi’s vowel inventory contains ",
+      "grammar_lineage": "other_comparative",
+      "source_chunk_index": 15,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "In Catawba, [d] is often the word-initial allophone for /r/, with [r] surfacing intervocalically. In Yuchi, the environments in which [d] surfaces are unclear. Proto-Siouan *r is usually realized as [n] when followed by a nasal.",
+      "source_page": 27,
+      "source_page_end": null,
+      "source_excerpt": "Often, [d]inCatawbaistheword-initialallophonefor/r/,with[r]surfacingintervocal- ically (Rudes 2007). The environments in which Yuchi [d] surfaces are unclear... with *r usually being realized as [n] w",
+      "grammar_lineage": "proto_siouan",
+      "source_chunk_index": 25,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "cultural_notes": [
+    {
+      "text": "The Chisca are associated with the Yuchi primarily due to shared loanwords indicating cultural contact, rather than convincing arguments for direct association. The Cherokee, Yuchi, and Koasati of the area share several loanwords supporting this idea of cultural contact.",
+      "source_page": 12,
+      "source_page_end": null,
+      "source_excerpt": "There is no convincing argument as to why the Chisca are to be associated with the Yuchi other than the fact that the Cherokee, Yuchi, and Koasati of the area all seem to share several loanwords to su",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Yuchi moved south into Alabama, Georgia, and South Carolina during the seventeenth century due to pressure from the migration of the Cherokee into their ancestral lands. The main bulk of the Yuchi people resided in northern Georgia during the early nineteenth century.",
+      "source_page": 12,
+      "source_page_end": null,
+      "source_excerpt": "The Yuchi moved south into what is now Alabama, Georgia, and South Carolina during the seventeenth century due to pressure from the migration of the much stronger Cherokee into their ancestral lands (",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Yuchi had a long relationship with the neighboring Creek people, having been members of the Creek Confederacy. Between 1836 and 1840, the greater part of the Yuchi nation was forced to move to the Indian Territories out West (Oklahoma) alongside the Creek. Some Yuchi left with other Creek allies to go south into Florida, where they were absorbed into the Seminole nation.",
+      "source_page": 12,
+      "source_page_end": null,
+      "source_excerpt": "The Yuchi have had a long relationship with the neighboring Creek people, having been members with the Creek Confederacy. The greater part of the Yuchi nation was forced into moving to the newly desig",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Gatschet’s (1885) work among the Yuchi in Oklahoma was the first major effort in the study of the Yuchi language beyond simple word lists. This was followed by Günter Wagner’s (1934) grammar, which was the most comprehensive analysis until Mary Linn’s (2000) dissertation.",
+      "source_page": 12,
+      "source_page_end": null,
+      "source_excerpt": "Gatschet’s (1885) work among the Yuchi in Oklahoma was the first major effort in the study of the Yuchi language that goes beyond the creation of simple word lists. This effort was followed up some ti",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Historical proximity points: 1) Yuchi lived in close proximity to Catawban and some Siouan people during the sixteenth century; 2) Yuchi continued to live in close proximity to the Catawba and several other Siouan languages well into the eighteenth century; 3) It is possible Yuchi and Siouan-Catawban people lived in close proximity for longer periods before early European exploration.",
+      "source_page": 12,
+      "source_page_end": null,
+      "source_excerpt": "Given what is now known about the location of ancestral Siouan-Catawban and Yuchi peoples in the early days of European expansion, there are a few major points worth mentioning explicitly: 1) the Yuch",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Catawbans and Siouans were close to the Yuchi during the early days of colonization in North America. Given their close proximity and sharing of several very elementary words, a genetic relationship between these groups is considered plausible. The center of gravity for the homeland of Catawba, Ohio Valley Siouan, and Yuchi is suggested to be somewhere near the Ohio River Valley.",
+      "source_page": 32,
+      "source_page_end": 32,
+      "source_excerpt": "There are ample records showing that Catawbans and Siouans were close to the Yuchi during the early days of colonization in North America. Thus, a relationship is plausible, given the close proximity ",
+      "source_chunk_index": 31,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "audit": {
+    "raw_lexicon_count": 28,
+    "kept_lexicon_count": 28,
+    "dropped_missing_fields": [],
+    "dropped_duplicates": [],
+    "dropped_non_dict": 0,
+    "kept_catawba_count": 0
+  }
+}

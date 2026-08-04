@@ -1,0 +1,144 @@
+{
+  "source_path": "Catawba Language/Aubin-ReviewEssaysInAlgonquianCatawbanSiouanLinguistics-2004.pdf",
+  "source_url": "https://drive.google.com/file/d/1Je6vjLwpKMeMn4xk8dGe55i83cGXKDsJ/view",
+  "content_language": "catawba",
+  "lexicon_entries": [],
+  "grammar_notes": [
+    {
+      "text": "Catawba is an SOV language in which modifiers generally follow the nouns they modify.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Voorhis discusses numerous structures found in Catawba, an SOV language in which modifiers generally follow the nouns they modify.",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Postpositions, after nouns, give adverbial phrases.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Postpositions, for example, after nouns give adverbial phrases",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Adverbs and adverbial phrases, which modify verbs, usually precede them.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "adverbs and adverbial phrases, which modify verbs, usually precede them.",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Verbs can modify nouns, and nouns can occur as predicates.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "verbs, for example, can modify nouns, and nouns can occur as predicates.",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "In compounding, the last member of a verbal sequence is a fully inflected verb.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "although the last member of a verbal sequence, for example, is a fully inflected verb",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "pronunciation_notes": [
+    {
+      "text": "Catawba is the only Catawban language to survive into the twentieth century. Blair A. Rudes provides an explanation for Siebert's phonemic analysis (1945) of this language, considering virtually all records of Catawba.",
+      "source_page": 217,
+      "source_page_end": 253,
+      "source_excerpt": "\"Catawba Phonemes,\" by Blair A. Rudes (pp. 217-53), is a meticulous attempt to provide an explanation for Siebert's phonemic analysis (1945) of this language. Rudes considers virtually all of the reco",
+      "source_chunk_index": 6,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Phonetic variation is due to vowel reduction and syncope in unstressed syllables, qualitative indeterminacy of the back vowels, consonant strengthening in the onset of word-initial syllables, and voicing assimilation in clusters.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Rudes convincingly shows that much of this phonetic variation is due to just four factors: vowel reduction and syncope in unstressed syllables, qualitative indeterminacy of the back vowels, consonant ",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Processes include epenthesis, palatalization, and stress placement.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "these processes, augmented by epenthesis, palatalization, and stress placement, combine to derive the phonetic form of words from the underlying forms.",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Siebert's inventory of Catawba phonemes was basically complete, although it erred in including g and in omitting š.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "His conclusion is that Siebert's inventory of Catawba phonemes was basically complete, although it erred in including g and in omitting š.",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "cultural_notes": [
+    {
+      "text": "The name 'Catawba' originally referred to one band, yi kátapu, and was later extended to the entire group. The Catawba comprised two major groups: the Esaw and the Saraw, which had dialect variation. Attacks by the Iroquois forced the Saraw to abandon their villages and incorporate with the Catawba.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "The name 'Catawba' originally referred to one band, yi kátapu, and was later extended to the entire group. The Catawba c",
+      "source_chunk_index": 8,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "catawba_entries": [
+    {
+      "catawba": "yi kátapu",
+      "english": "people of the fork (in a river)",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "The name “Catawba” originally referred to just one of these bands, yi kátapu ‘people of the fork (in a river)’, and was later extended to the entire group."
+    },
+    {
+      "catawba": "namá:ya?",
+      "english": "dugout canoe",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "‘dugout canoe’ was namá:ya? in Esaw but yamá:a? in Saraw, for example."
+    },
+    {
+      "catawba": "yamá:a?",
+      "english": "dugout canoe",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "‘dugout canoe’ was namá:ya? in Esaw but yamá:a? in Saraw, for example."
+    },
+    {
+      "catawba": "yi isiwí:de",
+      "english": "Five Nations of the Iroquois (person or tribe); cannibal or man-eater",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Among the other groups mentioned, we find yi isiwí:de ‘Five Nations of the Iroquois (person or tribe)’, meaning ‘cannibal or man-eater’"
+    }
+  ],
+  "audit": {
+    "raw_lexicon_count": 0,
+    "kept_lexicon_count": 0,
+    "dropped_missing_fields": [],
+    "dropped_duplicates": [],
+    "dropped_non_dict": 0,
+    "kept_catawba_count": 4
+  }
+}

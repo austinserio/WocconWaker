@@ -7,7 +7,7 @@ from sqlalchemy.orm import Session
 from panel_api.auth import create_access_token, hash_password, verify_password
 from panel_api.config import get_settings
 from panel_api.db import PasswordResetToken, User, UserInvitation, get_db
-from panel_api.deps import CurrentUser, DbSession
+from panel_api.deps import CurrentUser, DbSession, OptionalUser
 from panel_api.schemas import (
     ForgotPasswordRequest,
     InviteAcceptRequest,
@@ -56,8 +56,10 @@ def login_json(body: LoginRequest, db: Session = Depends(get_db)):
     return _token_response(user)
 
 
-@router.get("/me", response_model=UserOut)
-def me(user: CurrentUser):
+@router.get("/me", response_model=UserOut | None)
+def me(user: OptionalUser):
+    if not user:
+        return None
     return user_to_out(user)
 
 

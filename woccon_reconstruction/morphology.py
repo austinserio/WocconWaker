@@ -4,7 +4,11 @@ from __future__ import annotations
 import re
 from typing import Any, Dict, List, Optional, Tuple
 
-from woccon_reconstruction.orthography import repair_ocr
+from woccon_reconstruction.orthography import normalize_for_scoring, repair_ocr
+
+_RU_PREFIX_RULE = "rudes_c_zero_to_w_r_initial"
+_RU_PREFIX = re.compile(r"^ru", re.I)
+_BU_PREFIX = re.compile(r"^bu(?:-|$)", re.I)
 
 
 def split_compound_from_notes(notes: Optional[str]) -> List[str]:
@@ -106,11 +110,73 @@ def detect_reduplication(catawba: str, woccon: str) -> Optional[str]:
     return None
 
 
+def _morph_ru_prefix(morph_rules: List[Dict[str, Any]]) -> Optional[str]:
+    for rule in morph_rules:
+        if rule.get("id") == _RU_PREFIX_RULE:
+            return str(rule.get("lhs") or "ru")
+    return None
+
+
+def _project_ru_compound(
+    catawba_form: str,
+    woccon_target: str,
+    project_fn,
+    morph_rules: List[Dict[str, Any]],
+) -> Optional[Tuple[str, List[str], str]]:
+    """
+    Manufactured-item compounds: W ru- prefix (Rudes #27) over the Catawba stem.
+
+    Gunpowder: bu-hi hiyu -> ruhiyu (ru- + projected hiyu; bu-hi gun morpheme drops).
+    """
+    ru = _morph_ru_prefix(morph_rules)
+    if not ru:
+        return None
+    w = repair_ocr(woccon_target).strip()
+    if not w or not _RU_PREFIX.match(w):
+        return None
+
+    w_parts = re.split(r"[\s]+", w)
+    c_parts = [p for p in re.split(r"[\s\-]+", repair_ocr(catawba_form).strip()) if p]
+    if len(c_parts) < 2:
+        return None
+
+    # Fused W word from multi-morpheme Catawba (gunpowder pattern).
+    if len(w_parts) == 1:
+        stem_c = c_parts[-1]
+        if _BU_PREFIX.match(c_parts[0]):
+            stem_pred, rules_used = project_fn(stem_c)
+            fused = f"{ru}{stem_pred}"
+            w_stem = re.sub(r"^ru", "", w, flags=re.I)
+            if normalize_for_scoring(fused) == normalize_for_scoring(w) or (
+                normalize_for_scoring(stem_pred) == normalize_for_scoring(w_stem)
+            ):
+                return fused, rules_used + [_RU_PREFIX_RULE], "compound_ru_fused"
+
+    # Multi-word W with ru- on the first morpheme (e.g. breeches).
+    if len(w_parts) >= 2 and _RU_PREFIX.match(w_parts[0]):
+        preds: List[str] = []
+        rules_used: List[str] = []
+        for idx, cp in enumerate(c_parts):
+            if idx == 0 and _BU_PREFIX.match(cp):
+                continue
+            p, ru_list = project_fn(cp)
+            rules_used.extend(ru_list)
+            preds.append(p)
+        if preds:
+            first = f"{ru}{preds[0]}"
+            rest = preds[1:]
+            combined = " ".join([first, *rest]) if rest else first
+            if normalize_for_scoring(combined) == normalize_for_scoring(w):
+                return combined, rules_used + [_RU_PREFIX_RULE], "compound_ru_prefix"
+    return None
+
+
 def project_compound(
     catawba_form: str,
     woccon_target: str,
     notes: Optional[str],
     project_fn,
+    morph_rules: Optional[List[Dict[str, Any]]] = None,
 ) -> Tuple[str, List[str], str]:
     """
     Project compound by splitting on spaces/hyphens and projecting each part.
@@ -119,6 +185,11 @@ def project_compound(
     rules_used: List[str] = []
     w_parts = re.split(r"[\s]+", repair_ocr(woccon_target).strip())
     c_parts = re.split(r"[\s\-]+", repair_ocr(catawba_form).strip())
+
+    if morph_rules:
+        ru_pred = _project_ru_compound(catawba_form, woccon_target, project_fn, morph_rules)
+        if ru_pred:
+            return ru_pred
 
     if len(w_parts) >= 2 and len(c_parts) == 1:
         # Catawba single token, Woccon multi — try notes-based split
@@ -134,7 +205,7 @@ def project_compound(
 
     if len(c_parts) >= 2:
         preds = []
-        for cp in c_parts:
+        for idx, cp in enumerate(c_parts):
             p, ru = project_fn(cp)
             rules_used.extend(ru)
             preds.append(p)

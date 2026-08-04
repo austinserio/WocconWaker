@@ -1,0 +1,183 @@
+{
+  "source_path": "Articles/Rudes-UniversalversusParticular-1985.pdf",
+  "source_url": "https://drive.google.com/file/d/1lQ-qeuw991MC9MY9rOwxZx1mmryssq4V/view",
+  "content_language": "woccon",
+  "lexicon_entries": [
+    {
+      "woccon": "dâwasa",
+      "english": "eight",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": null,
+      "source_excerpt": "An examination of Catawba number words reveals that there is an exact cognate for the Woccon word for eight, Catawba dâwasa.",
+      "source_chunk_index": 2,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Num-perre",
+      "english": "two",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 567,
+      "source_excerpt": "Woccon also shows this pattern, but with an apparent reversal; Num-perre ‘two’, Nupsau ‘eight’, Nam-mee ‘three’, Nommis-sau ‘seven’.",
+      "source_chunk_index": 1,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Nupsau",
+      "english": "eight",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 567,
+      "source_excerpt": "Woccon also shows this pattern, but with an apparent reversal; Num-perre ‘two’, Nupsau ‘eight’, Nam-mee ‘three’, Nommis-sau ‘seven’.",
+      "source_chunk_index": 1,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Nam-mee",
+      "english": "three",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 567,
+      "source_excerpt": "Woccon also shows this pattern, but with an apparent reversal; Num-perre ‘two’, Nupsau ‘eight’, Nam-mee ‘three’, Nommis-sau ‘seven’.",
+      "source_chunk_index": 1,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Nommis-sau",
+      "english": "seven",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 567,
+      "source_excerpt": "Woccon also shows this pattern, but with an apparent reversal; Num-perre ‘two’, Nupsau ‘eight’, Nam-mee ‘three’, Nommis-sau ‘seven’.",
+      "source_chunk_index": 1,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "yabsigré napéré",
+      "english": "twice a week",
+      "pos": "phrase",
+      "pronunciation": null,
+      "source_page": 568,
+      "source_excerpt": "An unaffixed, and somewhat shortened form of the root for seven is perhaps to be seen in yabsigré napéré ‘twice a week’",
+      "source_chunk_index": 3,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "yab",
+      "english": "day",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 568,
+      "source_excerpt": "where yabsigré may be analyzed as yab ‘day’ + sig ‘seven’ + re ‘independent modal’",
+      "source_chunk_index": 3,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "sig",
+      "english": "seven",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 568,
+      "source_excerpt": "where yabsigré may be analyzed as yab ‘day’ + sig ‘seven’ + re ‘independent modal’",
+      "source_chunk_index": 3,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "re",
+      "english": "independent modal",
+      "pos": "suffix",
+      "pronunciation": null,
+      "source_page": 568,
+      "source_excerpt": "where yabsigré may be analyzed as yab ‘day’ + sig ‘seven’ + re ‘independent modal’",
+      "source_chunk_index": 3,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    }
+  ],
+  "grammar_notes": [
+    {
+      "text": "Woccon uses a decimal number system, unlike the quinary systems found in Algonquian and Muskogean languages of the Southeast. The Woccon words for seven and eight are not formed by additive combinations of two and three (as in quinary systems), but are distinct lexical items. Specifically, the Woccon word for eight is cognate with Catawba dâwasa. The Woccon word for seven is distinct from the Catawba word for seven (wasignúre, from Proto-Siouan *sakuwĩ). This suggests that Woccon retained a specific form for seven that was lost in Catawba, rather than both languages deriving seven and eight from a common pre-Catawba-Woccon additive construction based on two and three.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "The remaining southeastern languages show, for the most part, decimal number systems. Included in this latter group is Catawba... An examination of Catawba number words reveals that there is an exact cognate for the Woccon word for eight, Catawba dâwasa. The Catawba word for seven, on the other hand, is distinct from that found in Woccon and derives instead from a Proto-Siouan root, *sakuwĩ, Catawba wasignúre.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 2,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Catawba, the language most closely related to Woccon, also employs a decimal number system. This contrasts with the assumption that most Southeastern indigenous languages possessed quinary systems. The numerical structure of Woccon is therefore aligned with its Siouan relatives (specifically Catawba) rather than the areal pattern of quinary counting seen in Algonquian and Muskogean languages.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "The remaining southeastern languages show, for the most part, decimal number systems. Included in this latter group is Catawba which, as amply demonstrated by Carter himself, is the language most closely related genetically to Woccon.",
+      "grammar_lineage": "proto_siouan_catawban",
+      "source_chunk_index": 2,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon number words for seven and eight appear to follow a quinary (base-5) derivation pattern common in Southeastern languages, where seven is derived from 'two' and eight from 'three'. However, the attested forms show an apparent reversal: 'two' is Num-perre and 'eight' is Nupsau, while 'three' is Nam-mee and 'seven' is Nommis-sau. This suggests either a historical restructuring of the number system or a transcription error by John Lawson, as the expected morphological relationship between the roots for two/three and seven/eight is inverted in the record.",
+      "source_page": 567,
+      "source_page_end": 567,
+      "source_excerpt": "Woccon also shows this pattern, but with an apparent reversal; Num-perre ‘two’, Nupsau ‘eight’, Nam-mee ‘three’, Nommis-sau ‘seven’. While it might be the case that this reversal represents a genuine historical restructuring of the number system, a simpler explanation is that this situation represents an error by Lawson.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 1,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon numerals for 'seven' and 'eight' are analyzed as subtractive formations, meaning '(ten) lacking two' or 'two away from (ten)'. This pattern is attested in Woccon and Catawba, and is common in other Siouan languages (Crow, Dakota, Hidatsa, Mandan, Winnebago). The form for 'eight' (Nupsau) derives from the root for 'two'. The form for 'seven' involves the root *sakuwĩ (Proto-Siouan) which underwent phonological reduction in Catawba/Woccon lineages. In the phrase 'twice a week' (yabsigré napéré), the element 'sig' is identified as the root for 'seven', combined with 'yab' (day) and the suffix 're' (independent modal).",
+      "source_page": 568,
+      "source_page_end": 568,
+      "source_excerpt": "Given the existence of Catawba dâwasa ‘eight’ alongside Woccon Nupsau ‘eight’... the most logical explanation of their origin would be that they represent subtractive formations... Zeyrek and Rankin (1982) note the existence of such constructions for one or more of the number words ‘seven’, ‘eight’, and ‘nine’ in Crow, Dakota, Hidatsa, Mandan, and Winnebago, as well as Catawba and Woccon.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 3,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The suffix 're' functions as an independent modal marker. It is attested in the compound form 'yabsigré' (analyzed as yab 'day' + sig 'seven' + re 'independent modal'), appearing in the phrase 'yabsigré napéré' meaning 'twice a week'.",
+      "source_page": 568,
+      "source_page_end": 568,
+      "source_excerpt": "An unaffixed, and somewhat shortened form of the root for seven is perhaps to be seen in yabsigré napéré ‘twice a week’ (Gatschet 1900:536) where yabsigré may be analyzed as yab ‘day’ + sig ‘seven’ + re ‘independent modal’.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 3,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "pronunciation_notes": [],
+  "cultural_notes": [],
+  "audit": {
+    "raw_lexicon_count": 10,
+    "kept_lexicon_count": 9,
+    "dropped_missing_fields": [],
+    "dropped_duplicates": [
+      {
+        "woccon": "Nupsau",
+        "english": "eight",
+        "reason": "duplicate_woccon_and_english"
+      }
+    ],
+    "dropped_non_dict": 0,
+    "kept_catawba_count": 0
+  }
+}

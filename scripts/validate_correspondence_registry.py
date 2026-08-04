@@ -21,8 +21,8 @@ from woccon_reconstruction.comparative_utils import (  # noqa: E402
     registry_rules,
 )
 
-RULE_KINDS = {"orthographic", "sister_wc", "diachronic_psc", "diachronic_ps"}
-STATUSES = {"established", "tentative", "singleton"}
+RULE_KINDS = {"orthographic", "sister_wc", "diachronic_psc", "diachronic_ps", "morphological_wc"}
+STATUSES = {"established", "tentative", "singleton", "morphological"}
 NON_DEFAULT_ENVS = {
     "word-initial",
     "word-medial",

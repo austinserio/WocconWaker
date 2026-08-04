@@ -362,6 +362,27 @@ class BulkStatusRequest(BaseModel):
     status: str
 
 
+class PendingCatawbaOut(BaseModel):
+    id: str
+    source_document_id: Optional[str] = None
+    catawba: str
+    english: str
+    pos: str
+    woccon_cited: Optional[str] = None
+    source_url: Optional[str] = None
+    status: str
+    reviewer_notes: Optional[str] = None
+    source_page: Optional[int] = None
+    source_page_end: Optional[int] = None
+    source_excerpt: Optional[str] = None
+    provenance_status: Optional[str] = None
+    citation: Optional[CitationOut] = None
+    created_at: datetime
+
+    class Config:
+        from_attributes = True
+
+
 class CanonicalRuleOut(BaseModel):
     id: str
     category: str

@@ -1,0 +1,58 @@
+{
+  "source_path": "Articles/Woccon by Carter.pdf",
+  "source_url": "https://drive.google.com/file/d/1709qKAVgUD1opM8tIhdAO9LiR6F5CNnC/view",
+  "content_language": "woccon",
+  "lexicon_entries": [],
+  "grammar_notes": [
+    {
+      "text": "Claim: The Woccon suffix [-wa] (or [-wauremau] in compound forms) is a modal suffix marking potential states, cognate with the Catawba modal suffix [-we]. Evidence: Woccon 'Wawawa' (snow) is analyzed as containing this suffix, paralleling Catawba 'waʔwowe' (it may snow). Similarly, Woccon 'Yawowa' (rain) parallels 'Wawawa' and contains the same modal suffix. Morpheme Breakdown: Woccon 'Wawawa' = *wa- (snow root) + -wa (modal/potential suffix); Catawba 'waʔwowe' = *waʔ- (snow root) + -we (modal suffix). Use: This suffix can be applied to nominal roots to indicate potentiality or possibility of the state denoted by the noun (e.g., 'it may snow'). Caveats: The analysis relies on the assumption that the final [-wa] in 'Wawawa' and 'Yawowa' is distinct from the root and corresponds to the Catawba [-we]. The source notes that 'Yawowa' parallels 'Wawawa' in structure.",
+      "source_page": 174,
+      "source_page_end": 174,
+      "source_excerpt": "(19) W Wawawa snow; C waʔ, waʔwə snow, waʔwowe it may snow. The Woccon word apparently contains a suffix cognate to the Catawba [-we], a modal suffix marking potential states. (20) W Yup-se rum, Yawowa rain; C yə, yahe, ye, yehiyə water. The Woccon form Yawowa rain parallels the form Wawawa snow and again contains the modal suffix.",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 6,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "CLAIM: The Proto-Catawban (Coastal Catawban) root for the number 'two' incorporates the predicative suffix [-re] in its citation form. This is a shared innovation between Woccon and Catawba, distinguishing them from other Siouan branches where the root appears alone. EVIDENCE: Woccon citation form for 'two' includes [-re]; Catawba citation form includes [-re]. In Woccon, various compounds show the root alone, indicating [-re] is an added predicative marker in the base citation form. STRUCTURE: Root + [-re] (predicative suffix). USE: When citing the number 'two' in isolation or as a predicate, the suffix [-re] is attached. In compound formations, the bare root may be used. CAVEATS: This is a specific morphological innovation of the Coastal Catawban branch (Woccon/Catawba). The source notes that while the citation form has [-re], compounds may revert to the root alone.",
+      "source_page": 180,
+      "source_page_end": 180,
+      "source_excerpt": "For example, the citation form of the number two in both languages has incorporated the predicative suffix [-re], although various compounds in Woccon show the root alone.",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 19,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Woccon utilizes a 'Ten + One' additive construction for the numeral eleven, cognate with broader Siouan patterns. Evidence: The Woccon form 'Tonne hauk pea' is analyzed as a compound of 'Tonne' (one), 'hauk' (plus/additive marker), and 'pea' (ten). The root 'pea' is identified as cognate with Catawba [pičanə] (ten) and appears in the Woccon form 'Winnop' (twenty), analyzed as [pi ~ wi] (ten) + [nup] (two). Structure: [Numeral-1] + [Additive-Particle] + [Numeral-10]. Use: To construct the number eleven. Caveats: This analysis relies on the hypothesis that Lawson transposed numbers or recorded errors; 'hauk' is proposed as cognate with Lakhota [akhe] (and/plus).",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Lawson's Woccon forms are as follows: ... Tonne hauk pea eleven ... The Woccon Tonne hauk pea looks quite plausible as eleven in the light of the fact that the Catawba word for ten is [pičanə]. The Woccon form thus looks like Tonne one, hauk plus, and pea ten, where the latter root is cognate, in part, with the corresponding form in Catawba. Support for this latter possibility is seen in the Woccon form Winnop twenty, which can now be analyzed as a compound of [pi ~ wi] ten and [nup] two.",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 16,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Woccon utilizes a 'More Than + One' construction for the numeral eleven, cognate with Lakhota patterns. Evidence: The Woccon form 'Sonne noponne' is analyzed as 'Sonne' (more than) + 'noponne' (one). 'Sonne' is proposed as cognate with Lakhota [sapa] (more than), which contracts to [sąm] in forms like [sąm wąži] (eleven). Structure: [Comparative-Particle] + [Numeral-1]. Use: An alternative construction for the number eleven. Caveats: This analysis assumes Lawson recorded 'Sonne noponne' as ten (an error) or that it represents a variant for eleven/thirteen depending on interpretation of 'nomme'. The text suggests 'Sonne nomme' might mean thirteen, implying 'Sonne noponne' is eleven.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Examination of another Lakhota pattern for the formulation of higher numerals may help to resolve these problems: [sąm wąži] eleven ... The form [sąm] is a regular contraction of [sapa] more than. ... Second, Woccon had two roots for one, Tonne and noponne. Third, Lawson recorded two different forms for eleven: ... and Sonne noponne, where Sonne is possibly cognate with Lakhota [sapa].",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 16,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "pronunciation_notes": [],
+  "cultural_notes": [],
+  "audit": {
+    "raw_lexicon_count": 0,
+    "kept_lexicon_count": 0,
+    "dropped_missing_fields": [],
+    "dropped_duplicates": [],
+    "dropped_non_dict": 0,
+    "kept_catawba_count": 0
+  }
+}

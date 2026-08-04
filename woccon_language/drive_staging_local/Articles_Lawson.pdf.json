@@ -1,0 +1,2571 @@
+{
+  "source_path": "Articles/Lawson.pdf",
+  "source_url": "https://drive.google.com/file/d/18iQMnCm3QE5615FuK5zFEQuO3YhkhPw9/view",
+  "content_language": "woccon",
+  "lexicon_entries": [
+    {
+      "woccon": "Hickerau",
+      "english": "the black House",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 23,
+      "source_excerpt": "three more Indian Cabins, call'd in the Indian Tongue, Hickerau, by the English Traders, the black House",
+      "source_chunk_index": 26,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Wee quo Whom",
+      "english": "Falls of Neus-Creek",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 59,
+      "source_excerpt": "I take this to be the Falls of Neus-Creek, called by the Indians, Wee quo Whom.",
+      "source_chunk_index": 67,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Enoe-Will",
+      "english": "Our Guide and Landlord",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 57,
+      "source_excerpt": "Our Guide and Landlord Enoe-Will was of the best and most agreeable Temper...",
+      "source_chunk_index": 64,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Chenco",
+      "english": "a Sport... carry'd on with a Staff and a Bowl made of Stone",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 57,
+      "source_excerpt": "addicted to a Sport called Chenco, which is carry'd on with a Staff and a Bowl...",
+      "source_chunk_index": 64,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Perkoson",
+      "english": "low Ground",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 57,
+      "source_excerpt": "lay in a rich Perkoson, or low Ground, that was hard-by a Creek...",
+      "source_chunk_index": 64,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Chattookau",
+      "english": "N. W. Branch of Neus-River",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 60,
+      "source_excerpt": "called by the Indians, Chattookau, which is the N. W. Branch of Neus-River.",
+      "source_chunk_index": 70,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Bonny",
+      "english": "crying out (likely a greeting or call for attention)",
+      "pos": "interjection",
+      "pronunciation": null,
+      "source_page": 70,
+      "source_excerpt": "came two Indians to us, with their Bows and Arrows, crying Bonny, Bonny.",
+      "source_chunk_index": 80,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Skerry",
+      "english": "Stop",
+      "pos": "interjection",
+      "pronunciation": null,
+      "source_page": 71,
+      "source_excerpt": "calling to him Skerry, presently several Indians came in Sight of us",
+      "source_chunk_index": 81,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Bonny",
+      "english": "Friendship / Peace / Good-Will",
+      "pos": "interjection",
+      "pronunciation": null,
+      "source_page": 71,
+      "source_excerpt": "made great Signs of Friendship, saying Bonny, Bonny",
+      "source_chunk_index": 81,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Tutcocks",
+      "english": "Gannet",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 137,
+      "source_excerpt": "Gannet. Tutcocks.",
+      "source_chunk_index": 151,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Swaddle-bills",
+      "english": "Shear-water",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 137,
+      "source_excerpt": "Shear-water. Swaddle-bills.",
+      "source_chunk_index": 151,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Men",
+      "english": "Great black pied Gull",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 137,
+      "source_excerpt": "Great black pied Gull. Men.",
+      "source_chunk_index": 151,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Sheldrakes",
+      "english": "Marsh-hens",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 137,
+      "source_excerpt": "Marsh-hens. Sheldrakes.",
+      "source_chunk_index": 151,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Bald Faces",
+      "english": "Blue Peter's",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 137,
+      "source_excerpt": "Blue Peter's. Bald Faces.",
+      "source_chunk_index": 151,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Water Witch, or Ware Coot",
+      "english": "Sand-birds",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 137,
+      "source_excerpt": "Sand-birds. Water Witch, or Ware Coot.",
+      "source_chunk_index": 151,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Hogoo",
+      "english": "Taste",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "it is the Ordering thereof which gives a Hogoo to that Weed, rather than any Natural Relish it possesses",
+      "source_chunk_index": 192,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Quiogozon",
+      "english": "House (specifically the house of the King, Conjurer, and old Men where rituals occur)",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 211,
+      "source_excerpt": "...amongst their Idols and dead Kings in their Quiogozon for several Days...",
+      "source_chunk_index": 238,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Quera",
+      "english": "good Spirit",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 211,
+      "source_excerpt": "...the Quera, or good Spirit, has been very kind to the English Men...",
+      "source_chunk_index": 238,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Yaupon",
+      "english": "Tea",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 221,
+      "source_excerpt": "drinking vast Quantities of their Yaupon or Tea",
+      "source_chunk_index": 254,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Caffena-Tree",
+      "english": "Yaupon",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 221,
+      "source_excerpt": "saw the Yaupon or Caffena-Tree",
+      "source_chunk_index": 254,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Tonne",
+      "english": "One",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 225,
+      "source_excerpt": "English. Tuskeruro. Pampticough. Woccon. One Unche Weembot Tonne",
+      "source_chunk_index": 260,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Num-perre",
+      "english": "Two",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 225,
+      "source_excerpt": "Two Necte Neshinnauh Num-perre",
+      "source_chunk_index": 260,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Nam-mee",
+      "english": "Three",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 225,
+      "source_excerpt": "Three Ohs-sah Nish-wonner Nam-mee",
+      "source_chunk_index": 260,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Punnum-punne",
+      "english": "Four",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 225,
+      "source_excerpt": "Four Untoc Yau-Ooner Punnum-punne",
+      "source_chunk_index": 260,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Webtau",
+      "english": "Five",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 225,
+      "source_excerpt": "Five Ouch-whe Umperren Webtau",
+      "source_chunk_index": 260,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Is-sto",
+      "english": "Six",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 225,
+      "source_excerpt": "Six Houeyoc Who-yeoc Is-sto",
+      "source_chunk_index": 260,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Nommis-sau",
+      "english": "Seven",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 225,
+      "source_excerpt": "Seven Chauh-noc Top-po-osh Nommis-sau",
+      "source_chunk_index": 260,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Nupsau",
+      "english": "Eight",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 225,
+      "source_excerpt": "Eight Nec-kara Nau-haush-shoo Nupsau",
+      "source_chunk_index": 260,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Yottoha",
+      "english": "Yesterday",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 230,
+      "source_excerpt": "English. Tuskeruro. Woccon. Yesterday Oousotto Yottoha",
+      "source_chunk_index": 263,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Tontarinte",
+      "english": "How many",
+      "pos": "interrogative",
+      "pronunciation": null,
+      "source_page": 230,
+      "source_excerpt": "How many Ut-tewots Tontarinte",
+      "source_chunk_index": 263,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Untateawa",
+      "english": "How far",
+      "pos": "interrogative",
+      "pronunciation": null,
+      "source_page": 230,
+      "source_excerpt": "How far Untateawa",
+      "source_chunk_index": 263,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Quauke",
+      "english": "Will you go along with me",
+      "pos": "verb_phrase",
+      "pronunciation": null,
+      "source_page": 230,
+      "source_excerpt": "Will you go Unta hah Quauke along with me",
+      "source_chunk_index": 263,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Yuppa",
+      "english": "Go you",
+      "pos": "verb_phrase",
+      "pronunciation": null,
+      "source_page": 230,
+      "source_excerpt": "Go you Its warko Yuppa me",
+      "source_chunk_index": 263,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Mothei",
+      "english": "Give it me",
+      "pos": "verb_phrase",
+      "pronunciation": null,
+      "source_page": 230,
+      "source_excerpt": "Give it me Cotshau Mothei",
+      "source_chunk_index": 263,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Cuttaune",
+      "english": "That's all",
+      "pos": "phrase",
+      "pronunciation": null,
+      "source_page": 230,
+      "source_excerpt": "That's all Ut chat Cuttaune",
+      "source_chunk_index": 263,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Ishewounaup",
+      "english": "A Cubit length",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 230,
+      "source_excerpt": "A Cubit length Kihoosocca Ishewounaup",
+      "source_chunk_index": 263,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Caure",
+      "english": "Dead",
+      "pos": "adjective",
+      "pronunciation": null,
+      "source_page": 230,
+      "source_excerpt": "Dead Whaharia Caure",
+      "source_chunk_index": 263,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Wattape",
+      "english": "A Gourd or Bottle",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 230,
+      "source_excerpt": "A Gourd or Utchaawa Wattape Bottle",
+      "source_chunk_index": 263,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "watse Tontaunete",
+      "english": "A lazy Fellow",
+      "pos": "noun_phrase",
+      "pronunciation": null,
+      "source_page": 230,
+      "source_excerpt": "A lazy Fellow Wattattoo watse Tontaunete",
+      "source_chunk_index": 263,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Oukwockaninniwock",
+      "english": "Englishman is thirsty",
+      "pos": "sentence",
+      "pronunciation": null,
+      "source_page": 230,
+      "source_excerpt": "Englishman is Oukwockaninniwock thirsty",
+      "source_chunk_index": 263,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Nau hou hoore-ene",
+      "english": "I will sell you Goods very cheap",
+      "pos": "sentence",
+      "pronunciation": null,
+      "source_page": 230,
+      "source_excerpt": "I will sell you Wausthanocha Nau hou hoore-ene Goods very cheap",
+      "source_chunk_index": 263,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Nonnupper",
+      "english": "All the Indians are drunk",
+      "pos": "sentence",
+      "pronunciation": null,
+      "source_page": 230,
+      "source_excerpt": "All the Indians Connaugh jost twane Nonnupper are drunk",
+      "source_chunk_index": 263,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Noccoo Eraute",
+      "english": "Have you got any thing to eat",
+      "pos": "sentence",
+      "pronunciation": null,
+      "source_page": 230,
+      "source_excerpt": "Have you got Utta-ana-wox Noccoo Eraute any thing to eat",
+      "source_chunk_index": 263,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Waurepa",
+      "english": "I am sick",
+      "pos": "sentence",
+      "pronunciation": null,
+      "source_page": 230,
+      "source_excerpt": "I am sick Connauwox Waurepa",
+      "source_chunk_index": 263,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Oos-skinna",
+      "english": "A Fish-Hook",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 230,
+      "source_excerpt": "A Fish-Hook Oos-skinna",
+      "source_chunk_index": 263,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Oon est nonne it quost",
+      "english": "Don't lose it",
+      "pos": "sentence",
+      "pronunciation": null,
+      "source_page": 230,
+      "source_excerpt": "Don't lose it Oon est nonne it quost",
+      "source_chunk_index": 263,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Intom",
+      "english": "A Tobacco-pipe",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 230,
+      "source_excerpt": "A Tobacco-pipe Oosquaana Intom",
+      "source_chunk_index": 263,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Aucummato",
+      "english": "I remember it",
+      "pos": "sentence",
+      "pronunciation": null,
+      "source_page": 230,
+      "source_excerpt": "I remember it Oonutsauka Aucummato",
+      "source_chunk_index": 263,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Sauhau",
+      "english": "Let it alone",
+      "pos": "sentence",
+      "pronunciation": null,
+      "source_page": 230,
+      "source_excerpt": "Let it alone Tnotsaurauweek Sauhau",
+      "source_chunk_index": 263,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Yonne",
+      "english": "Peaches",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 230,
+      "source_excerpt": "Peaches Roo-ooe Yonne",
+      "source_chunk_index": 263,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Rootau-ooe",
+      "english": "Walnuts",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 230,
+      "source_excerpt": "Walnuts Rootau-ooe",
+      "source_chunk_index": 263,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Rootau Nimmia",
+      "english": "Hickery Nuts",
+      "pos": "noun_phrase",
+      "pronunciation": null,
+      "source_page": 230,
+      "source_excerpt": "Hickery Nuts Rootau Nimmia",
+      "source_chunk_index": 263,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Wottiyau",
+      "english": "A Jew's-Harp",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 230,
+      "source_excerpt": "A Jew's-Harp Ooratsa Wottiyau",
+      "source_chunk_index": 263,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Merrauka",
+      "english": "I forget it",
+      "pos": "sentence",
+      "pronunciation": null,
+      "source_page": 230,
+      "source_excerpt": "I forget it Merrauka",
+      "source_chunk_index": 263,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Hothooka",
+      "english": "Northwest-Wind",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 230,
+      "source_excerpt": "Northwest-Wind Hothooka",
+      "source_chunk_index": 263,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Wawawa",
+      "english": "Snow",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 230,
+      "source_excerpt": "Snow Acaunque Wawawa",
+      "source_chunk_index": 263,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Tsaure",
+      "english": "Cockles",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 231,
+      "source_excerpt": "except one, which is Tsaure, Cockles, which is in both Tongues the same, and nothing else.",
+      "source_chunk_index": 264,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Winnick Keshuse",
+      "english": "Christmas",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 232,
+      "source_excerpt": "Indians have a distinct Name for Christmas which they call Winnick Keshuse, or the Englishmans Gods Moon.",
+      "source_chunk_index": 265,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Winnick Keshuse",
+      "english": "the Englishmans Gods Moon",
+      "pos": "noun phrase",
+      "pronunciation": null,
+      "source_page": 232,
+      "source_excerpt": "Indians have a distinct Name for Christmas which they call Winnick Keshuse, or the Englishmans Gods Moon.",
+      "source_chunk_index": 265,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Husquenawing",
+      "english": "a custom amongst them [regarding young Men]",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 232,
+      "source_excerpt": "There is one most abominable Custom amongst them, which they call Husquenawing their young Men",
+      "source_chunk_index": 265,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    }
+  ],
+  "grammar_notes": [
+    {
+      "text": "Lawson observes that Woccon (and neighboring Tuskerora) languages are 'deficient' in Moods and Tenses, implying a limited or non-existent inflectional system for these categories compared to European languages. He notes that speakers are 'just able to make one another understand readily what they talk about,' suggesting reliance on context or simple structures rather than complex grammatical marking.",
+      "source_page": 231,
+      "source_page_end": 231,
+      "source_excerpt": "as an Account how imperfect they are in their Moods and Tenses, has been given by several already... their Languages or Tongues are so deficient, that you cannot suppose the Indians ever could express themselves in such a Flight of Stile... They are so far from it, that they are but just able to make one another understand readily what they talk about.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 264,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Lawson claims that the phonemes /l/ and /f/ are absent from Woccon and other Indian speech he encountered ('I never knew them in any Indian Speech I have met withal'). This suggests a phonological constraint excluding these consonants from the native inventory.",
+      "source_page": 231,
+      "source_page_end": 231,
+      "source_excerpt": "As for the two Consonants L and F, I never knew them in any Indian Speech I have met withal",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 264,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Lawson describes a sociolinguistic phenomenon of 'abbreviating their Speech' during great Councils and Debates. This abbreviated style is so distinct that 'young Men do not understand what they treat about,' indicating a register or stylistic variation that may involve ellipsis, specific lexical choices, or syntactic compression distinct from everyday speech.",
+      "source_page": 231,
+      "source_page_end": 231,
+      "source_excerpt": "they have such a Way of abbreviating their Speech, when in their great Councils and Debates, that the young Men do not understand what they treat about, when they hear them argue.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 264,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "pronunciation_notes": [
+    {
+      "text": "The consonants L and F are reported as absent from the Woccon language inventory by Lawson.",
+      "source_page": 231,
+      "source_page_end": null,
+      "source_excerpt": "As for the two Consonants L and F, I never knew them in any Indian Speech I have met withal",
+      "source_chunk_index": 264,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "cultural_notes": [
+    {
+      "text": "The Sewee Indians practiced fire-hunting by firing cane swamps to drive out game such as bear, deer, and turkeys, taking particular stands to kill them.",
+      "source_page": 10,
+      "source_page_end": null,
+      "source_excerpt": "When we approach'd nearer the Place, we found it to be some Sewee Indians firing the Cane Swamps, which drives out the Game, then taking their particular Stands, kill great Quantities of both Bear, De",
+      "source_chunk_index": 13,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Indians were susceptible to European diseases like smallpox. In extreme fever, they would fling themselves into water, which shut up pores and hindered evacuation of pestilential matter, often leading to death.",
+      "source_page": 10,
+      "source_page_end": null,
+      "source_excerpt": "the Small-Pox has destroy'd many thousands of these Natives, who no sooner than they are attack'd with the violent Fevers, and the Burning which attends that Distemper, fling themselves over Head in t",
+      "source_chunk_index": 13,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Indians had skilled practitioners who used remedies from roots, barks, berries, and nuts strung on a thread like a pomander, worn around the neck. An Indian physician could heal an Englishman for the value of a match-coat.",
+      "source_page": 10,
+      "source_page_end": null,
+      "source_excerpt": "Practitioners that have extraordinary Skill and Success in removing those morbifick Qualities which afflict 'em, not often going above 100 Yards from their Abode for their Remedies, some of their chie",
+      "source_chunk_index": 13,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Indians allow English traders to take what they need from their houses in their absence, leaving small gratuities (tobacco, paint, beads) in lieu of payment. Theft among themselves is unpracticed; they only receive spoils from foreigners.",
+      "source_page": 17,
+      "source_page_end": null,
+      "source_excerpt": "the Indians allowing it practicable to the English Traders, to take out of their Houses what they need in their Absence, in Lieu whereof they most commonly leave some small gratuity of Tobacco, Paint,",
+      "source_chunk_index": 20,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Granaries are built on posts, daubed with clay/loom to keep out insects. Doors are small (slender man can creep in) and cemented with earth when leaving home to prevent theft, ensuring granaries remain in the same posture.",
+      "source_page": 17,
+      "source_page_end": null,
+      "source_excerpt": "supported with eight Feet or Posts... well daub'd within and without upon Laths, with Loom or Clay... small Door at the gable End... cementing the Door up with the same Earth, when they take Corn out ",
+      "source_chunk_index": 20,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Peaches are made into a 'Quiddony' and formed into 'Loves' like barley-cakes. Cut into thin slices and dissolved in water, they make a grateful acid beneficial in fevers.",
+      "source_page": 17,
+      "source_page_end": null,
+      "source_excerpt": "Peaches being made into a Quiddony, and so made up into Loves like Barley-Cakes, these cut into thin Slices, and dissolv'd in Water, makes a very grateful Acid, and extraordinary beneficial in Fevers",
+      "source_chunk_index": 20,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Santee Indians prepared barbecued venison by having a woman tear the meat into pieces with her teeth, placing it in a mortar, beating it to rags, and then stewing it with water and other ingredients to create a savory dish.",
+      "source_page": 18,
+      "source_page_end": null,
+      "source_excerpt": "They came out to meet us... made us very welcome with fat barbecu'd Venison, which the Woman of the Cabin took and tore in Pieces with her Teeth, so put it into a Mortar, beating it to Rags, afterward",
+      "source_chunk_index": 21,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The King of the Santee Nation visited with his chief Doctor, who wore a match-coat made of turkey feathers that resembled deep silk shag. The doctor had lost his nose due to the pox.",
+      "source_page": 18,
+      "source_page_end": null,
+      "source_excerpt": "At these Cabins came to visit us the King of the Santee Nation. He brought with him their chief Doctor or Physician, who was warmly and neatly clad with a Match-Coat, made of Turkies Feathers... This ",
+      "source_chunk_index": 21,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The text describes a disease prevalent among Native Americans, similar to syphilis (Lues Venerea) or 'Yawes,' characterized by nocturnal limb pains, botches, and ulcers, but distinct in not beginning with gonorrhea. It was often contracted through contact with English traders.",
+      "source_page": 18,
+      "source_page_end": null,
+      "source_excerpt": "not but the Natives of America have for many Ages... been afflicted with a Distemper much like the Lues Venerea... different in this only; for I never could learn, that this Country-Distemper, or Yawe",
+      "source_chunk_index": 21,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The disease was considered epidemical in these parts of America, attributed to causes such as immoderate drinking of rum, cold nights, bad housing, wetting the feet, and eating large quantities of pork.",
+      "source_page": 18,
+      "source_page_end": null,
+      "source_excerpt": "It is epidemical, visiting these Parts of America, which is often occasion'd thro' the immoderate drinking of Rum... cold Nights Lodging, and bad open Houses, and more chiefly by often wetting the Fee",
+      "source_chunk_index": 21,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Funeral rites involve raising a smooth mound of earth (mole or pyramid) topped with an umbrella-like structure supported by nine stakes. Gourds and feathers are hung around the grave. The body is dried in the sun on bark, anointed with a red root powder mixed with bear's oil to preserve hair and prevent lice, then placed on crotches and covered with pine or cypress bark.",
+      "source_page": 21,
+      "source_page_end": null,
+      "source_excerpt": "The manner of their Interment is thus: A Mole or Pyramid of Earth is rais'd... On the Top thereof is an Umbrella... supported by nine Stakes... lay the Corps upon a Piece of Bark in the Sun... mix'd w",
+      "source_chunk_index": 24,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Santee King is described as the most absolute Indian ruler in the area, possessing the authority to put any of his people to death for faults he judges worthy of such punishment. This absolute authority is noted as rare among these groups, who typically do not act by a determinative voice in their laws regarding murder or great crimes. Instead, justice is handled through actual revenge: the injured party or their nearest kindred prosecutes by inflicting mischief on the offender or their nearest relation until fully satisfied. This revenge can be bought off with beads, tobacco, and other commodities.",
+      "source_page": 20,
+      "source_page_end": null,
+      "source_excerpt": "The Santee King... is the most absolute Indian Ruler... He can put any of his People to Death... they act not (commonly) by a determinative Voice in their Laws... but take this Method; him to whom the",
+      "source_chunk_index": 23,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Priests and Conjurers are described as trades that meet in one person, often with a spice of quackship. They are not admitted to practice until years and experience of repeated services have wrought their esteem amongst the nations. The Indians are described as an easy, credulous people, notoriously cheated by these figures.",
+      "source_page": 20,
+      "source_page_end": null,
+      "source_excerpt": "the Indians being an easy, credulous People, and most notoriously cheated by their Priests and Conjurers, both Trades meeting ever in one Person... the Priest and Conjurers being never admitted to the",
+      "source_chunk_index": 23,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "A Woccon sorcerer performed an exorcism to determine the status of their fighting men. The ritual involved dressing in a clean white deer-skin, blindfolding, surrounding a central fire three times, and retreating into the woods for about half an hour. This was repeated a second time, during which a swarm of large flies flew around the fire and then fell into it, being consumed. The sorcerer then made a 'huge Lilleloo' (likely a loud cry or howl), became feeble, sweaty, and unable to stand, before recovering to deliver a prophecy that the men were near a river and would return safely in a specific number of days. The prophecy proved true.",
+      "source_page": 24,
+      "source_page_end": null,
+      "source_excerpt": "these People, (being held to be a great Sorcerer amongst 'em) went to know what Posture their fighting Men were in. His Exorcism was carry'd on thus: He dress'd himself in a clean white dress'd Deer-S",
+      "source_chunk_index": 27,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Funeral rites involve a chief mourner (nearest kin) clad in moss with a stick, keeping a mournful ditty for three or four days with a face blackened by pitch, pine smoke, and bear's oil. The mourner praises the deceased's feats. Once flesh is mellow, it is removed from bones, which are cleaned, anointed, and preserved. The skull is wrapped in cloth woven from possum hair. Bones are kept in a wooden box, oiled and cleansed annually, allowing descendants to possess ancestors' bones for generations.",
+      "source_page": 22,
+      "source_page_end": null,
+      "source_excerpt": "Some of his nearest of Kin brings all the temporal Estate... This Relation is the chief Mourner, being clad in Moss... keeping a mournful Ditty for three or four Days... As soon as the Flesh grows mel",
+      "source_chunk_index": 25,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Memorial mounds are created for Indians slain in battle. A heap of stones (or sticks if stones are unavailable) is built at the site of death. Every passing Indian adds a stone to the heap as a sign of respect for the deceased hero.",
+      "source_page": 22,
+      "source_page_end": null,
+      "source_excerpt": "They have other Sorts of Tombs; as where an Indian is slain, in that very Place they make a Heap of Stones... to this Memorial, every Indian that passes by, adds a Stone, to augment the Heap, in Respe",
+      "source_chunk_index": 25,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Hunting practices include the use of an artificial deer head mask. The mask is made from a buck's head with horns scraped and hollowed for lightness. The skin is left to attach to shoulders, lined with hoops and laths to hold it open for the arm. The eyes are preserved to look alive. The hunter wears a match-coat of deer skin with hair on.",
+      "source_page": 22,
+      "source_page_end": null,
+      "source_excerpt": "always carrying with him an artificial Head to hunt withal: They are made of the Head of a Buck... The Skin is left to the setting on of the Shoulders... They have a Way to preserve the Eyes, as if li",
+      "source_chunk_index": 25,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Hunters wear stalking heads (deer disguises) so realistic that they have mistaken each other for deer and killed one another. This practice is forbidden in populous nations due to the risk of fratricide.",
+      "source_page": 23,
+      "source_page_end": null,
+      "source_excerpt": "In these Habiliments an Indian will go as near a Deer as he pleases... so that they have kill'd an Indian instead of a Deer... for which Reason they allow not of that Sort of Practice, where the Natio",
+      "source_chunk_index": 26,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Marriage involves a man taking a woman to live with him, make bread, and assist in household tasks. The woman's father is referred to as 'Father's-in-Law'.",
+      "source_page": 23,
+      "source_page_end": null,
+      "source_excerpt": "the old Man had given him a young Indian Girl... to lie with him, make Bread, and to be necessary in what she was capable to assist him in... he call'd him so [Father's-in-Law]",
+      "source_chunk_index": 26,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Indian cabins are described as being infested with fleas, often more so than dog kennels.",
+      "source_page": 23,
+      "source_page_end": null,
+      "source_excerpt": "where was Millions of Fleas, the Indian Cabins being often fuller of such Vermin, than any Dog-Kennel",
+      "source_chunk_index": 26,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Seretee (Santee) Indians were at war against the Hooks and Backhooks nations near the mouth of the Winyan River. Those left at home were typically old people and children.",
+      "source_page": 23,
+      "source_page_end": null,
+      "source_excerpt": "The Seretee or Santee Indians were gone to War against the Hooks and Backhooks Nations... Those that were left at Home, (which are commonly old People and Children)",
+      "source_chunk_index": 26,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Congaree people are described as kind and affable to the English. The Queen provided rarities such as Loblolly made with Indian Corn and dried Peaches. They keep tame Storks and Cranes, breeding them like domestic fowl. There is significant physical and linguistic diversity between neighboring tribes, even those only 10-20 miles apart. Women marry young (12-14 years). English traders often take Indian women as bedfellows to preserve friendship, secure provisions, and learn the language quickly.",
+      "source_page": 29,
+      "source_page_end": null,
+      "source_excerpt": "The Congerees are kind and affable to the English, the Queen being very kind, giving us what Rarities her Cabin afforded, as Loblolly made with Indian Corn, and dry'd Peaches. These Congerees have abu",
+      "source_chunk_index": 32,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon women smoked tobacco frequently, similar to most other Indigenous groups in the region. They used pipes with heads carved from stone, capable of holding an ounce of tobacco, though some were smaller. For eating, they possessed large wooden spoons comparable in size to small ladles, but they rarely used them, preferring to scoop meat from bowls using their fingers.",
+      "source_page": 30,
+      "source_page_end": null,
+      "source_excerpt": "The Women smoak much Tobacco, (as most Indians do.) They have Pipes, whose Heads are cut out of Stone, and will hold an Ounce of Tobacco... They have large wooden Spoons, as big as small Ladles, which",
+      "source_chunk_index": 33,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon travel customs dictated that they did not begin their journeys until the sun had risen an hour or two high, allowing it to evaporate the dew from the earth. They prioritized camping near water sources ('Run of Water') for convenience whenever possible.",
+      "source_page": 30,
+      "source_page_end": null,
+      "source_excerpt": "the Indians never setting forward 'till the Sun is an Hour or two high, and hath exhall'd the Dew from the Earth... We lay all Night by a Run of Water, as we always do, (if possible) for the Convenien",
+      "source_chunk_index": 33,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "A traditional medical practice involved treating infant colic ('Cholick') by infusing a specific root in water within a gourd. The mother would take the infusion into her mouth and spurt it into the infant's mouth to provide relief.",
+      "source_page": 30,
+      "source_page_end": null,
+      "source_excerpt": "she had a young Child, which was much afflicted with the Cholick; for which Distemper she infus'd a Root in Water, which was held in a Goard; this she took into her Mouth, and spurted it into the Infa",
+      "source_chunk_index": 33,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Wateree Chickanee Indians are described as tall people who are 'great Pilferers' and 'lazy idle People'. They are more populous than the Congarees but do not understand each other's speech. They live in 'dark smoaky Holes' (cabins) and are poor in English effects, using bows and arrows instead of guns.",
+      "source_page": 32,
+      "source_page_end": null,
+      "source_excerpt": "We went eight Miles farther, and came to the Wateree Chickanee Indians... The people of the Nation are likely tall Persons, and great Pilferers... This Nation is much more populous than the Congerees.",
+      "source_chunk_index": 35,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon (referred to as 'these Indians') practice strict hospitality protocols. Indian Kings always entertain travelers, whether English or Indian. It is considered a great affront if travelers pass by their cabins and stay at another Indian's house. Upon entering a cabin, the Queen (or Caffetta's Wife) sets victuals before the guests immediately as a compliment.",
+      "source_page": 28,
+      "source_page_end": null,
+      "source_excerpt": "The Indian Kings always entertaining Travellers, either English, or Indian; taking it as a great Affront, if they Pass by their Cabins... The Queen set Victuals before us, which good compliment they u",
+      "source_chunk_index": 31,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon settlement consists of not more than a dozen houses, with other straggling plantations scattered up and down the country. They are seated upon a small branch of the Santee River. The area features curious dry marshes and savannas.",
+      "source_page": 28,
+      "source_page_end": null,
+      "source_excerpt": "The Town consists not of above a dozen Houses, they having other stragling Plantations up and down the Country, and are seated upon a small Branch of Santee-River. Their Place hath curious dry Marshes",
+      "source_chunk_index": 31,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon population is small, having lost many members to internal broils and, most significantly, smallpox. The disease swept away whole towns, exacerbated by what the author describes as 'immoderate Government of themselves in their Sickness.' This pattern of loss due to smallpox is noted as common among savages who traded with the English.",
+      "source_page": 28,
+      "source_page_end": null,
+      "source_excerpt": "These Indians are small People, having lost much of their former Numbers, by intestine Broils; but most by the Small-pox... occasion'd by the immoderate Government of themselves in their Sickness... N",
+      "source_chunk_index": 31,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon gather Chinkapin nuts in winter in great quantities, drying them and storing them in large baskets. They also gather Hickory nuts, which they beat between two great stones, sift, and use to thicken venison broth. The shells precipitate to the bottom while the kernel, like flour, mixes with the liquor. Both nuts can be made into meal for soup with water or meat broth.",
+      "source_page": 28,
+      "source_page_end": null,
+      "source_excerpt": "We found here good Store of Chinkapin-Nuts... drying them; so keep these Nuts in great Baskets for their Use; likewise Hickerie-Nuts, which they beat betwixt two great Stones, then sift them, so thick",
+      "source_chunk_index": 31,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Infants are swaddled hard on a flat board with a roll on the forehead to straighten the body and limbs, and to flatten the head. This practice is believed to strengthen sight for hunting at a distance. Marriage customs involve girls freely choosing mates from age 12-13, changing partners often until capable of domestic affairs.",
+      "source_page": 34,
+      "source_page_end": null,
+      "source_excerpt": "They use a Roll, which is placed upon the Babe's Forehead... This Method makes the Child's Body and Limbs as straight as an Arrow... The Instrument... makes the Child's Head flat... Indian's Sight was",
+      "source_chunk_index": 37,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Waxsaw Indians are described as being of extraordinary stature and are called 'flat Heads' by their neighbors. This name is attributed to a practice in infancy where nurses would lay the back part of the children's heads on a bag of sand.",
+      "source_page": 33,
+      "source_page_end": null,
+      "source_excerpt": "These Indians are of an extraordinary Stature, and call'd by their Neighbors flat Heads, which seems a very suitable Name for them. In their Infancy, their Nurses lay the Back-part of their Children's",
+      "source_chunk_index": 36,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Waxsaw Indians are noted for their hospitality and feasting. They entertained a lost member of Lawson's party respectfully and sent a messenger to invite the rest of the group, expressing wonder that they would stay with 'poor Sort of Indians' (the Woccon) rather than with them.",
+      "source_page": 33,
+      "source_page_end": null,
+      "source_excerpt": "They had entertain'd him very respectfully, and sent that Indian to invite us amongst them, wondring that we would not take up our Quarters with them, but make our Abode with such a poor Sort of India",
+      "source_chunk_index": 36,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Waxsaw Indians prepared food including stewed peaches and green corn that is preserved in their cabins before it is ripe, then sodden and boiled when used. This food is described as a 'pretty sort of Food, and a great Increaser of the Blood.'",
+      "source_page": 33,
+      "source_page_end": null,
+      "source_excerpt": "bringing (immediately) stewed Peaches and green Corn, that is preserv'd in their Cabins before it is ripe, and sodden and boil'd when they use it, which is a pretty sort of Food, and a great Increaser",
+      "source_chunk_index": 36,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Marriage involves a graduation of degrees and ceremonies. Parents and the King agree on the match. Pre-marital cohabitation/travel is common. Divorce is easy: the man can turn her away, or if she leaves, a price/fine is paid to the husband. Polygyny exists among war captains/great men, sometimes with girls they cannot physically use. Adultery is handled by the rival paying a fine (trifles) to the husband, after which animosity ends. Sometimes husbands 'rent' wives to others. Trading girls are distinguished by a particular tonsure and are hired for use.",
+      "source_page": 35,
+      "source_page_end": null,
+      "source_excerpt": "The Flos Virginis... is never valued by these Savages. When a Man and Woman have gone through their Degrees... then it is that the Man makes his Addresses... Parents of both Parties... agree... Man ma",
+      "source_chunk_index": 38,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Waxsaw (Waccamaw) social structure included specialized roles such as a dedicated cook in large resort houses. This cook was noted for exceptional cleanliness, washing hands before cooking, and producing high-quality food ('White-Bread') comparable to English standards. Marriage customs involved initial promiscuity ('Brothel-House') followed by monogamous constancy in later years.",
+      "source_page": 36,
+      "source_page_end": null,
+      "source_excerpt": "his own Cabin (very often) being the chiefest Brothel-House... At our Waxsaw Landlord's Cabin, was a Woman employ'd in no other Business than Cookery... She made us as White-Bread as any English could",
+      "source_chunk_index": 40,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Feasts were held to commemorate plentiful corn harvests and supplicate for future produce. These events involved masquerades and were attended by ambassadors from neighboring tribes (e.g., Sapona). The feast house was a specialized, large, pyramidal structure thatched with sedge and rushes, distinct from bark-covered dwellings. It featured low doors requiring stooping and white cane benches. A chief man was assigned to preserve the structure.",
+      "source_page": 36,
+      "source_page_end": null,
+      "source_excerpt": "This Feast was held in Commemoration of the plentiful Harvest of Corn... These Revels are carried on in a House made for that purpose... resembles a large Hay-Rick... artificially thatch'd with Sedge ",
+      "source_chunk_index": 40,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Women and girls performed a circular dance around a fire, arranged by stature with the tallest leading. They wore horse-bells on their legs and hawk's bells on their necks. Two old men accompanied them on drum and gourd rattle, singing a mournful song about their former greatness, ancestors' exploits, and moral laws. These festivals served as oral tradition for younger generations, covering topics like the Great Deluge, immortality of the soul, and rewards for deeds.",
+      "source_page": 39,
+      "source_page_end": null,
+      "source_excerpt": "cel of Women and Girls... circular Dance... Horse-Bells... Hawk's Bells... mournful Ditty... Remembrance of their former Greatness... Traditional Relation... great Deluge, the Immortality of the Soul",
+      "source_chunk_index": 43,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The dance involved a stamping motion similar to treading on bellows. The women danced for over six hours, becoming very sweaty. The author's landlady, usually discreet, was compelled by custom to dance vigorously. Spectators worked on cooking loblolly pots and meat while watching.",
+      "source_page": 39,
+      "source_page_end": null,
+      "source_excerpt": "way of Dancing, is nothing but a sort of stamping Motion... treading upon Founders Bellows... above six Hours... white Lather... Landlady was the Ringleader... Spectators do not neglect their Business",
+      "source_chunk_index": 43,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon hold old age in high veneration. When an aged man speaks, no one interrupts him; the company listens with continued silence and exact demeanor. This respect extends to all discourse: no one opens their mouth until the speaker has finished. Even when greeting a guest, speakers proceed from high rank to low (King, then War-Captain, etc.), with no one speaking to the guest until their superior has finished their salutation.",
+      "source_page": 37,
+      "source_page_end": null,
+      "source_excerpt": "Old Age being held in as great Veneration amongst these Heathens... Whensoever an Aged Man is speaking, none ever interrupts him... the Company yielding a great deal of Attention to his Tale, with a c",
+      "source_chunk_index": 41,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon women are described as non-confrontational. If provoked or affronted by husbands or others, they do not scold but instead resent the indignity through silent tears or by refusing food.",
+      "source_page": 37,
+      "source_page_end": null,
+      "source_excerpt": "Amongst Women, it seems impossible to find a Scold; if they are provok'd, or affronted, by their Husbands, or some other, they resent the Indignity offer'd them in silent Tears, or by refusing their M",
+      "source_chunk_index": 41,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon are characterized by deliberation and wariness, free from haste or impetuosity. They determine no business of moment without great deliberation and are content with common accidents of nature (losses, bad weather, poverty) rather than seeking more than what is common.",
+      "source_page": 37,
+      "source_page_end": null,
+      "source_excerpt": "Festination proceeds from the Devil... a Passion the Indians seem wholly free from; they determining no Business of Moment without a great deal of Deliberation and Wariness. None of their Affairs appe",
+      "source_chunk_index": 41,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon (referred to as Wisack Indians in this excerpt) practiced a form of marriage or courtship described as 'expeditious,' where a man would take a girl he liked as a bed-fellow with minimal courtship, compared to the behavior of Foot-Guards with Trulls in Salisbury-Court.",
+      "source_page": 40,
+      "source_page_end": null,
+      "source_excerpt": "hold of the Girl he liked best, and took her that Night for his Bed-Fellow, making as short Courtship and expeditious Weddings, as the Foot-Guards us'd to do with the Trulls in Salisbury-Court.",
+      "source_chunk_index": 44,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The land in the Woccon territory is described as red marl, durable and fertile, capable of producing corn stalks as thick as a man's leg.",
+      "source_page": 40,
+      "source_page_end": null,
+      "source_excerpt": "Next we shall treat of the Land hereabouts, which is a Marl as red as Blood... Here were Corn-Stalks in their Fields as thick as the Small of a Man's Leg",
+      "source_chunk_index": 44,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon possessed large iron pots, which Lawson speculated came from a shipwreck, suggesting proximity to the ocean or a great river despite his initial belief that no navigable stream was near.",
+      "source_page": 40,
+      "source_page_end": null,
+      "source_excerpt": "there being by my Bed-side one of the largest Iron Pots I had ever seen in America... makes me guess it came from some Wreck, and that we were nearer the Ocean",
+      "source_chunk_index": 44,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon (Wisacks) interacted with Southward Indians who spoke a little English and traded backwards and forwards. They also had State Houses or Theaters in their towns along the road to Sapona.",
+      "source_page": 40,
+      "source_page_end": null,
+      "source_excerpt": "met with a Southward Indian... spoke a little English... met with several Towns of Indians, each Town having its Theater or State House",
+      "source_chunk_index": 44,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon (and neighboring groups) practiced extensive sweating rituals for healing. They constructed a temporary stove using reeds or wands bent umbrella-fashion, covered with skins and matchcoats. Heated stones or bark were placed inside to generate intense heat. A pot of water containing a specific herb (described as bearing a silver tassel, resembling Aurea Virga) was used; the herb was rubbed on the head and temples to preserve sight and strengthen the brain.",
+      "source_page": 42,
+      "source_page_end": null,
+      "source_excerpt": "The Indians of these Parts use Sweating very much. If any Pain seize their Limbs or Body, immediately they take Reeds, or small Wands, and bend them Umbrella-Fashion... There is a Pot of Water in the ",
+      "source_chunk_index": 46,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Scratching a War-Captain on the shoulder upon departure from a cabin was considered a very great compliment among the Woccon.",
+      "source_page": 42,
+      "source_page_end": null,
+      "source_excerpt": "At his Departure from the Cabin, the Man of the House scratch'd this War-Captain on the Shoulder, which is look'd upon as a very great Compliment among them.",
+      "source_chunk_index": 46,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Congerees and Savannas are described as a famous, warlike, and friendly nation of Indians living at the south end of the Ashly River. A Woccon War-Captain was traveling to visit them.",
+      "source_page": 42,
+      "source_page_end": null,
+      "source_excerpt": "Thus we parted, he being on his Journey to the Congerees, and Savannas, a famous, warlike, friendly Nation of Indians, living to the South-End of Ashly River.",
+      "source_chunk_index": 46,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon (referred to as Esaws in this context) practiced a specific medical treatment for lameness involving incision with a reed instrument set with rattle-snake teeth, followed by bathing the wound with warm water spurted from the mouth, and applying a poultice of dried, scraped, and beaten Sassafras root.",
+      "source_page": 43,
+      "source_page_end": null,
+      "source_excerpt": "In the Morning, he desired to see the lame Man's affected Part... pull'd out an Instrument, somewhat like a Comb, which was made of a split Reed, with 15 Teeth of Rattle-Snakes... scratch'd the place ",
+      "source_chunk_index": 48,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon leatherwork was noted for its ingenuity; a chief demonstrated leather gloves he had made, which were considered very ingeniously done despite being his first trial.",
+      "source_page": 43,
+      "source_page_end": null,
+      "source_excerpt": "shewing us, that Night, a pair of Leather-Gloves, which he had made; and comparing them with ours, they prov'd to be very ingeniously done, considering it was the first Tryal.",
+      "source_chunk_index": 48,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "News traveled swiftly among the Woccon and neighboring tribes (Esaws, Sugeree), allowing information to spread over 20 days in advance of travelers' arrival.",
+      "source_page": 43,
+      "source_page_end": null,
+      "source_excerpt": "It is very odd, that News should fly so swiftly among these People... having heard that we were coming, above 20 days before.",
+      "source_chunk_index": 48,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon (referred to as Sapona-Indian in the text) used stone sweating-houses (bagnios) for treating pains in the joints caused by cold or traveling. They also used a powder from a stone (zoar) blown into the eyes to strengthen sight and brain, a practice attributed to a notable hunter. The community had a one-eyed King who practiced conjuration/necromancy, which was believed to have stopped a violent North West wind.",
+      "source_page": 49,
+      "source_page_end": null,
+      "source_excerpt": "Near the Town... are several Bagnios, or Sweating-Houses, made of Stone... especially, for any Pains in the Joints... Powder, blown into the Eyes, strengthen'd the Sight and Brain... one-ey'd King... ",
+      "source_chunk_index": 54,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Indians in the region carefully preserve the bones of the flesh they eat and burn them. They believe that if they omitted this custom, the game would leave their country, and they would not be able to maintain themselves by hunting.",
+      "source_page": 52,
+      "source_page_end": null,
+      "source_excerpt": "All the Indians hereabouts carefully preserve the Bones of the Flesh they eat, and burn them, as being of Opinion, that if they omitted that Custom, the Game would leave their Country, and they should",
+      "source_chunk_index": 57,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon men wore mustaches or whiskers, a practice noted as rare among Indians.",
+      "source_page": 1,
+      "source_page_end": null,
+      "source_excerpt": "these Indians wear Mustachoes, or Whiskers, which is rare; by reason the Indians are a Peo-",
+      "source_chunk_index": 58,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Keyauwee people practice matrilineal inheritance. The text states that 'the Female Issue carrying the Heritage, for fear of Imposters,' indicating that lineage and leadership (such as the kingship held by Keyauwees Jack through marriage to the Queen) are traced through the female line to ensure legitimacy.",
+      "source_page": 51,
+      "source_page_end": null,
+      "source_excerpt": "He got this Government by Marriage with the Queen; the Female Issue carrying the Heritage, for fear of Imposters; the Savages well knowing, how much Frailty possesses the Indian Women, betwixt the Gar",
+      "source_chunk_index": 56,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Indians in the region use lead ore to paint their faces. They obtain this material from neighboring mountains. The text notes they are ignorant of metal refining and are content with realgar, but utilize the raw ore for cosmetic or ritual body painting.",
+      "source_page": 51,
+      "source_page_end": null,
+      "source_excerpt": "These Indians make use of Lead-Ore, to paint their Faces withal, which they get in the neighbouring Mountains. As for the refining of Metals, the Indians are wholly ignorant of it, being content with ",
+      "source_chunk_index": 56,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Keyauwees Jack, identified as the King of the Keyauwee people, is described as a 'Congeree-Indian' who ran away as a boy. He acquired his position through marriage to the Queen, illustrating the political dynamics between the Congaree and Keyauwee groups.",
+      "source_page": 51,
+      "source_page_end": null,
+      "source_excerpt": "it was my Lot to be at the House of Keyauwees Jack, who is King of that People. He is a Congeree-Indian, and ran away when he was a Boy. He got this Government by Marriage with the Queen",
+      "source_chunk_index": 56,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Sissipahau Indians dwell upon the Hau-River (also called Reatkin by some). The text notes that Indians differ in the names of places according to their several Nations.",
+      "source_page": 54,
+      "source_page_end": null,
+      "source_excerpt": "It is call'd Hau-River, from the Sissipahau Indians, who dwell upon this Stream... the Indians differing in the Names of Places, according to their several Nations.",
+      "source_chunk_index": 60,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon (and other local Indians) practiced a specific method of preparing game, described as the 'Wood-cock Fashion,' which involved cooking animals without removing the internal organs (guts). Examples provided include young fawns boiled in their amniotic sacs and hares stewed with their guts and skin intact.",
+      "source_page": 53,
+      "source_page_end": null,
+      "source_excerpt": "The Indians dress most things after the Wood-cock Fashion, never taking the Guts out... Two young Fawns... boil'd in the same slimy Bags... one of the Country-Hares, stew'd with the Guts in her Belly",
+      "source_chunk_index": 59,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "A cultural practice among the 'Sinnagers' (likely Saponi or related Siouan groups) involved mutilating prisoners by cutting away half their feet. The procedure involved raising the skin, cutting the foot, and wrapping the skin over the stumps to facilitate healing, thereby disabling escape and leaving a traceable impression.",
+      "source_page": 53,
+      "source_page_end": null,
+      "source_excerpt": "The Indian that put us in our Path, had been a Prisoner amongst the Sinnagers... although they had cut his Toes, and half his Feet away, which is a Practice common amongst them.",
+      "source_chunk_index": 59,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Social structure included a Queen who had a daughter by a former husband. This daughter was noted for her beauty and an 'Air of Majesty,' contrasting with the general demeanor of other Indians, and she was kind to the English visitors.",
+      "source_page": 53,
+      "source_page_end": null,
+      "source_excerpt": "the Queen had a Daughter by a former Husband, who was the beautifullest Indian I ever saw, and had an Air of Majesty with her... She was very kind to the English",
+      "source_chunk_index": 59,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon (referred to as Shoccories mixed with Enoe-Indians) kept many roosters (cocks) but seldom more than one hen. Roosters were sometimes taken for offerings to their God (identified by Lawson as the Devil). The text describes a ritualistic struggle of a rooster intended for sacrifice, noting that it bled more than usual, which the Indians observed with amusement when Lawson cooked and ate the bird instead, effectively 'cheating the Devil'.",
+      "source_page": 56,
+      "source_page_end": null,
+      "source_excerpt": "The Indians keep many Cocks, but seldom above one Hen... I conjectur'd, that he was design'd for an Offering to their God, who, they say, hurts them, (which is the Devil.)... we cook'd him, and eat hi",
+      "source_chunk_index": 62,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon (or Tuskeruros) held a view that religious conversion and learning to read/write ('make Paper speak') was suitable for the young, but not for the elderly. An elder stated he was 'too much in Years to think of a Change' and deemed it 'not proper for Old People to admit of such an Alteration,' though he offered his 14-year-old son for such instruction.",
+      "source_page": 59,
+      "source_page_end": null,
+      "source_excerpt": "He made me a very sharp Reply... But as for himself, he was too much in Years to think of a Change, esteeming it not proper for Old People to admit of such an Alteration. However, he told me, If I wou",
+      "source_chunk_index": 67,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Tuskeruro housing architecture varied by context. While they commonly used houses with 'round Tops,' in this specific hunting quarter, they built houses with Pine-Bark in a 'Ridge-Fashion' (likely gabled or peaked roofs) rather than the usual round style.",
+      "source_page": 59,
+      "source_page_end": null,
+      "source_excerpt": "They had made themselves Streets of Houses, built with Pine-Bark, not with round Tops, as they commonly use, but Ridge-Fashion",
+      "source_chunk_index": 67,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon (or related Carolina Siouan groups described by Lawson) played a sport called 'Chenco', involving a staff and a stone bowl trundled on a smooth place like a bowling green.",
+      "source_page": 57,
+      "source_page_end": null,
+      "source_excerpt": "These Indians are fortify'd in, as the former, and are much addicted to a Sport called Chenco, which is carry'd on with a Staff and a Bowl made of Stone, which they trundle upon a smooth Place, like a",
+      "source_chunk_index": 64,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Indians performed a ritual at a large hollow stone by putting tobacco into its concavity and spitting after it. The reason for this action was not disclosed to the observer.",
+      "source_page": 57,
+      "source_page_end": null,
+      "source_excerpt": "In our way, there stood a great Stone about the Size of a large Oven, and hollow; this the Indians took great Notice of, putting some Tobacco into the Concavity, and spitting after it. I ask'd them th",
+      "source_chunk_index": 64,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Indians used drums and rattles to sing and serenade guests, continuing the music until morning to welcome them to their town.",
+      "source_page": 57,
+      "source_page_end": null,
+      "source_excerpt": "He brought some of his chief Men into his Cabin, and 2 of them having a Drum, and a Rattle, sung by us, as we lay in Bed, and struck up their Musick to serenade and welcome us to their Town.",
+      "source_chunk_index": 64,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Burial ceremonies are similar to those of the Santees, involving a great feast at the interment of the corpse.",
+      "source_page": 60,
+      "source_page_end": null,
+      "source_excerpt": "There happen'd also to be a Burial of one of their Dead, which Ceremony is much the same with that of the Santees, who make a great Feast at the Interment of their Corps.",
+      "source_chunk_index": 70,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Medical treatment for fits involved laying the patient on their belly, making a small incision with rattle-snake teeth, and sucking out black conglutinated blood and serum.",
+      "source_page": 60,
+      "source_page_end": null,
+      "source_excerpt": "The Doctor who was sent for to assist her, laid her on her Belly, and made a small Incision with Rattle-Snake-Teeth; then laying his Mouth to the Place, he suck'd out near a Quart of black conglutinat",
+      "source_chunk_index": 70,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The tail of a beaver was considered a choice food.",
+      "source_page": 60,
+      "source_page_end": null,
+      "source_excerpt": "Our Landlord gave us the Tail of a Bever, which was a choice Food.",
+      "source_chunk_index": 70,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Shad fish were prepared by barbecuing.",
+      "source_page": 60,
+      "source_page_end": null,
+      "source_excerpt": "we met an Indian that had got a parcel of Shad-Fish ready barbaku'd.",
+      "source_chunk_index": 70,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Indians cleared plots of ground by surrounding them with large timber trees they were unable to fell, using the trees to shade cornfields from the sun.",
+      "source_page": 70,
+      "source_page_end": null,
+      "source_excerpt": "We saw several Plots of Ground clear'd by the Indians, after their weak manner, compass'd round with great Timber Trees, which they are no-wise able to fell, and so keep the Sun from Corn-Fields very ",
+      "source_chunk_index": 80,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Indians used acorns as a food source, stored in baskets.",
+      "source_page": 70,
+      "source_page_end": null,
+      "source_excerpt": "took away a Basket of Acorns",
+      "source_chunk_index": 80,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The word 'Bonny' was used repeatedly by the Woccon to signify friendship, peace, and good-will. It was spoken while making signs of friendship and during peace negotiations. The location where peace was concluded was named 'Mount-Bonny' by the author.",
+      "source_page": 71,
+      "source_page_end": null,
+      "source_excerpt": "made great Signs of Friendship, saying Bonny, Bonny... they still cry'd, Bonny, Bonny... told us it was Bonny on shoar... told us Bonny... Testimony of their Love and Good-Will... called it Mount-Bonn",
+      "source_chunk_index": 81,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The word 'Skerry' was used as a command to stop or halt, specifically in a threatening context involving raised guns.",
+      "source_page": 71,
+      "source_page_end": null,
+      "source_excerpt": "calling to him Skerry... call'd out, Skerry, taking up our Guns, and threatening to shoot at them",
+      "source_chunk_index": 81,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Throwing beads into a boat is a sign of great love and friendship among the Woccon.",
+      "source_page": 71,
+      "source_page_end": null,
+      "source_excerpt": "threw Beads into our Boat, which is a Sign of great Love and Friendship",
+      "source_chunk_index": 81,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Women are described as the most industrious sex, producing cloth from cotton, wool, and flax. They marry young (13-14), with those waiting until 20 considered 'stale maids'. They are very fruitful and have easy childbirth. Both sexes are spare of body, not choleric, and handle misfortune with stoicism except for the loss of close relations. Women are skilled in canoe management and assist in planting.",
+      "source_page": 84,
+      "source_page_end": null,
+      "source_excerpt": "The Women are the most industrious Sex in that Place... The Christian Natives of Carolina are a straight, clean-limb'd People... They marry very young; some at Thirteen or Fourteen... The Women are ve",
+      "source_chunk_index": 97,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Indians are considered the best physicians for treating bites from venomous creatures, including rattlesnakes. This knowledge includes the use of four sorts of Snake-Roots, which were discovered through Indigenous knowledge.",
+      "source_page": 128,
+      "source_page_end": null,
+      "source_excerpt": "The Indians are the best Physicians for the Bite of these and all other venomous Creatures of this Country. There are four sorts of Snake-Roots already discover'd, which Knowledge came from the Indian",
+      "source_chunk_index": 142,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The text describes various shellfish and crabs found in the region, including Skellops, Man of Noses, Wilks (Periwinkles), Sea-Snail-Horns, Fidlars, Runners, Spanish Oysters, Flattings, Finger-Fish, Shrimps, Cockles, and Muscles. It notes that 'Man of Noses' are valued by the indigenous people for increasing vigor in men and making barren women fruitful, though the author disputes the necessity of this aid. Muscles are eaten by Indians after boiling for five or six hours to tenderize them.",
+      "source_page": 162,
+      "source_page_end": 162,
+      "source_excerpt": "The Skellops, if well dress'd, are a pretty Shell-Fish... Man of Noses are a Shell-Fish commonly found amongst us. They are valued for increasing Vigour in Men, and making barren Women fruitful... Mus",
+      "source_chunk_index": 177,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "When asked about the origin of their ancestors who first inhabited the country, the Woccon people point westward and state: 'Where the Sun sleeps, our Forefathers came thence.' The author notes that at that distance, this direction may be reckoned amongst the Eastern Parts of the World. Additionally, the author describes them as a 'shifting, wandering People.'",
+      "source_page": 170,
+      "source_page_end": null,
+      "source_excerpt": "And, to this day, they are a shifting, wandering People; for I know... when you ask them whence their Fore-Fathers came, that first inhabited the Country, they will point to the Westward and say, Wher",
+      "source_chunk_index": 188,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon and other North Carolina Indians practiced infant body shaping by lacing the body hard down to a board, which served as their only cradle. This practice resulted in a slightly flat body shape.",
+      "source_page": 171,
+      "source_page_end": null,
+      "source_excerpt": "Their Bodies are a little flat, which is occasion'd, by being laced hard down to a Board, in their Infancy. This is all the Cradle they have...",
+      "source_chunk_index": 189,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Infants were anointed with bear's oil and a color like burnt cork from infancy to fill pores and help endure weather extremes. This practice continued for a long time.",
+      "source_page": 171,
+      "source_page_end": null,
+      "source_excerpt": "Their Colour is of a tawny, which would not be so dark, did they not dawb themselves with Bears Oil, and a Colour like burnt Cork. This is begun in their Infancy...",
+      "source_chunk_index": 189,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Hair was greased frequently with bear's fat to nourish it and cause fast growth. For fine appearances, a red powder from a Scarlet Root found near the Ridge of Mountains was mixed into the bear's oil.",
+      "source_page": 171,
+      "source_page_end": null,
+      "source_excerpt": "...greasing their Hair (so often as they do) with Bears Fat... Amongst the Bears Oil (when they intend to be fine) they mix a certain red Powder, that comes from a Scarlet Root...",
+      "source_chunk_index": 189,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon did not use tobacco as snuff or chew it, but were great smokers. They believed the 'Ordering' (curing process) gave the tobacco its 'Hogoo' (taste), rather than the natural relish of the green plant. They differed from European methods of curing.",
+      "source_page": 173,
+      "source_page_end": null,
+      "source_excerpt": "Although they are great Smokers, yet they never are seen to take it in Snuff, or chew it... it is the Ordering thereof which gives a Hogoo to that Weed",
+      "source_chunk_index": 192,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon men typically had little facial hair, plucking it by the roots. However, they wore 'Tail-Clouts' to cover nakedness, and several men had significant hair on their privities. One middle-aged man was observed to be hairy all down his back with hairs over an inch long.",
+      "source_page": 173,
+      "source_page_end": null,
+      "source_excerpt": "They have no Hairs on their Faces... continually plucking it away... several of the Men have a deal of Hair thereon [privities]... I once saw a middle-aged Man, that was hairy all down his Back",
+      "source_chunk_index": 192,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Deformities and disabilities were rare. A blind man was led by a string attached to a girl, woman, or boy, and made to carry burdens on his back, serving as a pack animal.",
+      "source_page": 173,
+      "source_page_end": null,
+      "source_excerpt": "scarce any, Deformed, or Cripples... lead him with a Girl, Woman, or Boy, by a String; so they put what Burdens they pleased upon his Back",
+      "source_chunk_index": 192,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Indians were believed to have superior eyesight, day and night. It was alleged that smoke from Pitch-Pine, which they chiefly burned, preserved and strengthened the eyes due to the volatile, balsamic nature of the turpentine smoke.",
+      "source_page": 173,
+      "source_page_end": null,
+      "source_excerpt": "No People have better Eyes... Smoke of the Pitch-Pine... does both preserve and strengthen the Eyes... volatile Part of the Turpentine... friendly, balsamick Nature",
+      "source_chunk_index": 192,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon let their nails grow very long, considering this the intended use for nails, and laughed at Europeans who presumably cut them.",
+      "source_page": 173,
+      "source_page_end": null,
+      "source_excerpt": "They let their Nails grow very long, which, they reckon, is the Use Nails are design'd for, and laugh at the Europeans",
+      "source_chunk_index": 192,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon practice a ritual involving an image of a famous deceased warrior. Young men are forbidden from approaching the image by elders, who claim the warrior has returned to observe their work. If they work well, the warrior will speak to the 'good Spirit' to ensure plenty of corn and make the young men expert hunters and mighty warriors. The King and old men sit around the image in profound respect and uninterrupted silence, which Lawson notes is a key method for inducing youth to obey.",
+      "source_page": 175,
+      "source_page_end": null,
+      "source_excerpt": "The Image none of the young Men dare approach; for the old ones will not suffer them to come near him, but tell them, that he is some famous Indian Warriour, that died a great while ago, and now is co",
+      "source_chunk_index": 194,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Feasts involve masquerades that begin at night. A fire is made in the middle of the largest house (often the King's or War-Captain's dwelling). Two men sit on a mat: one with a gourd rattle containing beans, the other with a drum made of an earthen pot covered with dressed deer-skin. They sing a song described as 'unsavoury Jargon' with no air, but with precise cadences and voice raising, maintaining exact agreement in note and tune.",
+      "source_page": 175,
+      "source_page_end": null,
+      "source_excerpt": "At these Feasts... the Masquerades begin at Night... There is commonly a Fire made in the middle of the House... where sit two Men on the Ground, upon a Mat; one with a Rattle, made of a Gourd... the ",
+      "source_chunk_index": 194,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Dancing is performed with extreme physical exertion. Lawson observes groups of thirty or more dancing until they drop down with sweat, comparing it to water being poured down their backs. This hard labor is used to train them to endure fatigue.",
+      "source_page": 175,
+      "source_page_end": null,
+      "source_excerpt": "As for their Dancing... I have seen thirty odd together a dancing, and every one dropp'd down with Sweat, as if Water had been poured down their Backs. They use those hard Labours, to make them able t",
+      "source_chunk_index": 194,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon people held large feasts attended by towns within fifty or sixty miles, functioning as markets for buying and selling commodities. Gaming was a central activity, often resulting in significant financial loss or gain. A unique social custom involved losers becoming servants to winners until their relations or themselves could pay a ransom to redeem them. Losers displayed no dejection or melancholy, laughing and appearing content regardless of the outcome. Disputes over the legality of gaming were non-existent.",
+      "source_page": 176,
+      "source_page_end": null,
+      "source_excerpt": "At these Feasts, they meet from all the Towns within fifty or sixty Miles round, where they buy and sell several Commodities... I have known several of them play themselves away, so that they have rem",
+      "source_chunk_index": 195,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The chief game played was a form of arithmetic using fifty-one small split reeds, about seven inches long and the thickness of a small bent. The objective was to quickly determine the number of reeds held and thrown to an opponent. Expert players could accurately count throws ten times in succession. A good set of these reeds was valued at the price of a dressed doe-skin. Other games included using persimmon kernels or stones as dice, and a bat-and-ball game resembling trap-ball.",
+      "source_page": 176,
+      "source_page_end": null,
+      "source_excerpt": "Their chiefest Game is a sort of Arithmetick, which is managed by a Parcel of small split Reeds... They are fifty one in Number... A good Sett of these Reeds, fit to play withal, are valued and sold f",
+      "source_chunk_index": 195,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon dwellings were described as wigwams or cabins built of bark. They were constructed in a round, oven-like shape specifically to prevent damage from hard gales of wind. The fire was maintained in the middle of the house, with a hole at the top of the roof for ventilation.",
+      "source_page": 176,
+      "source_page_end": null,
+      "source_excerpt": "These Savages live in Wigwams, or Cabins built of Bark, which are made round like an Oven, to prevent any Damage by hard Gales of Wind. They make the Fire in the middle of the House, and have a Hole a",
+      "source_chunk_index": 195,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Food is common property throughout kinship relations and often the whole town, especially in hunting quarters where all fare alike regardless of who killed the game. In cases of loss (e.g., fire), the community holds a feast. A speaker announces the loss and the victim's friendship to the group, urging aid. Attendees then give presents (beads, ronoak, peak, skins, furs) often exceeding the loss value.",
+      "source_page": 178,
+      "source_page_end": null,
+      "source_excerpt": "The Victuals is common, throughout the whole Kindred Relations... if an one of them has suffer'd any Loss... they order the griev'd Person to make a Feast... every Man... throws him down upon the Grou",
+      "source_chunk_index": 197,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon dwellings were constructed using Cypress, red or white Cedar, or Pine-bark. The structure involved bending long poles (Pine, Cedar, Hiccory) warmed in fire, sticking them in the ground in a circular or oval form, binding the tops with Elm bark or tree moss, and covering with bark. These cabins were hot, used for sleeping and sweating, and had unpaved earth floors. Separate structures served as granaries or open-air banqueting houses with reed-hurdles.",
+      "source_page": 177,
+      "source_page_end": null,
+      "source_excerpt": "The Bark they make their Cabins withal, is generally Cypress, or red or white Cedar... In building these Fabricks, they get very long Poles... warm them well in the Fire... stick the thickest ends of ",
+      "source_chunk_index": 196,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Funeral rites involve wrapping the dead in blankets taken from young men, covering them with mats, and placing them in a coffin made of woven reeds or hollow canes. The body is taken to a peach orchard where a funeral oration is given by a Doctor or Conjurer, extolling the deceased's virtues, wealth, and achievements, and describing their journey to the 'Country of Souls' where they will enjoy hunting, women, and freedom from hardship.",
+      "source_page": 180,
+      "source_page_end": null,
+      "source_excerpt": "Shoulders, in a very forlorn manner. After the dead Person has lain a Day and a Night... those that officiate about the Funeral... strip them from their Backs... In these they wrap the dead Bodies... ",
+      "source_chunk_index": 200,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon practice communal labor assistance. If a man needs help building a cabin or making a canoe, the community assists him, viewing it as a duty to prevent societal collapse. There are no fences between cornfields; theft of corn is punished by the elders, who sentence the thief to work for the victim until recompensed. Widows with many children are supported by young men who perform labor they cannot do themselves, though idleness is not permitted.",
+      "source_page": 179,
+      "source_page_end": null,
+      "source_excerpt": "The same Assistance they give to any Man that wants to build a Cabin, or make a Canoe. They say, it is our Duty thus to do... They have no Fence to part one anothers Lots in their Corn-Fields... if an",
+      "source_chunk_index": 198,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon social norms discourage conflict and scolding, contrasting with European behavior which they view as uneasy and discontented. Misfortunes, such as cabin fires, are met with laughter unless lives are lost. Mourning for the dead is serious and prolonged, with duration depending on the dignity of the deceased and the number of relations. Funerals are expensive and ceremonial, with the cost correlating to the status of the deceased.",
+      "source_page": 179,
+      "source_page_end": null,
+      "source_excerpt": "They never fight with one another, unless drunk, nor do you ever hear any Scolding amongst them. They say, the Europeans are always rangling and uneasy... All their Misfortunes and Losses end in Laugh",
+      "source_chunk_index": 198,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon practice secondary burial. After the flesh has rotted from the bones, the bones are cleaned and jointed together. They are then dressed in pure white dressed deer-skins and placed in the 'Quiogozon', a royal tomb or burial place for kings and war-captains. This structure is a large cabin raised at public charge, maintained with form and neatness. A loft about seven feet high holds the bones of princes and great men who have died for several hundred years. Admission requires a payment of money to the rulers. The community reveres the Quiogozon highly and carries the bones with them even when migrating to foreign countries.",
+      "source_page": 182,
+      "source_page_end": null,
+      "source_excerpt": "Now, when the Flesh is rotted and moulder'd from the Bone, they take up the Carcass, and clean the Bones, and joint them together; afterwards, they dress them up in pure white dress'd Deer-Skins, and ",
+      "source_chunk_index": 202,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Funeral ceremonies for grandees involved hiring professional mourners who cried, lamented, and howled like wolves. Women were not accompanied in these ceremonies; wives considered their duty discharged upon their husband's death and would quickly seek new partners. Blood relatives (uncles, brothers, sisters, cousins, sons, daughters) mourned earnestly.",
+      "source_page": 183,
+      "source_page_end": null,
+      "source_excerpt": "If the dead Person was a Grandee, to carry on the Funeral Ceremonies, they hire People to cry and lament over the dead Man... The Women are never accompanied with these Ceremonies after Death... It is",
+      "source_chunk_index": 204,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Lawson describes the physical appearance of Indian women as fine-shaped, tawny complexion, brisk eyes, and soft hands. He notes that while married women might bestow favors without reward, 'Trading Girls' (those who earn money via sexual services) were discernable by their distinct tonsure/haircut.",
+      "source_page": 183,
+      "source_page_end": null,
+      "source_excerpt": "As for the Indian Women... they are as fine-shap'd Creatures... As for the Trading Girls... these are discernable, by the Cut of their Hair; their Tonsure differing from all others",
+      "source_chunk_index": 204,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon people held beliefs about the afterlife where lazy, thievish, or non-warrior individuals were allotted a hellish existence characterized by hunger, cold, troubles, ugly women, snakes, and nasty food. Conversely, they had a concept of heaven. These beliefs were articulated during funeral orations.",
+      "source_page": 181,
+      "source_page_end": null,
+      "source_excerpt": "for those Indians that are lazy, thievish amongst themselves, bad Hunters, and no Warriours... to such they allot, in the next World, Hunger, Cold, Troubles, old ugly Women for their Companions, with ",
+      "source_chunk_index": 201,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon oral historians (referred to as 'Doctors') recited traditions during funerals to mark time and history. Topics included extreme weather events (hot summers, hard winters), epidemics, wars, victories, and the names of war captains. These narratives were consistent across different Indian nations regarding timing and circumstances.",
+      "source_page": 181,
+      "source_page_end": null,
+      "source_excerpt": "he diverts the People with some of their Traditions, as when there was a violent hot Summer, or very hard Winter; when any notable Distempers rag'd amongst them; when they were at War with such and su",
+      "source_chunk_index": 201,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon used a physical recording system consisting of reeds of different lengths with distinct marks. These records were known only to themselves and were used to accurately recall accidents and events from many years or ages ago. This system provided a basis for verifying the accuracy of their oral histories.",
+      "source_page": 181,
+      "source_page_end": null,
+      "source_excerpt": "he produces the Records of the Country, which are a Parcel of Reeds, of different Lengths, with several distinct Marks, known to none but themselves; by which they seem to guess, very exactly, at Acci",
+      "source_chunk_index": 201,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Funeral rites involved multiple speakers (Doctors) telling long stories about the deceased's life and history. After the orations, the corpse was carried to the grave by four young men, attended by relations, the King, old men, and the nation. The grave was six feet deep and eight feet long, lined with tree bark, and featured light-wood or pitch-pine forks driven into the ground at the head and foot to support a ridge-pole.",
+      "source_page": 181,
+      "source_page_end": null,
+      "source_excerpt": "At last, the Corps is brought away from that Hurdle to the Grave, by four young Men, attended by the Relations, the King, old Men, and all the Nation. When they come to the Sepulcre, which is about si",
+      "source_chunk_index": 201,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Marriage and courtship among the Woccon (and neighboring groups described by Lawson) involve strict protocols. When a girl receives a proposal, she informs her parents, who then inform the King if the suitor is a stranger. The King acts as a mediator ('principal Bawd'), advising on the bargain and taking a fee (often rum) to confirm the match. The girl's relatives debate the advantages or disadvantages of the union with great seriousness. If the suitor is from the same town or neighborhood, he negotiates directly with the girl without parental consent. Upon agreement, a specific bed is provided, either in a separate cabin or by moving other young people out to avoid 'spoiling sport'.",
+      "source_page": 184,
+      "source_page_end": null,
+      "source_excerpt": "When any Addresses are made to one of these Girls, she immediately acquaints her Parents therewith, and they tell the King of it... his Majesty commonly being the principal Bawd of the Nation he rules",
+      "source_chunk_index": 205,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Among the Woccon and other Native American groups described, children belong to the mother's lineage. If a couple separates, all children remain with the mother, even if she marries another man. This matrilineal custom makes it difficult for European fathers to reclaim their children for Christian upbringing.",
+      "source_page": 185,
+      "source_page_end": null,
+      "source_excerpt": "it is a certain Rule and Custom, amongst all the Savages of America, that I was ever acquainted withal, to let the Children always fall to the Woman's Lot; for it often happens, that two Indians that ",
+      "source_chunk_index": 206,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon marriage customs involve a formal proposal process. A suitor (or his representative) approaches the woman's parents or nearest relatives to propose the match. The relatives respond that they will 'consider' it, which serves as a temporary answer until a second meeting where the marriage is debated before elders and potentially the King and great men.",
+      "source_page": 185,
+      "source_page_end": null,
+      "source_excerpt": "When any young Indian has a Mind for such a Girl to his Wife, he, or some one for him, goes to the young Woman's Parents... The Relations reply, they will consider of it, which serves for a sufficient",
+      "source_chunk_index": 206,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Marriage requires the consent of the young woman; parents do not force children into marriage. The groom pays a bride price, which varies based on the woman's beauty. If the groom cannot pay immediately but is a good hunter, the couple may cohabit as betrothed without sexual relations until the debt is paid. This custom is strictly observed.",
+      "source_page": 186,
+      "source_page_end": null,
+      "source_excerpt": "If it be agreed on, and the young Woman approve thereof, (for these Savages never give their Children in Marriage, without their own Consent) the Man pays so much for his Wife; and the handsomer she i",
+      "source_chunk_index": 207,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Incest with a sister or very near relative is punishable by burning the body and throwing the ashes into the river. However, marrying two sisters or a brother's wife is permitted. Marriage is not binding beyond mutual agreement; either party may leave for frivolous reasons. If a man takes a woman previously bought by another, he must reimburse the former husband. If the woman is a widow whose husband died in debt, the new husband assumes that debt.",
+      "source_page": 186,
+      "source_page_end": null,
+      "source_excerpt": "For if an Indian lies with his Sister, or any very near Relation, his Body is burnt, and his Ashes thrown into the River... yet an Indian is allow'd to marry two Sisters, or his Brothers Wife... The M",
+      "source_chunk_index": 207,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Sodomy is unknown among the Woccon; they have no word for it in their language.",
+      "source_page": 186,
+      "source_page_end": null,
+      "source_excerpt": "Although these People are call'd Savages, yet Sodomy is never heard of amongst them, and they are so far from the Practice of that beastly and loathsome Sin, that they have no Name for it in all their",
+      "source_chunk_index": 207,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "In Woccon society, adultery laws place the burden of satisfaction on the male offender, not the woman. The man must provide satisfaction to the injured husband; failure to do so puts his life in danger. Once satisfied, animosity ends, and the husband is pleased, while the rival is mocked for being discovered. The community views women as weak creatures easily persuaded by men, thus blaming the man for lacking passion control. Women's work includes cooking, making mats, baskets, and possum-hair girdles. They do not plant corn among the Woccon (unlike the Iroquois), leaving plantation work to women and slaves while men hunt or wander.",
+      "source_page": 188,
+      "source_page_end": null,
+      "source_excerpt": "The Woman is not punish'd for Adultery, but 'tis the Man that makes the injur'd Person Satisfaction... The Indians say, that the Woman is a weak Creature... The Indian Womens Work is to cook the Victu",
+      "source_chunk_index": 209,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Indigenous women in the region experience relatively easy childbirth, often assisted by midwives who are knowledgeable about local medicinal plants that facilitate birth. Postpartum recovery is rapid, with women resuming activity the same day. Cultural practices include abstaining from male company for forty days after delivery and washing the newborn in cold water from a nearby stream immediately after birth. Nursing is prolonged until the child is well-grown or the mother becomes pregnant again, and mothers typically nurse their own children unless prevented by sickness or death.",
+      "source_page": 189,
+      "source_page_end": null,
+      "source_excerpt": "The Savage Women of America, have very easy Travail with their Children... Midwives amongst them... make it their Profession (for Gain) to assist and deliver Women... Remedies are a great Cause of thi",
+      "source_chunk_index": 210,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon women are not required to pay their husband's debts if they remain single. However, if a man courts a woman for a night's lodging and succeeds, creditors may force him to pay her husband's debts. He may then take her as payment or sell her to another man as a wife. Men are allowed to change wives as often as they please and may have as many wives as they can maintain. Old men, even former grandees, may have three or four young wives.",
+      "source_page": 187,
+      "source_page_end": null,
+      "source_excerpt": "the Woman is not required to pay any thing (unless she is willing) that was owing from her Husband, so long as she keeps Single. But if a Man courts her for a Nights Lodging, and obtains it, the Credi",
+      "source_chunk_index": 208,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Young men visit young women at night, spending the whole night in these rambles. If a woman is willing, she grants admittance; if not, she withdraws her face and says, 'I cannot see you, either you or I must leave this Cabin, and sleep somewhere else this Night.' Men must never boast of their intrigues with women. If they do, girls will no longer value them or admit them to their beds. This modesty is not about reputation, as that concept is unknown among them, but rather a retained modesty requiring passions to remain undivulged.",
+      "source_page": 187,
+      "source_page_end": null,
+      "source_excerpt": "The young Men will go in the Night from one House to another, to visit the young Women, in which sort of Rambles they will spend the whole Night. In their Addresses they find no Delays, for if she is ",
+      "source_chunk_index": 208,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Trading girls, who lead a promiscuous life for several years and rarely have children (using arts to destroy conception), eventually grow weary and marry or settle with one man. Having been common to many men does not lessen their fortunes but rather augments them. A woman who bears a child while in this 'trading' station is considered a fool and her reputation is lessened.",
+      "source_page": 187,
+      "source_page_end": null,
+      "source_excerpt": "The Trading Girls, after they have led that Course of Life, for several Years, in which time they scarce ever have a Child; (for they have an Art to destroy the Conception, and she that brings a Child",
+      "source_chunk_index": 208,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Infants are placed in a cradle made of a flat piece of wood, about two feet long and one foot broad. The child is tied down very close to the board. A stick is fastened near the middle, about two inches from the board, for the child's breech to rest on. A wad of moss is placed under the stick to receive excrement, allowing for easy cleaning. This practice can result in flat heads. The cradle is portable; a string runs from corner to corner, allowing the mother to sling the child on her back with the infant's face looking up. In rain, the mother covers herself and the child with a leather or woollen match-coat.",
+      "source_page": 190,
+      "source_page_end": null,
+      "source_excerpt": "After which, the Husband takes care to provide a Cradle, which is soon made, consisting of a Piece of flat Wood... to this they brace and tie the Child down very close... Some Nations have very flat H",
+      "source_chunk_index": 211,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Women withdraw from company and do not prepare their own food during their menstrual periods (purgations).",
+      "source_page": 190,
+      "source_page_end": null,
+      "source_excerpt": "The Savage Women quit all Company, and dress not their own Victuals during their Purgations.",
+      "source_chunk_index": 211,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Women's dress in severe weather consists of a hairy match-coat similar to a plaid, which keeps out cold and protects children. At other times, they wear a flap or apron about two yards long and half a yard deep. This may be a white deer-skin with a pointed or slit bottom resembling fringe, or blue/red flaps made of bays and plains bought from the English. These are fastened by tucking in the corners or using a belt. All adult women wear a small string around the waist with another tied between the legs, holding a wad of moss against the os pubis.",
+      "source_page": 190,
+      "source_page_end": null,
+      "source_excerpt": "The Womens Dress is, in severe Weather, a hairy Match-coat... At other times, they have only a sort of Flap or Apron... All of them, when ripe, have a small String round the Waste... where always is a",
+      "source_chunk_index": 211,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon men and women wore 'Match-Coats' made of hair, furs, feathers, or cloth. Men's hair was rolled into a long roll like a horse's tail, bound with Ronoak or Porcelan (beads made from Conk-Shells), or a leather string. Men also had shorter rolls on each ear and sometimes on the crown or temples. Dress was not strict, but decency regarding nakedness was strictly observed, a practice adopted after contact with Christians. Men wore a piece of cloth tucked in by a belt between the legs to hide nakedness.",
+      "source_page": 191,
+      "source_page_end": null,
+      "source_excerpt": "The Hair of their Heads is made into a long Roll like a Horses Tail, and bound round with Ronoak or Porcelan... The Indian Men have a Match-Coat of Hair, Furs, Feathers, or Cloth... Betwixt their Legs",
+      "source_chunk_index": 212,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon footwear consisted of shoes made from buck or bear skin, tanned quickly using boiled tree bark. These shoes had no heels and were fitted tightly like gloves. They were durable against water and dirt. When living near water, both men and women frequently washed naked in rivers during summer, though not together.",
+      "source_page": 191,
+      "source_page_end": null,
+      "source_excerpt": "They wear Shooes, of Bucks, and sometimes Bears Skin, which they tan in an Hour or two... These have no Heels, and are made as Fit for the Feet, as a Glove is for the Hand... When these Savages live n",
+      "source_chunk_index": 212,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Feather match-coats were highly valued, some featuring intricate figures wrought in feathers resembling fine flower silk-shag. Others were made from hare, raccoon, beaver, or squirrel skins for warmth. Another type was made from the green part of a mallard's head skin, sewn together with deer sinews or silk-grass thread. These were considered very fine but troublesome to make.",
+      "source_page": 191,
+      "source_page_end": null,
+      "source_excerpt": "Their Feather Match-Coats are very pretty... containing several pretty figures wrought in Feathers... Some of another sort are made of Hare, Raccoon, Bever, or Squirrel-Skins... Others again are made ",
+      "source_chunk_index": 212,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Wampum (called 'Peak' or 'Ronoak' by the Indians) served as current money among the inhabitants. It was made from shells, ground small and drilled. Black or purple wampum was twice the value of white. It was used to purchase skins, furs, slaves, and to buy off murders or other offenses, effectively acting as a mechanism for restitution and social order.",
+      "source_page": 194,
+      "source_page_end": null,
+      "source_excerpt": "An Account of the Indians... Peak, and Ronoak... This is that which at New-York, they call Wampum, and have used it as current Money... With this they buy off Murders; and whatsoever a Man can do that",
+      "source_chunk_index": 215,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Paspitank Indians did formerly keep Cattle, and make Butter.",
+      "source_page": 192,
+      "source_page_end": null,
+      "source_excerpt": "The Paspitank Indians did formerly keep Cattle, and make Butter.",
+      "source_chunk_index": 213,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Indians in Carolina wear English-made Coats on Festivals and Days of Visiting, but generally refuse Breeches because they are too confining and prevent speed in running.",
+      "source_page": 192,
+      "source_page_end": null,
+      "source_excerpt": "An Account of the Indians by them, will often buy the English-made Coats, which they wear on Festivals and other Days of Visiting. Yet none ever buy any Breeches, saying, that they are too much confin",
+      "source_chunk_index": 213,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Some 'more civilized' Indians wear Hats, Shoes, Stockings, Breeches, and tolerable Linnen Shirts, though this is not common among the Heathens.",
+      "source_page": 192,
+      "source_page_end": null,
+      "source_excerpt": "We have some Indians, that are more civilized than the rest, which wear Hats, Shooes, Stockings, and Breeches, with very tolerable Linnen Shirts, which is not common amongst these Heathens.",
+      "source_chunk_index": 213,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Winter clothing differs from northern tribes; Carolina Indians use furs of Bever, Raccoon, Monack, Moor, Marten, and Black Fox, as the climate is mild.",
+      "source_page": 192,
+      "source_page_end": null,
+      "source_excerpt": "in regard their chiefest Cloathing for the Winter-Season is made of the Furs of Bever, Raccoon, and other Northern Furs, that our Climate is not acquainted withal, they producing some Furs, as the Mon",
+      "source_chunk_index": 213,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "War dress involves hair combed out by women, treated with Bears Grease and red Root, adorned with Feathers, Wings, Rings, Copper, and Peak (Wampum) in ears. Faces are painted red with Vermillion, with black and white circles around eyes, or bedaubed with Tobacco-Pipe Clay, Lamp-black, and black Lead.",
+      "source_page": 192,
+      "source_page_end": null,
+      "source_excerpt": "Their Dress in Peace and War, is quite different. Besides, when they go to War, their Hair is comb'd out by the Women, and done over very much with Bears Grease, and red Root; with Feathers, Wings, Ri",
+      "source_chunk_index": 213,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Indians paint themselves with minerals and earths to create frightful, devil-like figures for disguise during hostilities against the English. This paint makes them unrecognizable even to those who know them well. Women do not paint their faces and are not taken into the field during expeditions, staying home with old men and children.",
+      "source_page": 193,
+      "source_page_end": null,
+      "source_excerpt": "make with the several sorts of Minerals and Earths... seem more like Devils than Human Creatures... impossible, ever to know an Indian under these Colours... Women, they never use any Paint on their F",
+      "source_chunk_index": 214,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Indians wear large earrings (bobs) and sometimes insert eagle or other bird feathers into the ear holes as trophies. When killing fowl, they pluck downy feathers and stick them all over their heads. Both men and women wear necklaces made of shell money. They also wear bracelets made of brass or iron wire.",
+      "source_page": 193,
+      "source_page_end": null,
+      "source_excerpt": "wear great Bobs in their Ears... put Eagles and other Birds, Feathers, for a Trophy... stick them all over their Heads... Necklaces of their Money made of Shells... Bracelets made of Brass",
+      "source_chunk_index": 214,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Indian money is made of large, hard shells found on the Carolina coast, which are difficult to cut or drill. They make a 'Gorge' (neck ornament) from this shell, sometimes engraved with a cross or other figure. Gorges are highly valued, selling for three or four dressed buckskins, while other shell items may be valued at a doe-skin or eight for a doe-skin.",
+      "source_page": 193,
+      "source_page_end": null,
+      "source_excerpt": "Money is of different sorts, but all made of Shells... very large and hard... make, of this Shell, a sort of Gorge... Gorges will sometimes sell for three or four Buck-Skins",
+      "source_chunk_index": 214,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Indians within a hundred mile are summoned to witness the execution of a common enemy. The event is treated as a joyful feast rather than a tragedy. The execution involves cutting the skin off the wrists like a glove, breaking joints and bones, and burning the body to ashes, which are thrown into the river. Afterwards, the community eats, drinks, and reenacts the torture with mirth. Accusations of poisoning are sometimes used falsely to eliminate courageous leaders.",
+      "source_page": 196,
+      "source_page_end": null,
+      "source_excerpt": "Indians within a hundred Mile... are summon'd to come and appear... to see and rejoyce at the Torments and Death... cuts round the Wrist through the Skin... burn him to Ashes... eat, drink and are mer",
+      "source_chunk_index": 217,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The text describes various forms of torture and trophy-taking practiced by the Iroquois (Sinnagars) and other tribes, including scalping ('Skulping'), taking enemy teeth, and mutilating slaves' feet to prevent escape. It characterizes the Iroquois as inherently warlike, stating they 'cannot live without War' and view peace as living 'out of their Element.'",
+      "source_page": 198,
+      "source_page_end": null,
+      "source_excerpt": "Therefore, they inflict on them Torments... never miss Skulping of them... The Iroquois, or Sinnagars, are the most Warlike Indians... they cannot live without War...",
+      "source_chunk_index": 219,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon (and related Carolina Indians) are described as enduring misfortunes, losses, and disappointments without showing vexation or impatience. They do not envy others' happiness or station. Status is derived from personal endowments such as being a good warrior or expert hunter, rather than material wealth like skins, wampum, or ammunition. A wealthy trader is not esteemed more than an ordinary person if he lacks personal merit. Captives facing death sing, and the sick do not fear death or ask for more time, submitting to fate with a 'great and noble Gift'.",
+      "source_page": 197,
+      "source_page_end": null,
+      "source_excerpt": "never hasty or impatient. They will endure a great, many Misfortunes... Of this Sin I cannot say I ever saw an Example... he that is a good Warriour, is the proudest Creature living... If they are tak",
+      "source_chunk_index": 218,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Regarding prisoners of war, the Woccon practice extreme cruelty, inventing inhumane butcheries. They view death not as a punishment but as an advantage for the victim, who is 'exported out of this into another World'.",
+      "source_page": 197,
+      "source_page_end": null,
+      "source_excerpt": "Their Cruelty to their Prisoners of War is what they are seemingly guilty of an Error in... because they strive to invent the most inhumane Butcheries for them... esteeming Death no Punishment, but ra",
+      "source_chunk_index": 218,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Children are given names chosen by fancy, distinct from their parents' names. Boys retain this name until age 16 or 17, when they become warriors and choose a new name, often after a wild creature (Eagle, Panther, Alligator) or a fish, which they keep for life.",
+      "source_page": 195,
+      "source_page_end": null,
+      "source_excerpt": "All the Indians give a Name to their Children, which is not the same as the Father or Mother, but what they fancy. This Name they keep, (if Boys) till they arrive to the Age of a Warriour, which is si",
+      "source_chunk_index": 216,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The King is the ruler, assisted by War-Captains and Counsellors chosen from the oldest men. Councils are held for war, peace, trade, and hunting. Decisions are made by majority vote or reason, without party divisions, prioritizing public good over personal interest.",
+      "source_page": 195,
+      "source_page_end": null,
+      "source_excerpt": "The King is the Ruler of the Nation, and has others under him, to assist him, as his War-Captains, and Counsellors, who are pick'd out and chosen from among the ancientest Men of the Nation he is King",
+      "source_chunk_index": 216,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Succession to the kingship passes to the King's sister's son, not his own son, to prevent impostors. Heirs may be poisoned if disapproved of, often by the King himself who is also the chief doctor.",
+      "source_page": 195,
+      "source_page_end": null,
+      "source_excerpt": "The Succession falls not to the King's Son, but to his Sister's Son, which is a sure way to prevent Impostors in the Succession. Sometimes they poison the Heir to make way for another, which is not se",
+      "source_chunk_index": 216,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The people are skilled in poison, sometimes poisoning whole families or towns, or even water sources. Offenders are executed by cruel torment, urged upon by their own relations, in a public manner.",
+      "source_page": 195,
+      "source_page_end": null,
+      "source_excerpt": "They are so well versed in Poison, that they are often found to poison whole Families; nay, most of a Town; and which is most to be admired, they will poison a running Spring, or Fountain of Water... ",
+      "source_chunk_index": 216,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon warfare was motivated by enmity and honor rather than material interest. The loss of even the lowest-status individual could trigger a war prosecuted until the enemy nation was destroyed or provided satisfaction. War planning involved consulting ancient men of conduct, superannuated war-captains, and experienced counselors. Field tactics favored ambushes and surprises over open field battles.",
+      "source_page": 199,
+      "source_page_end": null,
+      "source_excerpt": "The Indians ground their Wars on Enmity, not on Interest... for the Loss of the meanest person in the Nation, they will go to War... They are very politick, in waging, and carrying on their War, first",
+      "source_chunk_index": 220,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "A specific stratagem involved creating decoys to simulate a sleeping camp. Logs of wood were dressed in clothes to resemble Indians asleep by a fire. The goal was to lure enemies into firing upon these images, unloading their guns, allowing the Woccon to attack from an ambush position while the enemies were vulnerable.",
+      "source_page": 199,
+      "source_page_end": null,
+      "source_excerpt": "It was, That the same Night, they should make a great Fire... dress up Logs of Wood in their Cloaths, and make them exactly seem like Indians, that were asleep by the Fireside... our enemies will fire",
+      "source_chunk_index": 220,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Indians are described as very revengeful and never forgetting an injury until satisfaction is received. However, they are noted as being free from the heats and passions that possess Europeans. They do not hold individuals accountable for actions committed while drunk, attributing misbehavior to the drink itself and thus forgiving the offender. They avoid associating with or trading with Christians who are prone to passion.",
+      "source_page": 200,
+      "source_page_end": null,
+      "source_excerpt": "The Indians are very revengeful, and never forget an Injury done, till they have receiv'd Satisfaction. Yet they are the freest from Heats and Passions... They never call any Man to account for what h",
+      "source_chunk_index": 221,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "A historical account of conflict between the Machapunga and Coranine nations. Despite a recent peace treaty, the Machapunga King invited the Coranines to a feast. The Machapunga men hid tomahawks under their coats. During the evening dancing, the King gave the signal, and the Machapunga attacked, killing several and taking the rest as prisoners, who were subsequently sold as slaves to the English. At the time, both sides possessed only bows and arrows.",
+      "source_page": 200,
+      "source_page_end": null,
+      "source_excerpt": "Another Instance was betwixt the Machapunga Indians, and the Coranine's... The Machapungas were invited to a Feast... order'd all his Men to carry their Tamahauks along with them, hidden under their M",
+      "source_chunk_index": 221,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon language lacks specific vocabulary for formal farewells ('fare you well') or servile titles ('Sir, I am your Servant'). Instead, departure is indicated by stating 'I go straightway'. Social hierarchy is reflected in titles based on station and circumstance (King, War-Captain, Old Man, Young Man) rather than ceremonial address. The word for 'Slave' is a generic term that also encompasses domestic animals (dogs, cats, birds) and tame beasts, implying a relationship of dependence for sustenance.",
+      "source_page": 201,
+      "source_page_end": null,
+      "source_excerpt": "They cannot express fare you well; but when they leave the House, will say, I go straightway... Their Tongue allows not to say, Sir, I am your Servant; because they have no different Titles for Man, o",
+      "source_chunk_index": 222,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Old men gain esteem and veneration by claiming familiarity with devils and spirits. Once this belief is established, their words are received as infallible.",
+      "source_page": 202,
+      "source_page_end": null,
+      "source_excerpt": "the great Esteem which the Old Men bring themselves to, is by making the others believe their Familiarity with Devils and Spirits... they ever after are held in the greatest Veneration imaginable, and",
+      "source_chunk_index": 223,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Indians are not startled by thoughts of the afterlife and sometimes commit suicide. Example: A Bear-River Indian (son of the Machapunga King) shot himself after being scolded by his mother for drinking too much rum.",
+      "source_page": 202,
+      "source_page_end": null,
+      "source_excerpt": "They are so little startled at the Thoughts of another World, that they not seldom murder themselves; as for Instance, a Bear-River Indian... went aside, and shot himself dead.",
+      "source_chunk_index": 223,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Drunkenness is a major vice, introduced by Christians. Rum is the chief liquor, brought by the English in exchange for skins, furs, and slaves. Indians drink to total intoxication, often selling all possessions to obtain more.",
+      "source_page": 202,
+      "source_page_end": null,
+      "source_excerpt": "Most of the Savages are much addicted to Drunkenness... Their chief Liquor is Rum... They never are contented with a little, but when once begun, they must make themselves quite drunk... sell all they",
+      "source_chunk_index": 223,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Drunken frolics occur at night and often result in violence, accidents (falling into fire, precipices), and death. Despite awareness of the dangers, Indians feel powerless to refrain.",
+      "source_page": 202,
+      "source_page_end": null,
+      "source_excerpt": "In these drunken Frolicks... they sometimes murder one another, fall into the fire, fall down Precipices... tho' they are sensible of it, yet they have no Power to refrain this Enemy.",
+      "source_chunk_index": 223,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "About five years prior to the account, Governor Landgrave Daniel summoned Indian Kings and Rulers to a council where a firm peace was agreed upon.",
+      "source_page": 202,
+      "source_page_end": null,
+      "source_excerpt": "About five years ago, when Landgrave Daniel was Governour, he summon'd in all the Indian Kings and Rulers to meet... they agreed upon a firm Peace",
+      "source_chunk_index": 223,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon (and neighboring tribes described by Lawson) use 'Spunk' (a soft corky substance from Oak, Hickory, etc.) as tinder. They use two sticks of different wood types to strike fire.",
+      "source_page": 204,
+      "source_page_end": null,
+      "source_excerpt": "they have wet their Spunk, which is a sort of soft corky Substance... the two Sticks they use to strike Fire withal, are never of one sort of Wood, but always differ from each other.",
+      "source_chunk_index": 225,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Navigation and Orientation: The Woccon are expert travelers who identify North by a specific moss growing on the north side of trees. They have names for eight of the 32 wind points, naming them by characteristic (e.g., North-West is 'cold Wind', North-East is 'wet Wind', South is 'warm Wind').",
+      "source_page": 204,
+      "source_page_end": null,
+      "source_excerpt": "One Guide is a short Moss, that grows upon some Trees, exactly on the North-Side thereof... North-West Wind is called the cold Wind; the North-East the wet Wind; the South the warm Wind",
+      "source_chunk_index": 225,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Water Navigation Technique: In foggy conditions, they use a 'stick compass' method. They throw sticks into the water and observe the angle of the stick relative to the canoe's stern to maintain a straight course toward a destination, even over large bodies of water.",
+      "source_page": 204,
+      "source_page_end": null,
+      "source_excerpt": "throw over a Piece of Wood, which directs them, by seeing how the Stick bears from the Canoes Stern, which they always observe to keep right aft; and this is the Indian Compass",
+      "source_chunk_index": 225,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Long-distance Travel and Rendezvous: They can locate river heads hundreds of miles away without prior visit. They leave marks on trails to indicate how many travelers have passed and their direction, allowing for precise rendezvous at appointed times.",
+      "source_page": 204,
+      "source_page_end": null,
+      "source_excerpt": "They will find the Head of any River, though it is five, six or seven hundred miles off... if they meet with any Obstruction, they leave certain Marks in the Way, where they that come after will under",
+      "source_chunk_index": 225,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon practice communal sharing of food ('Victuals'), ensuring that even those who are poor, lazy, or addicted to gaming and drunkenness receive sustenance equal to the rest of the community.",
+      "source_page": 203,
+      "source_page_end": null,
+      "source_excerpt": "Some of the Heathens are so very poor... yet these get Victuals as well as the rest, because that is common amongst them",
+      "source_chunk_index": 224,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Theft within the community is punished by enslavement until restitution is made to the victim. However, stealing from English settlers is not considered a moral harm or crime by the Woccon.",
+      "source_page": 203,
+      "source_page_end": null,
+      "source_excerpt": "If they are caught in theft they are Slaves till they repay the Person... but to steal from the English they reckon no Harm.",
+      "source_chunk_index": 224,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Sexual access to women who cannot be courted through standard rewards is sometimes obtained by intoxicating them. Cutting off a woman's hair and selling it to the English is described as the greatest affront or insult that can be offered to them.",
+      "source_page": 203,
+      "source_page_end": null,
+      "source_excerpt": "When they have a Design to lie with a Woman... strive to make her drunk... cut off their Hair and sell it to the English, which is the greatest Affront can be offer'd them.",
+      "source_chunk_index": 224,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon do not value time in casual contexts, allowing long conversations to delay travel or business. However, they are described as expeditious and safe messengers when urgent business requires it.",
+      "source_page": 203,
+      "source_page_end": null,
+      "source_excerpt": "They never value Time... keep them in talk as long as you please... yet none are more expeditious and safer Messengers than they, when any extraordinary Business... requires it.",
+      "source_chunk_index": 224,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Travel customs include maintaining a constant pace and going around obstacles (like fallen trees) rather than stepping over them, which contrasts with English/European customs. When cutting with a knife, the edge is directed toward the user, and no left-handed individuals were observed.",
+      "source_page": 203,
+      "source_page_end": null,
+      "source_excerpt": "When they are upon travelling the Woods, they keep a constant Pace... always go round it... When they cut with a Knife, the Edge is towards them... Nor did I ever see one of them left-handed.",
+      "source_chunk_index": 224,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Prior to contact with Christians and the acquisition of steel and flints, the Woccon generated fire by rubbing sticks together through vehement collision.",
+      "source_page": 203,
+      "source_page_end": null,
+      "source_excerpt": "Before the Christians came amongst them... they got their Fire with Sticks, which by vehement Collision, or Rubbing together, take Fire.",
+      "source_chunk_index": 224,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon and other Carolina tribes used specific 'Hieroglyphicks' or sylvian marks and characters during war expeditions to communicate successes or losses between parties. These marks were understood exactly by all parties involved, ensuring no loss of meaning, despite the absence of a formal writing system or letters among the natives.",
+      "source_page": 205,
+      "source_page_end": null,
+      "source_excerpt": "Besides, in their War Expeditions, they have very certain Hieroglyphicks, whereby each Party informs the other of the Success or Losses they have met withal; all which is so exactly perform'd by their",
+      "source_chunk_index": 226,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The natives could draw highly accurate maps of rivers, towns, mountains, and roads in fire ashes, on mats, or bark, or using pen and ink if trusted. They calculated distance by 'Days Journeys.' However, they withheld this geographical knowledge from English settlers unless they were in the natives' favor, fearing that revealing mineral locations would lead to English settlement and the loss of hunting grounds.",
+      "source_page": 205,
+      "source_page_end": null,
+      "source_excerpt": "They will draw Maps, very exactly, of all the Rivers, Towns, Mountains, and Roads... These Maps they will draw in the Ashes of the Fire, and sometimes upon a Mat or Piece of Bark... But you must be ve",
+      "source_chunk_index": 226,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Hunting practices involve firing woods to drive deer into narrow land necks. Small game is hunted with bow and arrow. Roasted turkey with bear fat is considered a good dish. Bear grease is noted as the sweetest and least offensive animal fat. Women, especially girls, beat corn for bread using long pestles in narrow wooden mortars, keeping exact rhythm. Indians eat frequently, often getting up at midnight to eat. They plant pulse, eating some green in summer and storing for winter. Small red peas are common, boiled with meat or eaten with bear fat. Breaking wind backwards is common after this food and considered no ill manners among men, who laugh at it.",
+      "source_page": 207,
+      "source_page_end": null,
+      "source_excerpt": "of North-Carolina ( 207 ) dead, becomes black... The Savage Men never beat their Corn to make Bread; but that is the Womens Work... The small red Pease is very common with them... which Food makes the",
+      "source_chunk_index": 230,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon people were skilled hunters and fishers. They cured hides in smoke or with bark, or used young Indian corn beaten to a pulp as a substitute for brains in tanning. They hunted wild beasts and game, and were expert at fishing in rivers and waters near their habitats. They struck Sturgeon and Rock-fish (Bass) when they came up rivers to spawn, and caught vast shoals of Sturgeon with snares. In March and April, they caught Herrings running up fresh streams to spawn using hedges and artificial pounds. They also caught Trout and other fish species. They caught Craw-fish by baiting reeds with thin slices of half-barbecued venison, sticking them in small brooks, and tending them. They preserved salt-water fish by barbecuing, pulling to pieces, and drying in the sun. They dried Scate, Oysters, Cockles, and other shell-fish on hurdles (reed gridirons) with constant fire underneath.",
+      "source_page": 209,
+      "source_page_end": null,
+      "source_excerpt": "of North-Carolina ( 209 ) but become hard thereby; which to prevent, they either cure them in the Smoke, or tan them with Bark... They are not only good Hunters... expert in taking the Fish... practic",
+      "source_chunk_index": 234,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon (referred to as Tuskeruro in this context) have Priests who serve as Conjurers and Doctors of the Nation. These Priests deliver Orations at every Feast or great Meeting. In cases of death, such as being slain by Lightning, specific funeral ceremonies are observed. The community values the safety of the group over the individual; if the safety of all is at stake, they will deliver up even an innocent person to ensure collective security, showing no further pity or concern once the threat is removed.",
+      "source_page": 212,
+      "source_page_end": null,
+      "source_excerpt": "Their Priests are the Conjurers and Doctors of the Nation... Priests make their Orations at every Feast... Funeral of a Tuskeruro Indian, that was slain with Lightning... a People that will save their",
+      "source_chunk_index": 239,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon believe the world is round and that there are two spirits: a good one (Quera) who is the author/maker of everything, gives fruits of the earth, and taught hunting/fishing/wisdom; and a bad spirit who lives separately and causes sickness, losses, hunger, and misfortunes. They do not believe God punishes in this life or the next. The Quera is seen as kind to Englishmen for teaching them to make guns and ammunition. Rituals involving idols and dead kings occur in the 'Quiogozon' (house), accessible only to the King, Conjurer, and a few old men; young men and the general populace are kept ignorant of these proceedings.",
+      "source_page": 211,
+      "source_page_end": 211,
+      "source_excerpt": "They all believe, that this World is round, and that there are two Spirits; the one good, the other bad: The good one they reckon to be the Author and Maker of every thing... to which they add, that t",
+      "source_chunk_index": 238,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "It is an establish'd Custom amongst all the Natives, that the young Hunter never eats of that Buck, Bear, Fish, or any other Game, which happens to be the first they kill of that sort; because they believe, if he should eat thereof, he would never after be fortunate in Hunting.",
+      "source_page": 210,
+      "source_page_end": null,
+      "source_excerpt": "It is an establish'd Custom amongst all the Natives, that the young Hunter never eats of that Buck, Bear, Fish, or any other Game, which happens to be the first they kill of that sort; because they be",
+      "source_chunk_index": 236,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The like foolish Ceremony they hold, when they have made a Ware to take Fish withal; if a big-belly'd Woman eat of the first Dish that is caught in it, they say, that Ware will never take much Fish.",
+      "source_page": 210,
+      "source_page_end": null,
+      "source_excerpt": "The like foolish Ceremony they hold, when they have made a Ware to take Fish withal; if a big-belly'd Woman eat of the first Dish that is caught in it, they say, that Ware will never take much Fish;",
+      "source_chunk_index": 236,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "As for killing of Snakes, they avoid it, if they lie in their way, because their Opinion is, that some of the Serpents Kindred would kill some of the Savages Relations, that should destroy him.",
+      "source_page": 210,
+      "source_page_end": null,
+      "source_excerpt": "as for killing of Snakes, they avoid it, if they lie in their way, because their Opinion is, that some of the Serpents Kindred would kill some of the Savages Relations, that should destroy him:",
+      "source_chunk_index": 236,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Two Families of the Machapunga Indians use the Jewish Custom of Circumcision, and the rest do not; neither did I ever know any others amongst the Indians, that practic'd any such thing.",
+      "source_page": 210,
+      "source_page_end": null,
+      "source_excerpt": "as for Example, two Families of the Machapunga Indians, use the Jewish Custom of Circumcision, and the rest do not; neither did I ever know any others amongst the Indians, that practic'd any such thin",
+      "source_chunk_index": 236,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon medical practice involves doctors or conjurers who attribute illnesses to evil spirits. The cure process includes exorcism, consulting good spirits, and physical treatments. The patient is placed naked on a mat or skin. The King attends with a gourd rattle, which is given to the Doctor. The Doctor performs rituals including smelling the patient's navel and belly, scarifying with flint or rattlesnake teeth, and sucking out blood and serum, which is spit into a bowl of water. The Doctor then enters a trance-like state, muttering, dancing, and sweating, while continuing to suck matter from various parts of the body.",
+      "source_page": 214,
+      "source_page_end": null,
+      "source_excerpt": "An Account of the Indians therefore begin with their Physick and Surgery... Doctors or Conjurers... tell them, that all Distempers are the Effects of evil Spirits... Doctor is sent for... sick Person ",
+      "source_chunk_index": 243,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Description of a Woccon healing ceremony involving a conjurer who induces a state of raving madness, performs lancing and sucking on the patient, and predicts survival or death. The blood is collected in water, forms a lump, and is buried in a secret location by an attendant. Lawson notes the patients' extreme patience and the apparent accuracy of the conjurers' prognoses, despite suspecting imposture. A smell of brimstone is sometimes reported during these rituals.",
+      "source_page": 215,
+      "source_page_end": null,
+      "source_excerpt": "scarce able to utter one Word... Conjurer makes an end, and tells the Patient's Friends, whether the Person will live or die... takes the Blood away... buries it in the Ground... smell of Brimstone in",
+      "source_chunk_index": 245,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Account of a theft from Governor Seth Southwell's storehouse by an Indian from the Tuskeruro town. The thief undermined a log house, stole deer skins, blankets, powder, shot, and rum, and escaped by dropping skins to mislead trackers. The Governor demanded the Tuskeruro deliver up the culprit.",
+      "source_page": 215,
+      "source_page_end": null,
+      "source_excerpt": "Indian, that one rainy Night, undermin'd a House... belong'd to Seth Southwell... Tuskeruro's... deliver up the",
+      "source_chunk_index": 245,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon burial customs involved distributing hot food to attendees before the interment. The deceased was allowed to take the food and do with it as he pleased prior to being buried according to custom.",
+      "source_page": 213,
+      "source_page_end": null,
+      "source_excerpt": "Before he was Interr'd according to their Custom, they dealt every one some hot Victuals, which he took and did what he would with",
+      "source_chunk_index": 241,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon spiritual beliefs included the concept of capturing lightning in the likeness of a partridge. Possession of this captured lightning was believed to provide immunity from being struck by lightning. If the lightning escaped, the person became liable to strikes again.",
+      "source_page": 213,
+      "source_page_end": null,
+      "source_excerpt": "an Indian of that Nation had once got Lightning in the Likeness of a Partridge; That no other Lightning could harm him, whilst he had that about him",
+      "source_chunk_index": 241,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon folklore attributes special protective properties to the black Gum tree against lightning, believing lightning would run around the tree many times but could not enter it, possibly because the wood does not split or rive.",
+      "source_page": 213,
+      "source_page_end": null,
+      "source_excerpt": "no Wood or Tree could withstand it, except the black Gum, and that it would run round that Tree a great many times, to enter therein, but could not effect it",
+      "source_chunk_index": 241,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon mythology includes a tale of a great Rattlesnake that lived by a creek in the Neus River and killed many Indians. The snake was eventually killed by a bald Eagle, ending its habit of devouring canoes full of Indians.",
+      "source_page": 213,
+      "source_page_end": null,
+      "source_excerpt": "a great Rattle-Snake, which, a great while ago, liv'd by a Creek in that River (which was Neus) and that it kill'd abundance of Indians; but at last, a bald Eagle kill'd it",
+      "source_chunk_index": 241,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Indians cure scald-heads infallibly using oil of acorns (species uncertain). They cure burns effectively, even severe cases like a man falling into fire while drunk, recovering in ten days. They also cured a man blown up with powder. Ulcers and foul wounds are reportedly non-existent among them. The Pox (syphilis) is treated with a salivating berry, sweating, decoctions, and jumping into the river when heated. One woman died of the Pox despite treatment. A Pampticough Indian conjurer cured a planter's chronic leg ulcer using rotten Indian corn grains beaten to powder and soft down from a turkey's rump, which dried the ulcer immediately. Another planter in Maryland was cured of a lingering distemper by Indian doctors after ship-surgeons failed.",
+      "source_page": 218,
+      "source_page_end": null,
+      "source_excerpt": "The Cures I have seen perform'd by the Indians... cure Scald-heads infallibly... Oil of Acorns... cure Burns... cure the Pox, by a Berry that salivates... Pampticough Indian... rotten doated Grains of",
+      "source_chunk_index": 249,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon conjurers performed divination rituals to identify thieves. The ritual involved creating three fires in a triangular formation. The conjurer was blindfolded with a dressed deer-skin (two or three doubles) over his face. He made specific motions, walked through one of the gaps between the fires while muttering, and struck the ground twice with a stick to make a cross. He then named the thief and predicted a physical mark (a cross-shaped wheal) on the thief's back, which was verified upon search.",
+      "source_page": 216,
+      "source_page_end": null,
+      "source_excerpt": "The Conjurer order'd three Fires to be made in a triangular Form... hoodwink'd very securely, with a dress'd Deer-Skin... went directly out of one of the three Gaps... struck two Strokes very hard upo",
+      "source_chunk_index": 247,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Captured criminals, specifically those accused of robbery, could be offered for sale as slaves by their own community to colonial governors. In one instance, the Woccon offered a conjurer/thief to Governor Southwell, but he refused to buy him. Separately, a Tuskeruro King sold a slave to the Governor, who later fell ill at the Governor's house, prompting the summoning of a doctor from the King's nation.",
+      "source_page": 216,
+      "source_page_end": null,
+      "source_excerpt": "The Indians proffer'd to sell him as a Slave to the Governor, but he refused to buy him... One of the Tuskeruro Kings had brought in a Slave to the same Governor, to whom he had sold him... fell sick ",
+      "source_chunk_index": 247,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "A Chuwou Indian named Roncommock, described as a great conjurer, performed a ritual involving a reed. He stood by a creek, called out with the reed in his mouth, and then reportedly flew over the creek, which was described as being near a quarter of a mile wide or more. This account is presented by Lawson as a story told by eye-witnesses, though he expresses skepticism about believing things he has not seen himself, while affirming his belief in other accounts from honest men.",
+      "source_page": 217,
+      "source_page_end": null,
+      "source_excerpt": "There are a great many other Stories, of this Nature, which seemingly true, being told by Persons that affirm they were Eye-Witnesses thereof; as, that they have seen one Roncommock (a Chuwou Indian, ",
+      "source_chunk_index": 248,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "A healing ritual performed by a very old, small-statured man (possibly a shaman or doctor) for a sick King. The ritual involved spitting water on the patient, standing on three chunks of wood to raise his height, and using a string of Ronoak (small beads). The beads were held perpendicular to the King's stomach. The practitioner talked, and bystanders heard voices. The beads moved upward like an eel and clumped under his hand without him closing his hand, before returning to their original shape. The practitioner predicted the illness would move to the King's leg, which came to pass.",
+      "source_page": 217,
+      "source_page_end": null,
+      "source_excerpt": "When he approach'd the sick King, he order'd a Bowl of Water to be brought him, and three Chunks of Wood... he took a String of Ronoak, which is the same as a String of small Beads... the other End to",
+      "source_chunk_index": 248,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon (and Carolina savages generally) use Yaupon tea as a purgative and emetic. They drink vast quantities and vomit it up to keep their stomachs clean, avoiding harsher purges. It is also valued for its diuretic qualities to prevent agues and fevers common in watry countries. The plant is held in high veneration, with a myth stating it was discovered by an infirm Indian who dreamed of being cured by a decoction of the tree growing at his head.",
+      "source_page": 221,
+      "source_page_end": 221,
+      "source_excerpt": "They never apply themselves to [purging and emetics], unless in drinking vast Quantities of their Yaupon or Tea, and vomiting it up again... The Savages of Carolina have this Tea in Veneration, above ",
+      "source_chunk_index": 254,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon people possess extensive knowledge of local flora for medicinal purposes. They use the bark of the Sassafras root, torrefied in embers and beaten into a paste, to treat foul ulcers and reduce pain/swelling from contusions after scarification. They do not use animal fats or unguents on broken skin. Animal fats are used sparingly to make limbs pliable and relieve joint weariness, though they prefer the Sweating-House for such ailments. They use alkalis (ashes and calcined bones of deer/animals) as salts for bread and soup. They do not eat salads and view the use of pepper and mustard as madness. They are noted as not being troubled by scurvy.",
+      "source_page": 222,
+      "source_page_end": null,
+      "source_excerpt": "Amongst all the Discoveries of America... Authors generally tell us, that the Savages are well enough acquainted with those Plants which their Climate affords... The Bark of the Root of the Sassafras-",
+      "source_chunk_index": 256,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon healers treated spleen ailments and belly-ache by burning the patient's abdomen with a hot reed. The patient lay on their back with a piece of thin leather placed between the stomach pit and navel. A hollow cane, heated until the end was on fire, was pressed onto the leather, burning the skin and leaving a permanent mark that lasted for the patient's life.",
+      "source_page": 220,
+      "source_page_end": null,
+      "source_excerpt": "They cure the Spleen (which they are much addicted to) by burning with a Reed. They lay the Patient on his Back, so put a hollow Cane into the Fire... press the hot Reed on the Leather, which burns th",
+      "source_chunk_index": 253,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon medicine relied chiefly on vegetables, using no minerals and few animals. For toothache, they used remedies to drive away pain; if these failed, they punched out the tooth using a small cane.",
+      "source_page": 220,
+      "source_page_end": null,
+      "source_excerpt": "They make use of no Minerals in their Physick, and not much of Animals; but chiefly rely on Vegetables. They have several Remedies for the Tooth-ach, which often drive away the Pain; but if they fail,",
+      "source_chunk_index": 253,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon people colored their hair black using the seed of a flower that grew commonly in their plantations. This dye was strong enough to turn even reddish hair perfectly black.",
+      "source_page": 220,
+      "source_page_end": null,
+      "source_excerpt": "They can colour their Hair black, though sometimes it is reddish, which they do with the Seed of a Flower that grows commonly in their Plantations. I believe this would change the reddest Hair into pe",
+      "source_chunk_index": 253,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "A healing ritual involved a healer (Jack) placing a live rattlesnake, from which the poison teeth had been removed, around a patient's middle. The snake was left to coil tightly until it died. The healer claimed the patient's distemper died along with the snake, and the patient recovered.",
+      "source_page": 220,
+      "source_page_end": null,
+      "source_excerpt": "Jack came, with a great Rattle-Snake in his Hand alive... he had taken out his Poison-teeth... the Indian put about his Middle... the Snake's Twitches grew weaker and weaker... found dead, and the Man",
+      "source_chunk_index": 253,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon (referred to as 'Savages' by Lawson) suffer from a disease similar to syphilis ('the Pox') but without gonorrhea, which often destroys the nose. Men who survive this advanced stage often become respected doctors ('no-nose Doctors'). The juice of the Tulip-Tree is used as a remedy for this condition.",
+      "source_page": 223,
+      "source_page_end": null,
+      "source_excerpt": "The Struma is not uncommon amongst these Savages, and another Distemper, which is, in some respects, like the Pox, but is attended with no Gonorrhoea. This not seldom bereaves them of their Nose... su",
+      "source_chunk_index": 258,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon health practices include pouring water on limbs suffering from rheumatism or burning sensations. They are described as careless of health regarding drunkenness, wading in water, and irregular diet/lodging. They boil and roast meat extensively and eat much broth, unlike the 'naked Indians' who never eat soup.",
+      "source_page": 223,
+      "source_page_end": null,
+      "source_excerpt": "they have a sort of Rhumatism or Burning of the Limbs... employ the young People continually to pour Water down them... The Indians are very careless and negligent of their Health; as, by Drunkenness,",
+      "source_chunk_index": 258,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon warriors travel from the Mississippi to fight the Iroquois (Sinnagars). They are considered the hardiest Indians, capable of sleeping in woods without fire. Their enemies attribute their speed and endurance to their diet of not eating broth (though Lawson notes they do eat broth, suggesting a contradiction or specific subgroup distinction).",
+      "source_page": 223,
+      "source_page_end": null,
+      "source_excerpt": "They travel from the Banks of the Messiasippi, to war against the Sinnagars or Iroquois... They will lie and sleep in the Woods without Fire... They are the hardiest of all Indians... Their Savage Ene",
+      "source_chunk_index": 258,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Smallpox is fatal to the Woccon, as it is a fever contrary to what they are accustomed to. They rarely escape when seized with it.",
+      "source_page": 223,
+      "source_page_end": null,
+      "source_excerpt": "The Small-Pox has been fatal to them; they do not often escape, when they are seiz'd with that Distemper, which is a contrary Fever to what they ever knew.",
+      "source_chunk_index": 258,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon anatomical knowledge is limited, except for the practice of making skeletons from the bones of their Kings and great men.",
+      "source_page": 223,
+      "source_page_end": null,
+      "source_excerpt": "What Knowledge they have in Anatomy, I cannot tell, neither did I ever see them employ themselves therein, unless, as I told you before, when they make the Skeletons of their Kings and great Mens Bone",
+      "source_chunk_index": 258,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Lawson notes that linguistic differences between nearby tribes (Tuskerora and Woccon) cause 'Jealousies and Fears amongst them, which bring Wars.' He speculates that if tribes had united into one people or general interest, Europeans would not have settled America as easily. He also notes that Woccon people had not learned 'one Vertue' from Europeans, though they learned vices like drunkenness. Swearing was not expressible in their native speech before learning English.",
+      "source_page": 231,
+      "source_page_end": null,
+      "source_excerpt": "Now this Difference of Speech causes Jealousies and Fears amongst them, which bring Wars... otherwise the Christians had not... settled America so easily... They have learnt several Vices of the Europ",
+      "source_chunk_index": 264,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon people view gift-giving as an obligation to reciprocate with greater value, lacking bounds of satisfaction. They associate Rum with sickness (poisonous plants) yet cannot abstain. They make offerings of first-fruits and throw the first bit of every meal into the ashes near the fire, equating this act to the Christian custom of pulling off hats and talking before eating. They name months by natural events (Herring, Strawberry, Mulberry, Dog-Wood blossoms, Turkey-Cocks gobbling in March/April). Age is counted in Winters. They have no Sabbath or day of rest, though those speaking English know Sunday. They have a distinct name for Christmas. They practice a custom called 'Husquenawing' regarding young men.",
+      "source_page": 232,
+      "source_page_end": null,
+      "source_excerpt": "They are a very craving People... They call Rum and Physick by one Name... make Offerings of their First-Fruits... throw into the Ashes... first Bit... same to them, as the pulling off our Hats... nam",
+      "source_chunk_index": 265,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon practice a rite of passage called 'husquenaugh' (likely a phonetic rendering of a Woccon term), occurring once a year or every two years. Young men and women are taken to a secluded, strong cabin ('House of Correction') at Christmas. They are kept in darkness, half-starved, and given Pellitory-Bark and intoxicating plants, causing them to rave and howl for five to six weeks. The food is described as filthy. Upon release, participants are emaciated, often pretend to be or actually are dumb for 20-30 days, and appear unrecognizable. The community views this as essential for keeping youth in subjection and hardening them to fatigue, comparing it to sending children to school for breeding and letters. Several participants die or run away to avoid it.",
+      "source_page": 233,
+      "source_page_end": null,
+      "source_excerpt": "most commonly, once a Year, or, at farthest, once in two Years, these People take up so many of their young Men, as they think are able to undergo it, and husquenaugh them, which is to make them obedi",
+      "source_chunk_index": 266,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Lawson describes the Woccon (Waccon) as having 2 towns (Yupwauremau, Tooptatmeer) with 120 fighting men. He lists them among neighboring nations including Tuskeruro, Machapunga, Bear River, Maherring, Chuwon, Paspatank, Poteskeit, Nottaway, Hatteras, Connamox, Neus, Pampticough, and Jaupim. He also notes recent arrivals: Totero, Sapona, Keiauwee, Aconechos, and Schoccories.",
+      "source_page": 234,
+      "source_page_end": null,
+      "source_excerpt": "Tuskeruro Indians are fifteen Towns... Waccon. Towns 2, Yupwauremau, Tooptatmeer, Fighting Men 120... These five Nations of the Totero's, Sapona's, Keiauwee's, Aconechos, and Schoccories, are lately c",
+      "source_chunk_index": 268,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon children are not beaten or corrected physically, as is common in European culture. Mildness is considered a virtue among the Indians. The author notes that this lack of physical discipline, combined with cohabitation practices that allow for the continuation of ancient superstitions and idolatry, makes conversion to Christianity difficult and superficial, with many outwardly zealous converts found guilty of witchcraft upon strict inquiry.",
+      "source_page": 238,
+      "source_page_end": 238,
+      "source_excerpt": "Mildness being a Vertue the Indians are in love withal, for they do not practice beating and correcting their Children, as we do... gives Opportunities of Cabals to recal their ancient pristine Infide",
+      "source_chunk_index": 273,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "audit": {
+    "raw_lexicon_count": 60,
+    "kept_lexicon_count": 60,
+    "dropped_missing_fields": [],
+    "dropped_duplicates": [],
+    "dropped_non_dict": 0,
+    "kept_catawba_count": 0
+  }
+}

@@ -1,26 +1,15 @@
 {
   "source_path": "Meeting Notes/Meeting Notes 6/23/2025",
   "source_url": "https://drive.google.com/file/d/1NyuGRMnkIJBBKIn6CSNinopl__fzhBbC_g-5d34rNEE/view",
+  "content_language": "woccon",
   "lexicon_entries": [
     {
-      "woccon": "Wee-kau",
+      "woccon": "Wiya",
       "english": "belt",
       "pos": "noun",
       "pronunciation": null,
       "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 2,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
-      "source": "community_drive"
-    },
-    {
-      "woccon": "Wiya",
-      "english": "string",
-      "pos": "noun",
-      "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "Lexical set 23: Wee-kau to Wiya (belt in Woccon to String in Catawba)",
       "source_chunk_index": 2,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
@@ -32,7 +21,7 @@
       "pos": "noun",
       "pronunciation": null,
       "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "Lexical set 25: too-she (smoke in Woccon) to itisi (soot in Catawba)",
       "source_chunk_index": 2,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
@@ -44,56 +33,92 @@
       "pos": "noun",
       "pronunciation": null,
       "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "Lexical set 32: Yendare (fat in Woccon) to yąk (grease in Catawba)",
+      "source_chunk_index": 2,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Wonsh-shee",
+      "english": "unknown",
+      "pos": "noun",
+      "pronunciation": "wohnsh shee",
+      "source_page": null,
+      "source_excerpt": "Lexical set 33: Wonsh-shee (wohnsh shee)",
       "source_chunk_index": 2,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
       "source": "community_drive"
     }
   ],
-  "grammar_notes": [],
-  "pronunciation_notes": [
+  "grammar_notes": [
     {
-      "text": "Č is pronounced as 'chuh', similar to the pronunciation of 'c' in Woccon.",
+      "text": "Woccon phonology is compared primarily to Catawba. The language utilizes Americanist Phonetic Alphabet conventions. The letter 'C' in Woccon orthography likely represents the sound 'chuh' (phonetically /tʃ/), similar to the character 'Č'. This distinction is noted in the context of pulmonic consonants.",
       "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "Siouan languages usually use Americanist Phoenetic languages. Č=chuh, but so does our “c”",
+      "source_excerpt": "We looked at the Pulmonic Consonants chart that he had shared with us- the C is probably a “chuh” sound instead of the one on the chart. Siouan languages usually use Americanist Phoenetic languages. Č=chuh, but so does our “c”",
+      "grammar_lineage": "woccon_attested",
       "source_chunk_index": 1,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "Vowel pronunciation: E is represented by the letter I (i pronounced like an e), U is pronounced like oo, A can be ay or ah, O is oh.",
+      "text": "Vowel inventory and pronunciation guide based on comparative analysis. The system distinguishes high, middle, and low vowels. Specific mappings include: 'I' represents the sound /e/; 'E' is pronounced like 'ay'; 'A' corresponds to 'ah' (and potentially 'ay'); 'U' is pronounced like 'oo'; 'O' is pronounced like 'oh'. Long vowels are indicated by a colon (:). Short vowels are often represented by two letters in English orthography.",
       "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "E= represented by letter I (i=pronounced like an e) U=pronounced like oo A=ay and ah O=oh",
+      "source_excerpt": "Vowels in the chart... E= represented by letter I (i=pronounced like an e) U=pronounced like oo A=ay and ah O=oh 4 short vowels= spend short time on them, often in English they are represented with two vowels Long sounds are often written with a colon (:) I=e e=ay a=ah u-=oo",
+      "grammar_lineage": "woccon_attested",
       "source_chunk_index": 1,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "Vowel length: Short vowels are pronounced for a short time, often represented with two vowels in English. Long sounds are written with a colon (:).",
+      "text": "Woccon exhibits semantic shifts and lexical narrowing when compared to Catawba. Specific attested examples include: 1) 'clay' in Woccon corresponds to 'pipe' in Catawba (Lexical set 21). 2) 'Wiya' (belt) in Woccon corresponds to 'string' in Catawba (Lexical set 23), demonstrating lexical narrowing. 3) 'too-she' (smoke) in Woccon corresponds to 'itisi' (soot) in Catawba (Lexical set 25). 4) 'Yendare' (fat) in Woccon corresponds to 'yąk' (grease) in Catawba (Lexical set 32). These shifts suggest that while the languages share roots, specific semantic domains have diverged or specialized differently.",
       "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "4 short vowels= spend short time on them, often in English they are represented with two vowels Long sounds are often written with a colon (:) I=e e=ay a=ah u-=oo",
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "I:= eee\nE:= eh (ehn)\nA:= ahhhn\nU:=oooooong\nNasal- tongue on top of mouth, air exits from nose, kind of like eeng.\nLittle thing underneath is ogonek or nasal hook.",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "I:= eee E:= eh (ehn) A:= ahhhn U:=oooooong Nasal- tongue on top of mouth, air exits from nose, kind of like eeng. Little",
+      "source_excerpt": "Semantic shifts= shifts in meaning... Lexical set 21: clay shifted to pipe... Lexical set 23: Wee-kau to Wiya (belt in Woccon to String in Catawba) Lexical narrowing. Lexical set 25: too-she (smoke in Woccon) to itisi (soot in Catawba) Lexical set 32: Yendare (fat in Woccon) to yąk (grease in Catawba)",
+      "grammar_lineage": "proto_catawban",
       "source_chunk_index": 2,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "C=ch (č)\nM and N are nasal consonants\nBilabial consonants- two lips to make it.\nIn Catawba it was a b and p… due to denasalization\n                    B and P are Plosive consonants",
+      "text": "Woccon and Catawba show limited borrowing due to significant differences between the languages. This suggests that shared vocabulary is likely inherited from a common ancestor (Proto-Catawban) rather than recent contact-induced borrowing.",
       "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "C=ch (č) M and N are nasal consonants Bilabial consonants- two lips to make it. In Catawba it was a b and p… due to dena",
+      "source_excerpt": "Catawba and Woccon do not have a ton of borrowing given the differences…",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 2,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "pronunciation_notes": [
+    {
+      "text": "The consonant 'C' in Woccon is pronounced as 'chuh' (/tʃ/), equivalent to the Americanist Phonetic Alphabet character 'Č'.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "the C is probably a “chuh” sound instead of the one on the chart... Č=chuh, but so does our “c”",
+      "source_chunk_index": 1,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Vowel pronunciation mappings: 'I' sounds like 'e'; 'E' sounds like 'ay'; 'A' sounds like 'ah'; 'U' sounds like 'oo'; 'O' sounds like 'oh'. Long vowels are marked with a colon (:).",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "I=e e=ay a=ah u-=oo... Long sounds are often written with a colon (:)",
+      "source_chunk_index": 1,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Vowel Pronunciation: I is pronounced 'eee'; E is pronounced 'eh' or 'ehn'; A is pronounced 'ahhhn'; U is pronounced 'oooooong'. Nasal vowels involve the tongue on the top of the mouth with air exiting from the nose, similar to 'eeng'. The diacritic for nasalization is the ogonek or nasal hook. Consonants: C is pronounced 'ch' (č). M and N are nasal consonants. B and P are plosive consonants (bilabial, made with two lips). In Catawba, B and P resulted from denasalization. J is pronounced 'yuh', and Y is pronounced 'yuh'.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "I:= eee E:= eh (ehn) A:= ahhhn U:=oooooong Nasal- tongue on top of mouth... Little thing underneath is ogonek or nasal hook Nasal consonants= c C=ch (č) M and N are nasal consonants Bilabial consonant",
+      "grammar_lineage": "woccon_attested",
       "source_chunk_index": 2,
       "_chunk_page_start": null,
       "_chunk_page_end": null
@@ -101,71 +126,21 @@
   ],
   "cultural_notes": [
     {
-      "text": "Language reclamation impacts all tribes and has bearing on where we are in time. We have something to work with thankfully.",
+      "text": "The Waccamaw people did not experience the same level of forced assimilation through boarding schools as some other tribes, allowing for the retention of some cultural and linguistic elements. However, significant assimilation pressures existed. Research into Dawes and Guion Miller rolls suggests looking for Woccon names, potentially by comparing with Catawba records, as naming conventions are a key area for linguistic recovery.",
       "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "Cheryl= as meeting with other tribes, doing work, we are all working in this direction. Language reclamation impacts all of us, and has bearing on where we are in time.",
+      "source_excerpt": "We did not have to deal with boarding schools, etc... Colonized names, and others. Can you find names that might be Woccon- look at the Catawba... we need knowledge of how names work in Woccon",
       "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "We need to understand how names work in Woccon by looking at Catawba records.",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "Corey= we need knowledge of how names work in Woccon- would be interesting to look at the Catawba’s records.",
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "Semantic shifts= shifts in meaning.\n                    Lexical sets= lexicon is the body of words in a language, comparing sets of words\n                    Catawba and Woccon do not have a ton of borrowing given the differences…\nLexical set 21: clay shifted to pipe in meaning from Catawba to Woccon",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "Semantic shifts= shifts in meaning. Lexical sets= lexicon is the body of words in a language, compar",
-      "source_chunk_index": 2,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "Lexical set 23: Wee-kau to Wiya (belt in Woccon to String in Catawba)\n                                    Lexical narrowing.",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "Lexical set 23: Wee-kau to Wiya (belt in Woccon to String in Catawba) Lexical narrow",
-      "source_chunk_index": 2,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "Lexical set 25: too-she (smoke in Woccon) to itisi (soot in Catawba)",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "Lexical set 25: too-she (smoke in Woccon) to itisi (soot in Catawba)",
-      "source_chunk_index": 2,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "Lexical set 32: Yendare (fat in Woccon) to yąk (grease in Catawba)\n                    J= yuh and y=yuh",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "Lexical set 32: Yendare (fat in Woccon) to yąk (grease in Catawba) J= yuh and y=yuh",
-      "source_chunk_index": 2,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     }
   ],
   "audit": {
-    "raw_lexicon_count": 5,
+    "raw_lexicon_count": 4,
     "kept_lexicon_count": 4,
-    "dropped_missing_fields": [
-      {
-        "reason": "missing_woccon_or_english",
-        "woccon": "Wonsh-shee",
-        "english": null
-      }
-    ],
+    "dropped_missing_fields": [],
     "dropped_duplicates": [],
-    "dropped_non_dict": 0
+    "dropped_non_dict": 0,
+    "kept_catawba_count": 0
   }
 }

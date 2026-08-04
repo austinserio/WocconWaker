@@ -1,11 +1,12 @@
 {
   "source_path": "Possible teaching tools/Possible teaching tools",
   "source_url": "https://drive.google.com/file/d/1R6R6zDDR9XZti94mouv1cobgRXdaMJme2pJCCt_kVfQ/view",
+  "content_language": "woccon",
   "lexicon_entries": [
     {
       "woccon": "Tonne",
-      "english": "Rock",
-      "pos": "noun",
+      "english": "1",
+      "pos": "numeral",
       "pronunciation": null,
       "source_page": null,
       "source_excerpt": null,
@@ -16,8 +17,8 @@
     },
     {
       "woccon": "Num-perre",
-      "english": "Paper/Skins",
-      "pos": "noun",
+      "english": "2",
+      "pos": "numeral",
       "pronunciation": null,
       "source_page": null,
       "source_excerpt": null,
@@ -28,8 +29,8 @@
     },
     {
       "woccon": "Nam-mee",
-      "english": "Scissors",
-      "pos": "noun",
+      "english": "3",
+      "pos": "numeral",
       "pronunciation": null,
       "source_page": null,
       "source_excerpt": null,
@@ -40,8 +41,8 @@
     },
     {
       "woccon": "Mei",
-      "english": "Go",
-      "pos": "verb",
+      "english": "go",
+      "pos": "numeral",
       "pronunciation": null,
       "source_page": null,
       "source_excerpt": null,
@@ -52,11 +53,11 @@
     },
     {
       "woccon": "Mothei",
-      "english": "Win (give it to me)",
+      "english": "win",
       "pos": "verb",
       "pronunciation": null,
       "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "win= Mothei (give it to me)",
       "source_chunk_index": 0,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
@@ -64,11 +65,11 @@
     },
     {
       "woccon": "ya-",
-      "english": "Lose (yours)",
-      "pos": "prefix",
+      "english": "lose",
+      "pos": "pronoun/possessive",
       "pronunciation": null,
       "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "lose= ya- (yours)",
       "source_chunk_index": 0,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
@@ -184,7 +185,7 @@
     },
     {
       "woccon": "Yau-hauk",
-      "english": "Snake",
+      "english": "Goose",
       "pos": "noun",
       "pronunciation": null,
       "source_page": null,
@@ -196,7 +197,7 @@
     },
     {
       "woccon": "Wittau",
-      "english": "Rat",
+      "english": "Snake",
       "pos": "noun",
       "pronunciation": null,
       "source_page": null,
@@ -208,7 +209,7 @@
     },
     {
       "woccon": "Soccon",
-      "english": "Mink",
+      "english": "Rat",
       "pos": "noun",
       "pronunciation": null,
       "source_page": null,
@@ -220,7 +221,7 @@
     },
     {
       "woccon": "Yenwetoa",
-      "english": "Horse",
+      "english": "Mink",
       "pos": "noun",
       "pronunciation": null,
       "source_page": null,
@@ -232,7 +233,7 @@
     },
     {
       "woccon": "Auhaun",
-      "english": "Goose",
+      "english": "Horse",
       "pos": "noun",
       "pronunciation": null,
       "source_page": null,
@@ -265,37 +266,69 @@
       "_chunk_page_start": null,
       "_chunk_page_end": null,
       "source": "community_drive"
-    }
-  ],
-  "grammar_notes": [
+    },
     {
-      "text": "The prefix 'ya-' is used to indicate the action of losing, as in 'ya- (yours)' which means 'lose'. This can be applied to create new forms indicating loss.",
+      "woccon": "itte terraugh",
+      "english": "Rock",
+      "pos": "noun",
+      "pronunciation": null,
       "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "lose= ya- (yours)",
-      "grammar_lineage": "woccon_attested",
+      "source_excerpt": null,
       "source_chunk_index": 0,
       "_chunk_page_start": null,
-      "_chunk_page_end": null
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "teep",
+      "english": "Paper/skins",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": null,
+      "source_excerpt": null,
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "toc koor",
+      "english": "Scissors",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": null,
+      "source_excerpt": null,
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
     }
   ],
+  "grammar_notes": [],
   "pronunciation_notes": [],
   "cultural_notes": [
     {
-      "text": "The game of Rock, Paper (Skins), Scissors is adapted from Dr. Roberts and uses Woccon terms for its components: 'itte terraugh' for rock, 'teep' for paper/skins, and 'toc koor' for scissors.",
+      "text": "The text presents Woccon vocabulary adapted for community teaching tools, specifically card games (War) and board games (Bingo, Rock Paper Scissors). This indicates a revitalization effort using familiar game structures to teach numerals, animal names, and common verbs/pronouns.",
       "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "Rock: itte terraugh Paper/skins: teep Scissors: toc koor",
+      "source_excerpt": "Possible Teaching Tools... War (card game, adapted from Dr. Roberts)... Bingo... Rock, Paper (Skins), Scissors (adapted from Dr. Roberts)",
       "source_chunk_index": 0,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     }
   ],
   "audit": {
-    "raw_lexicon_count": 22,
-    "kept_lexicon_count": 22,
+    "raw_lexicon_count": 26,
+    "kept_lexicon_count": 25,
     "dropped_missing_fields": [],
-    "dropped_duplicates": [],
-    "dropped_non_dict": 0
+    "dropped_duplicates": [
+      {
+        "woccon": "Mei",
+        "english": "Go",
+        "reason": "duplicate_woccon_and_english"
+      }
+    ],
+    "dropped_non_dict": 0,
+    "kept_catawba_count": 0
   }
 }

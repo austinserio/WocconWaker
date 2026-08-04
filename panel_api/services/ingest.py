@@ -421,13 +421,12 @@ def process_document(
 
     _set_document_progress(db, doc, 92, "Resolving provenance")
 
-    from content_language import allows_woccon_lexicon
+    from content_language import allows_woccon_lexicon, allows_woccon_rules
 
     doc_language = getattr(doc, "content_language", None) or "woccon"
     raw_lexicon = result.get("lexicon_entries") or []
     if raw_lexicon and not allows_woccon_lexicon(doc_language):
-        # Final safety net before anything reaches PendingLexicon: a Catawba or non-linguistic
-        # document cannot contribute Woccon vocabulary regardless of what extraction returned.
+        # Source-material gate: Catawba/context documents cannot reach PendingLexicon.
         log.warning(
             "Document %s has content_language=%s; discarding %d lexicon entries",
             doc.id, doc_language, len(raw_lexicon),
@@ -508,6 +507,16 @@ def process_document(
         ("pronunciation", result.get("pronunciation_notes") or []),
         ("cultural", result.get("cultural_notes") or []),
     ]
+    if not allows_woccon_rules(doc_language):
+        # Source-material gate: Catawba grammar stays in catawba_staging JSON only.
+        dropped_rules = sum(len(notes) for _, notes in category_lists)
+        if dropped_rules:
+            log.warning(
+                "Document %s has content_language=%s; discarding %d grammar/pronunciation/cultural notes "
+                "(not inserting PendingRule rows)",
+                doc.id, doc_language, dropped_rules,
+            )
+        category_lists = []
     for category, notes in category_lists:
         extracted_counts["rules"] += len(notes)
         for note in notes:

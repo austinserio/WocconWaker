@@ -52,9 +52,19 @@ def classify_path(path: Optional[str]) -> str:
     return WOCCON
 
 
+def allows_woccon_pending(language: Optional[str]) -> bool:
+    """Only Woccon sources may contribute rows to Woccon pending tables (lexicon, rules)."""
+    return (language or WOCCON) == WOCCON
+
+
 def allows_woccon_lexicon(language: Optional[str]) -> bool:
     """Only Woccon sources may contribute entries to the Woccon lexicon."""
-    return (language or WOCCON) == WOCCON
+    return allows_woccon_pending(language)
+
+
+def allows_woccon_rules(language: Optional[str]) -> bool:
+    """Only Woccon sources may contribute grammar/pronunciation/cultural notes to PendingRule."""
+    return allows_woccon_pending(language)
 
 
 def is_woccon_source(path: Optional[str]) -> bool:

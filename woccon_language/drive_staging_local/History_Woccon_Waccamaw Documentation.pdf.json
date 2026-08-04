@@ -1,27 +1,16 @@
 {
   "source_path": "History/Woccon_Waccamaw Documentation.pdf",
   "source_url": "https://drive.google.com/file/d/1cvWz2FY-75QErh5uo9e2EHPOVPy63fK9/view",
+  "content_language": "woccon",
   "lexicon_entries": [
     {
-      "woccon": "Woccon",
-      "english": "place name",
+      "woccon": "Witecaw/Wittecaw",
+      "english": "probably an old village site",
       "pos": "noun",
       "pronunciation": null,
       "source_page": null,
-      "source_excerpt": "Just as an aside- Woccon is the start of the word, or but mau at the end is known to mean “place of”",
-      "source_chunk_index": 2,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
-      "source": "community_drive"
-    },
-    {
-      "woccon": "mau",
-      "english": "of place",
-      "pos": "suffix",
-      "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": "Just as an aside- Woccon is the start of the word, or but mau at the end is known to mean “place of”",
-      "source_chunk_index": 2,
+      "source_excerpt": "1717- oldest land grant in the area (that we know of) William Waties names his plantation Witecaw/Wittecaw= probably an old village site.",
+      "source_chunk_index": 6,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
       "source": "community_drive"
@@ -29,12 +18,42 @@
   ],
   "grammar_notes": [
     {
-      "text": "The suffix 'mau' can be added to a noun stem to indicate 'place of'. For example, if 'Woccon' means a place name, then 'Woccan-mau' would mean 'place of Woccon'.",
-      "source_page": null,
+      "text": "The morpheme 'but mau' (or 'butmau') functions as a suffix or post-position meaning 'place of'. It is attached to the end of a word to indicate location or origin associated with that word. Example context: 'Woccon' is the start of the word, or 'but mau' at the end is known to mean 'place of'.",
+      "source_page": 1,
       "source_page_end": null,
       "source_excerpt": "Just as an aside- Woccon is the start of the word, or but mau at the end is known to mean “place of”",
       "grammar_lineage": "woccon_attested",
       "source_chunk_index": 2,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon is classified within the Siouan linguistic family, specifically as part of the Eastern Siouan branch alongside Catawba. It is described as being most closely related to Catawba.",
+      "source_page": 1,
+      "source_page_end": null,
+      "source_excerpt": "“Woccon was most closely related to Catawba…within the Siouan linguistic family.”p.1 More appropriately it is part of the Siouan Linguistic family which has two branches: 1. Eastern Siouan= Catawba and Woccon",
+      "grammar_lineage": "proto_siouan_catawban",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon is classified as a dormant Eastern Siouan language. It closely resembled Catawba and is considered one of two Catawban languages, which are part of the Siouan language family. This establishes the genetic affiliation necessary for comparative reconstruction using Catawba and Proto-Siouan data.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "“Woccon is a dormant Eastern Siouan language” “The Woccon language closely resembled Catawba, and was considered one of two Catawban languages, which are part of the Siouan language family.”",
+      "grammar_lineage": "proto_siouan_catawban",
+      "source_chunk_index": 10,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon is grouped within the Western Siouan branch alongside Dakota, Ofo, Tutelo, and Biloxi. This classification aids in identifying cognates and structural parallels with these specific Western Siouan languages.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "2. Western Siouan= Dakota, Ofo, Tutelo, Biloxi, etc.",
+      "grammar_lineage": "siouan_comparative",
+      "source_chunk_index": 10,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     }
@@ -42,133 +61,88 @@
   "pronunciation_notes": [],
   "cultural_notes": [
     {
-      "text": "The Woccon/Waccamaw people have been referred to by various names throughout history, including Guacaya (1521), Wococon (1606), and Wattomas (1714).",
+      "text": "The Waccamaw people have significant historical ties with the Cheraw/Saraw, Waccamaw of NC, Lumbee, Cape Fear, and the Catawba nations. Historical disruptions caused by Spanish entrada (16th-17th centuries), including disease, enslavement, and fear, led to mass migration and displacement, causing many South Carolina tribes to move into the interior or up the coastline into North Carolina.",
+      "source_page": 1,
+      "source_page_end": null,
+      "source_excerpt": "We still share significant ties with the Cheraw/Saraw, Waccamaw of Nc, Lumbee, Cape Fear, and the Catawba (among others).*** 1524 Verrazzano lands at mouth of Cape fear River... Spanish entrance moves",
+      "source_chunk_index": 2,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The name 'Waccamaw' was used by the English in 1670 to describe people living along the Waccamaw and PeeDee Rivers. The river itself was not named the Waccamaw River until the Tuscarora War in the 1700s; previously, Francisco Gordillo named it St. John the Baptist River in 1521.",
+      "source_page": 1,
+      "source_page_end": null,
+      "source_excerpt": "1521 Francisco Gordillo possibly labels the Waccamaw as the Guacaya... he names the Waccamaw River St. John the Baptist River. (Not named the Waccamaw River until the Tuscarora War in the 1700s)... 16",
+      "source_chunk_index": 2,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Waccamaw people have been referred to by numerous exonyms in historical records, including Guacaya (1521), Wococon (1606), Wokakon (1607), Woccoa (1701), Wattomas (1714), Wackamaws/Wacawns/Waccamaus (1715), Waccamawe, Wacemaus, Wachamau (1715), Waggoman (1715), Wigomaw (1720), Vocamas (1720), Waggamaw (1760), Wicomaw (1760), Waggomau/Waggomeau (1764), Wagganaw (1779), and Wicomau (1795). They were also known as 'Northward’s Indians' and 'Parched Corn Indians'.",
       "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "Names we have been called: Guacaya (Francisco Gordillo, 1521) Wococon (Virginiae item et Floridae Americae Provinciarum, nova descriptio.1606) Wattomas (Barnwell (1714), 1908: 31)",
+      "source_excerpt": "Names we have been called: Guacaya (Francisco Gordillo, 1521) Wococon (Virginiae item et Floridae Americae Provinciarum, nova descriptio.1606) Wokakon (Norumbega et Virginia, 1607) Woccoa (Lawson, 170",
       "source_chunk_index": 0,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "The Woccon Indians primarily lived between Neuse River and one of its affluents, near present-day Goldsboro, Wayne County, North Carolina.",
+      "text": "The Woccon belonged to the Siouan linguistic stock, with their closest relations being the Catawba. The vocabulary recorded by Lawson (c. 1701) shows that the language was nearer Catawba than any other known variety of speech.",
       "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "The Woccon primarily lived between Neuse River and one of its affluents, near present-day Goldsboro, Wayne County, North Carolina.",
+      "source_excerpt": "The Woccon belonged to the Siouan linguistic stock, their closest relations being the Catawba. ... Lawson writing about 1701, who recorded 150 words of their language. These show that it was nearer Ca",
       "source_chunk_index": 1,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "The first mention of the Woccon appears to be by Lawson writing about 1701, who recorded 150 words of their language.",
+      "text": "The Woccon primarily lived between the Neuse River and one of its affluents, near present-day Goldsboro, Wayne County, North Carolina. Their territory extended from Winyah Bay up the Waccamaw River to the Cape Fear, and somewhat to the Neuse River.",
       "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "The first mention of the Woccon appears to be by Lawson writing about 1701, who recorded 150 words of their language.",
+      "source_excerpt": "The Woccon primarily lived between Neuse River and one of its affluents, near present-day Goldsboro, Wayne County, North Carolina. ... Waccamaw territory was from Winyah Bay up Waccamaw River to the C",
       "source_chunk_index": 1,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "Lawson gives 120 warriors in 1701.",
+      "text": "Known Woccon villages included Tooptatmeer and Yupwauremau, both supposed to have been in Greene County.",
       "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "Lawson gives 120 warriors in 1701.",
+      "source_excerpt": "Villages: Tooptatmeer, supposed to have been in Greene County. Yupwauremau, supposed to have been in Greene County.",
       "source_chunk_index": 1,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "The Spanish entrada in the 16th and 17th centuries impacted almost all eastern seaboard nations, causing disruption and mass migration. Many South Carolina tribes either moved into the interior or up the coastline into what is today North Carolina.",
+      "text": "The Woccon took part against the whites in the Tuscarora Wars (1711-1715) and were probably extinguished as a tribe at that time. Remnants fled north with the Tuscarora, united with the Catawba, or combined with other Siouan remnants in the people later known as Croatan.",
       "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "***Almost no tribal nation is still in their exact same place. The Spanish entrada in the 16th and 17th centuries impacted almost all eastern seaboard nations, whether they physically interacted with ",
-      "source_chunk_index": 2,
+      "source_excerpt": "They took part against the whites in the Tuscarora Wars (1711-1715) and were probably extinguished as a tribe at that time, the remnant fleeing north with the Tuscarora, uniting with the Catawba, or c",
+      "source_chunk_index": 1,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "The Woccon/Waccamaw people have significant ties with the Cheraw/Saraw, Waccamaw of Nc, Lumbee, Cape Fear, and the Catawba (among others).",
+      "text": "The Woccon are distinct among the southern group of eastern Siouan tribes because, other than the Catawba, they are the only tribe from which a vocabulary has been preserved.",
       "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "***Almost no tribal nation is still in their exact same place. The Spanish entrada in the 16th and 17th centuries impacted almost all eastern seaboard nations, whether they physically interacted with ",
-      "source_chunk_index": 2,
+      "source_excerpt": "The sole claim of the Woccon to distinction is from the fact that it is the only one of the southern group of eastern Siouan tribes other than the Catawba from which a vocabulary has been preserved.",
+      "source_chunk_index": 1,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "1683 Proprietors heard that settlers were making war on the Indians around Winyah Bay in order to obtain slaves. Although a 1703 law placed a duty of 20 shillings on each Indian slave exported.",
+      "text": "Population estimates: Mooney (1928) estimated 600 Woccon in 1600. Lawson recorded 120 warriors in 1701.",
       "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "(Ind. Rep. Quarterly 1973, Vol. 7, No. 1)",
-      "source_chunk_index": 3,
+      "source_excerpt": "The number of Woccon was estimated by Mooney (1928) at 600 in 1600. Lawson gives 120 warriors in 1701.",
+      "source_chunk_index": 1,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "1695- Cape Fear are constantly attacked by natives allied with SC (Charleston) so they become “Tribute Indians” and start saving shipwreck victims. They save 52 passengers from a New England ship.",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "(MIlling 1969:20)",
-      "source_chunk_index": 3,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "1699, September 23rd- Richard Traunter describes: “between us and the Sea A Nation of Indians called the Wacawn’s, being Caniballs, and Maneaters..",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "(Dahlberg)",
-      "source_chunk_index": 3,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "1701 John Lawson records 120 fighting men, and two towns “Yupwareremau and Tooptatmeer” plus 500 inhabitants. Records 150 words of the language and identifies them as “Siouan stock.” Also says that a group have broken away from the main settlement and relocated southward.",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "(New Voyage to Carolina)",
-      "source_chunk_index": 3,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "1711-1713 Tuscarora War- we are asked to join the war effort by Barnwell (against the Tuscarora). Part of Capt. Bull’s Co. in Barnwell’s Army.",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "(Barnwell 1908:31)",
-      "source_chunk_index": 3,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "2 Woccon are arrested in VA and charged with leaving NC without permission. Woccon name disappears around the same time Waccamaw name appears.",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "2 Woccon are arrested in VA and charged with leaving NC without permission. Woccon name disappears around the same time",
-      "source_chunk_index": 3,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "P. 43 (Barnwell’s Second) “The Committee appointed to advise with Col. Barnwell about the ways & means further to assistance the people of North Carolina against the Tusquerora Indians, do report his opinion to be as follows.",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "P. 43 (Barnwell’s Second) “The Committee appointed to advise with Col. Barnwell about the ways & means further to assist",
-      "source_chunk_index": 3,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "Pre-1707 Thomas Smith asks for a license to trade with tribes and establishes a trading fort on Cape Fear at either Smith or Cape Island.",
-      "source_page": 33,
-      "source_page_end": null,
-      "source_excerpt": "Pre-1707 Thomas Smith asks for a license to trade with tribes Refuses to go through SC- got one from NC, claimed the Cape Fear were a northern tribe, and not in jurisdiction of SC…. Established a trad",
-      "source_chunk_index": 5,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "In 1712, James Moore JR. asks the Waccamaw and Cape Fears (known to be with the Woccon often) to join him against the Tuscarora.",
+      "text": "The Waccamaw people were mentioned by name in 1712, when James Moore Jr. asked them and the Cape Fear people (who were known to be associated with the Woccon) to join him against the Tuscarora.",
       "source_page": 33,
       "source_page_end": null,
       "source_excerpt": "1712- Waccamaw name is mentioned – James Moore JR. asks them and Cape Fears (known to be with the Woccon often) to join him against the Tuscarora.",
@@ -177,299 +151,165 @@
       "_chunk_page_end": null
     },
     {
-      "text": "In 1715, during the Yamassee War, the Waccamaw joined the Yamassee and Cheraw in attacking South Carolina.",
+      "text": "In 1715, the Waccamaw population was recorded as 610 people living near the Winyaw of the Pee Dee River, while 200 'Cape Fears' lived to the north.",
       "source_page": 33,
       "source_page_end": null,
-      "source_excerpt": "-we join Yamassee and Cheraw -April 15, 1715 attack, along with a large number of other native nations, SC",
+      "source_excerpt": "1715- Waccamaw have 610 people living near Winyaw of Pee Dee River, 200 “Cape Fears” live to the north.",
       "source_chunk_index": 5,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "In 1715, the Waccamaw were attacked by Maurice Moore, defeated, and many were taken captive/enslaved.",
+      "text": "During the Yamassee War in 1715, the Waccamaw joined the Yamassee and Cheraw. On April 15, 1715, they attacked South Carolina along with other native nations. They were later attacked by Maurice Moore, defeated, and many were taken captive or enslaved.",
       "source_page": 33,
       "source_page_end": null,
-      "source_excerpt": "-Attacked by Maurice Moore in 1715, defeated, and many were taken captive/enslaved.",
+      "source_excerpt": "1715 Yamassee War -we join Yamassee and Cheraw -April 15, 1715 attack... Attacked by Maurice Moore in 1715, defeated, and many were taken captive/enslaved.",
       "source_chunk_index": 5,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "The Waccamaw people lived between the Black and Sampit Rivers at Winyah Bay with 100 fighting men.",
+      "text": "Thomas Smith, prior to 1707, sought a license to trade with tribes. He refused to go through South Carolina, obtaining one from North Carolina instead, claiming the Cape Fear were a northern tribe not under SC jurisdiction. He established a trading fort on the Cape Fear.",
+      "source_page": 33,
+      "source_page_end": null,
+      "source_excerpt": "Pre-1707 Thomas Smith asks for a license to trade with tribes Refuses to go through SC- got one from NC, claimed the Cape Fear were a northern tribe... Established a trading fort on Cape Fear",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "In 1717, William Waties named his plantation 'Witecaw' or 'Wittecaw', which is identified as probably being an old village site. This indicates the persistence of Woccon place names in land grants during the early colonial period.",
       "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "living between Black and Sampit Rivers at Winyah Bay with 100 fighting men.",
+      "source_excerpt": "1717- oldest land grant in the area (that we know of) William Waties names his plantation Witecaw/Wittecaw= probably an old village site.",
       "source_chunk_index": 6,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "In 1716, William Watis (Waties) Sr. was appointed as a special agent for trade at Winyaw.",
+      "text": "The Waccamaw people were located between the Waccamaw and Pee Dee Rivers, with a head count of 4 towns and 610 people. They later moved to the Black River area by 1718.",
       "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "1716 Charleston appointed special agent William Watis (Waties) Sr. as factor at Winyaw",
+      "source_excerpt": "-head count is 4 towns, and 610 people between the Waccamaw and Pee Dee Rivers. ... 1718 Reported by trader Meredith Hughes that they have moved to the Black River",
       "source_chunk_index": 6,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "In 1718, the Waccamaw people had reportedly moved to the Black River.",
+      "text": "A trading house named Uauenee (also spelled Your Enee or Yahaunnah) was built in 1716 to be closer to the Pedee and Waccamaw rivers, indicating a significant settlement or trading post location associated with the Waccamaw.",
       "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "Reported by trader Meredith Hughes that they have moved to the Black River",
+      "source_excerpt": "1716 Uauenee/Your Enee/Yahaunnah trading house built to be closer to the Pedee and Waccamaw",
       "source_chunk_index": 6,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "The Waccamaw town of several hundred people operated independently, having their own headman and fields. They cooperated with the Catawba nation.",
-      "source_page": 82,
+      "text": "In 1683, Proprietors heard that settlers were making war on Indians around Winyah Bay to obtain slaves. A 1703 law placed a duty of 20 shillings on each Indian slave exported.",
+      "source_page": 1,
       "source_page_end": null,
-      "source_excerpt": "Waccamaw town of several hundred people operated independently- had own headman and fields Cooperated with Catawba nation",
-      "source_chunk_index": 7,
+      "source_excerpt": "1683 Proprietors heard that settlers were making war on the Indians around Winyah Bay in order to obtain slaves. Although a 1703 law placed a duty of 20 shillings on each Indian slave exported…",
+      "source_chunk_index": 3,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "Due to raids and enslavement by Seneca, Cherokee, and other groups, some Woccon had confederated with the Catawba.",
-      "source_page": 83,
+      "text": "Between 1695 and 1699, the Cape Fear/Waccamaw people were constantly attacked by natives allied with South Carolina (Charleston). They became 'Tribute Indians' and began saving shipwreck victims, including 52 passengers from a New England ship.",
+      "source_page": 1,
       "source_page_end": null,
-      "source_excerpt": "Some had confederated with the Catawba due to raids and enslavement by Seneca, Cherokee, and other groups",
-      "source_chunk_index": 7,
+      "source_excerpt": "1695- Cape Fear are constantly attacked by natives allied with SC (Charleston) so they become “Tribute Indians” and start saving shipwreck victims. They save 52 passengers from a New England ship",
+      "source_chunk_index": 3,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "In 1723, some Waccamaw sought refuge with the Winyaw and Pedee.",
-      "source_page": null,
+      "text": "In 1699, Richard Traunter described the Wacawn’s (Waccamaw) as 'Caniballs, and Maneaters.'",
+      "source_page": 1,
       "source_page_end": null,
-      "source_excerpt": "1723 some seek refuge with Winyaw -some with the Pedee",
-      "source_chunk_index": 7,
+      "source_excerpt": "1699, September 23rd- Richard Traunter describes: “between us and the Sea A Nation of Indians called the Wacawn’s, being Caniballs, and Maneaters..”",
+      "source_chunk_index": 3,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "A Catawba leader visited Charleston in 1727 to explain crimes committed by Waccamaws and Cheraws living amongst them. The Waccamaw village was a half mile from that of the Catawba leaders.",
-      "source_page": null,
+      "text": "In 1701, John Lawson recorded 120 fighting men and two towns ('Yupwareremau' and 'Tooptatmeer') plus 500 inhabitants. He recorded 150 words of the language and identified them as 'Siouan stock.' He also noted a group had broken away and relocated southward.",
+      "source_page": 1,
       "source_page_end": null,
-      "source_excerpt": "1727 Sept. “a Catawba leader and eight others visited Charleston to explain crimes committed by Waccamaws and Cheraws living amongst them",
-      "source_chunk_index": 7,
+      "source_excerpt": "1701 John Lawson records 120 fighting men, and two towns “Yupwareremau and Tooptatmeer” plus 500 inhabitants. Records 150 words of the language and identifies them as “Siouan stock.” -also says that a",
+      "source_chunk_index": 3,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "Mooney (1894: 77) believes that the Waccamaw were finally incorporated with the Catawba, a view echoed by Hodge (1910: 887) and mentioned by Swanton (1952:101). It is possible they allied themselves with the Catawba or were absorbed by English settlements.",
-      "source_page": null,
+      "text": "During the Tuscarora War (1711-1713), the Waccamaw were asked to join the war effort by Barnwell against the Tuscarora. They were part of Capt. Bull’s Co. in Barnwell’s Army.",
+      "source_page": 1,
       "source_page_end": null,
-      "source_excerpt": "Mooney (1894: 77) believes that the Waccamaw were finally incorporated with the Catawba, a view echoed by Hodge (1910: 887)",
-      "source_chunk_index": 7,
+      "source_excerpt": "1711-1713 Tuscarora War- we are asked to join the war effort by Barnwell (against the Tuscarora). Part of Capt. Bull’s Co. in Barnwell’s Army",
+      "source_chunk_index": 3,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "The Waccamaw people are reported in the Low Country in 1728/1733.",
-      "source_page": null,
+      "text": "Two Woccon were arrested in Virginia and charged with leaving North Carolina without permission. Around this time, the name 'Woccon' disappeared and 'Waccamaw' appeared.",
+      "source_page": 1,
       "source_page_end": null,
-      "source_excerpt": "1728/1733 they are reported in Low Country",
+      "source_excerpt": "2 Woccon are arrested in VA and charged with leaving NC without permission. Woccon name disappears around the same time Waccamaw name appears.",
+      "source_chunk_index": 3,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "A committee advised Col. Barnwell that it was necessary to prosecute the war against the Tusquerora Indians by encouraging the Wachamau and Cape Fear Indians. They were to meet at Barnwell's fort to join NC forces. Traders were to encourage them, and they were to be paid for every scalp.",
+      "source_page": 1,
+      "source_page_end": null,
+      "source_excerpt": "P. 43 (Barnwell’s Second) “The Committee appointed to advise with Col. Barnwell about the ways & means further to assistance the people of North Carolina against the Tusquerora Indians... more especia",
+      "source_chunk_index": 3,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Waccamaw people were reported in the Low Country in 1728/1733. In 1730, they were blamed for shooting and killing an Indian slave belonging to Meredith Hughes. Between 1734 and 1741, the Cape Fear and Waccamaw were still present in parts of South Carolina and North Carolina. By 1741, they were listed in Weaipee Town (Catawba area) with headmen receiving commissions from the English. A war broke out between the Waccommassus (Waccamaw) and South Carolina in 1749. In 1751, they were described as 'one of the small friendly tribes' that South Carolina wanted to be at peace with the Iroquois. The name 'Waccamaw' was last referenced in 1755 when they were called 'Settlement Indians.' References to them appear in papers from 1753, 1770, and 1772. In May 1778, the Council of South Carolina provided protection for them, and many fled to North Carolina swamps. From 1780 to 1795, Dimery was located in the Drowning Creek Community in modern Robeson County, NC. In 1795, Dimery sold his land and moved to live with the 'Indians of Marlboro.' In 1810, John Dimery purchased 300 acres at 'Dog Bluff.' The 1850 Census in SC listed 3 'Indian families' in Dog Bluff: Sarah Cook, Cockren Thompkins, and John Demery. An 1876 article in the Horry News listed 'Colored Voters' in Dog Bluff. Dimery Church was formed in 1878, eventually becoming Bethel Missionary Baptist. The church was constructed in 1886. In the early 1900s, Holly Hill Free Will Baptist Church was established.",
+      "source_page": 1,
+      "source_page_end": 1,
+      "source_excerpt": "1728/1733 they are reported in Low Country... Early 1900s- Holly Hill Free Will Baptist Church",
       "source_chunk_index": 8,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "In 1749, a war broke out between the Waccommassus (Waccamaw) and South Carolina.",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "1749- War broke out between Waccommassus (Waccamaw, Waccamaw-Siouan website) and SC",
-      "source_chunk_index": 8,
+      "text": "The Waccamaw town operated independently with its own headman and fields, though it cooperated with the Catawba nation. Some Waccamaw confederated with the Catawba due to raids and enslavement by Seneca, Cherokee, and other groups. In 1723, some sought refuge with the Winyaw and others with the Pedee. In 1725, they were largely located in NC on the Lumber River. Following the 'Battle of Sugar Loaf' in 1725, Cape Fear Indians were forced south to the Winyah Bay area. In 1727, a Catawba leader reported that the Waccamaw leader regarded him not, indicating social distance despite proximity. Historians debate whether the Waccamaw were finally incorporated with the Catawba or absorbed by English settlements.",
+      "source_page": 1,
+      "source_page_end": 1,
+      "source_excerpt": "locations of and relationships between a set of core Catawba towns and ten others nearby… Waccamaw town of several hundred people operated independently- had own headman and fields Cooperated with Cat",
+      "source_chunk_index": 7,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "The Waccamaw people are last referred to as 'Settlement Indians' in 1755.",
-      "source_page": null,
+      "text": "Historical timeline of the Waccamaw people includes miscegenation cases (1905-1921), the founding and classification of Pine Level School (1908-1922), land auctions (1914), school closure (1955), church fire (1983), formation of the modern tribe (1992), land purchase (2004), recognition (2005), and HR1942 signing (2021). Julius Hatcher was remembered as an 'Indian Doctor'.",
+      "source_page": 1,
       "source_page_end": null,
-      "source_excerpt": "1755- being called “Settlement Indians”- last reference to the name “Waccamaw”",
-      "source_chunk_index": 8,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "In 1810, John Dimery purchases 300 acres in 'Dog Bluff'.",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "1810- John Dimery purchases 300 acres “Dog Bluff”",
-      "source_chunk_index": 8,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "The Waccamaw people are listed as having hunting grounds up to the early 1750s.",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "still listed as having “hunting grounds”",
-      "source_chunk_index": 8,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "1905 Miscegenation case with Julius Hatcher and Martha Mishoe. Remembered as being an “Indian Doctor”",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "Miscegenation case with Julius Hatcher and Martha Mishoe. Remembered as being an “Indian Doctor”",
+      "source_excerpt": "1905 Miscegenation case with Julius Hatcher and Martha Mishoe Remembered as being an “Indian Doctor” 1908 Daniel Alford Miscegenation case with Susie Dimery -Dimery School founded- “Pine Level School”",
       "source_chunk_index": 9,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "1908 Daniel Alford Miscegenation case with Susie Dimery -Dimery School founded- “Pine Level School”",
+      "text": "The Waccamaw territory historically extended from Winyah Bay up the Waccamaw River to the Cape Fear, and somewhat to the NEuse River. Waccon was a subdivision of the Waccamaw people.",
       "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "Miscegenation case with Susie Dimery. Pine Level School",
-      "source_chunk_index": 9,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "1908 W.I. Hatcher miscegenation case with Manda Mishoe",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "W.I. Hatcher miscegenation case with Manda Mishoe",
-      "source_chunk_index": 9,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "1914- Dimery land up for auction- “lands formerly belonging to” him in Galivants Ferry township were bought by George J Holliday (Conway Newspaper Nov. 5, 1914)",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "Dimery land up for auction. Lands bought by George J Holliday",
-      "source_chunk_index": 9,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "1921 Article in Horry Herald April 23rd about – “Indian Blood” in the Dimery Settlement.",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "Article in Horry Herald about Indian Blood in the Dimery Settlement.",
-      "source_chunk_index": 9,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "1921 Furman Hughes miscegenation case with Patty Dimery",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "Furman Hughes miscegenation case with Patty Dimery",
-      "source_chunk_index": 9,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "1922-uproar over Pine Level being funded/classed as a “Negro Schol” -County agrees to classify it as an Indian/“Special” School",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "Pine Level classified as an Indian/Special School",
-      "source_chunk_index": 9,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "1923 Oct. 18th article in Horry Herald “Dimery Pupils Seek a School”",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "Dimery pupils seek a school",
-      "source_chunk_index": 9,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "1955-Pine Level is closed due to low enrollment",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "Pine Level is closed due to low enrollment",
-      "source_chunk_index": 9,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "1983- Bethel Missionary Baptist Church burns",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "Bethel Missionary Baptist Church burns",
-      "source_chunk_index": 9,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "1992 Formation of the modern tribe. -Initial organizational meeting Oct. 17th",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "Formation of the modern tribe, initial organizational meeting",
-      "source_chunk_index": 9,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "2004 bought present tribal grounds land",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "Bought present tribal grounds land",
-      "source_chunk_index": 9,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "2005 received recognition",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "Received recognition",
-      "source_chunk_index": 9,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "2021 HR1942 signed",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "HR1942 signed",
-      "source_chunk_index": 9,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "Waccamaw territory was from Winyah Bay up the Waccamaw River to the Cape Fear, and somewhat to the Neuse River.",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "Waccamaw territory was from Winyah Bay up Waccamaw River to the Cape Fear, and somewhat to the NEuse River",
-      "source_chunk_index": 10,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "The Woccon language closely resembled Catawba, and was considered one of two Catawban languages, which are part of the Siouan language family.",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "Woccon is a dormant Eastern Siouan language. The Woccon language closely resembled Catawba",
-      "source_chunk_index": 10,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "Waccon was a subdivision of the Waccamaw",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "Waccon was a subdivision of the Waccamaw",
+      "source_excerpt": "Waccamaw territory was from Winyah Bay up Waccamaw River to the Cape Fear, and somewhat to the NEuse River ... “Waccon was a subdivision of the Waccamaw”",
       "source_chunk_index": 10,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     }
   ],
   "audit": {
-    "raw_lexicon_count": 2,
-    "kept_lexicon_count": 2,
+    "raw_lexicon_count": 1,
+    "kept_lexicon_count": 1,
     "dropped_missing_fields": [],
     "dropped_duplicates": [],
-    "dropped_non_dict": 0
+    "dropped_non_dict": 0,
+    "kept_catawba_count": 0
   }
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "App. 1 certain cognate alignments (Phase 3)",
-  "generated_at": "2026-08-02T03:54:17+00:00",
+  "generated_at": "2026-08-02T19:30:42+00:00",
   "generator": "align_cognate_pairs",
   "alignments": [
     {
@@ -18,9 +18,18 @@
           "c_start": 0,
           "c_end": 1,
           "rule_id": "legacy_wc_w_w"
+        },
+        {
+          "w_span": "a",
+          "c_span": "ą",
+          "w_start": 1,
+          "w_end": 2,
+          "c_start": 1,
+          "c_end": 2,
+          "rule_id": "rudes_c_nasal_to_w_oral"
         }
       ],
-      "ruled_count": 1
+      "ruled_count": 2
     },
     {
       "cognate_id": "rudes2000_app1_002",
@@ -53,9 +62,19 @@
       "cognate_id": "rudes2000_app1_003",
       "gloss": "blankets",
       "woccon_reconstituted": "ruyú·ne·?",
-      "catawba_form": "nú",
-      "alignments": [],
-      "ruled_count": 0
+      "catawba_form": "nú ne ?",
+      "alignments": [
+        {
+          "w_span": "r",
+          "c_span": "n",
+          "w_start": 0,
+          "w_end": 1,
+          "c_start": 0,
+          "c_end": 1,
+          "rule_id": "rudes_c_n_to_w_r_initial"
+        }
+      ],
+      "ruled_count": 1
     },
     {
       "cognate_id": "rudes2000_app1_004",
@@ -123,9 +142,18 @@
     {
       "cognate_id": "rudes2000_app1_005",
       "gloss": "boulder",
-      "woccon_reconstituted": "fti trú",
-      "catawba_form": "iti",
+      "woccon_reconstituted": "íti trú",
+      "catawba_form": "iti tirú",
       "alignments": [
+        {
+          "w_span": "í",
+          "c_span": "i",
+          "w_start": 0,
+          "w_end": 1,
+          "c_start": 0,
+          "c_end": 1,
+          "rule_id": "rudes_c_i_to_w_i_acute"
+        },
         {
           "w_span": "t",
           "c_span": "t",
@@ -143,9 +171,18 @@
           "c_start": 2,
           "c_end": 3,
           "rule_id": null
+        },
+        {
+          "w_span": "t",
+          "c_span": "t",
+          "w_start": 4,
+          "w_end": 5,
+          "c_start": 4,
+          "c_end": 5,
+          "rule_id": "legacy_wc_t_t"
         }
       ],
-      "ruled_count": 1
+      "ruled_count": 3
     },
     {
       "cognate_id": "rudes2000_app1_006",
@@ -225,6 +262,15 @@
           "rule_id": null
         },
         {
+          "w_span": "t",
+          "c_span": "d",
+          "w_start": 5,
+          "w_end": 6,
+          "c_start": 4,
+          "c_end": 5,
+          "rule_id": "rudes_c_d_to_w_t_medial"
+        },
+        {
           "w_span": "e",
           "c_span": "e",
           "w_start": 6,
@@ -234,7 +280,7 @@
           "rule_id": null
         }
       ],
-      "ruled_count": 2
+      "ruled_count": 3
     },
     {
       "cognate_id": "rudes2000_app1_009",
@@ -276,7 +322,7 @@
       "cognate_id": "rudes2000_app1_010",
       "gloss": "dead",
       "woccon_reconstituted": "kuwáre",
-      "catawba_form": "kuwá",
+      "catawba_form": "kuwá're",
       "alignments": [
         {
           "w_span": "k",
@@ -313,9 +359,27 @@
           "c_start": 3,
           "c_end": 4,
           "rule_id": null
+        },
+        {
+          "w_span": "r",
+          "c_span": "r",
+          "w_start": 4,
+          "w_end": 5,
+          "c_start": 5,
+          "c_end": 6,
+          "rule_id": "legacy_wc_r_r"
+        },
+        {
+          "w_span": "e",
+          "c_span": "e",
+          "w_start": 5,
+          "w_end": 6,
+          "c_start": 6,
+          "c_end": 7,
+          "rule_id": null
         }
       ],
-      "ruled_count": 2
+      "ruled_count": 3
     },
     {
       "cognate_id": "rudes2000_app1_011",
@@ -365,9 +429,18 @@
     {
       "cognate_id": "rudes2000_app1_013",
       "gloss": "eight",
-      "woccon_reconstituted": "nápusa‹",
+      "woccon_reconstituted": "nápusa",
       "catawba_form": "dábusa-",
       "alignments": [
+        {
+          "w_span": "n",
+          "c_span": "d",
+          "w_start": 0,
+          "w_end": 1,
+          "c_start": 0,
+          "c_end": 1,
+          "rule_id": "rudes_c_d_to_w_n_initial"
+        },
         {
           "w_span": "á",
           "c_span": "á",
@@ -376,6 +449,15 @@
           "c_start": 1,
           "c_end": 2,
           "rule_id": null
+        },
+        {
+          "w_span": "p",
+          "c_span": "b",
+          "w_start": 2,
+          "w_end": 3,
+          "c_start": 2,
+          "c_end": 3,
+          "rule_id": "rudes_c_b_to_w_p"
         },
         {
           "w_span": "u",
@@ -405,13 +487,13 @@
           "rule_id": null
         }
       ],
-      "ruled_count": 1
+      "ruled_count": 3
     },
     {
       "cognate_id": "rudes2000_app1_014",
       "gloss": "eleven",
-      "woccon_reconstituted": "tu hárksa 2",
-      "catawba_form": "dapině",
+      "woccon_reconstituted": "tu hárksa",
+      "catawba_form": "dapiné há·ksa?",
       "alignments": [
         {
           "w_span": "r",
@@ -490,7 +572,7 @@
     {
       "cognate_id": "rudes2000_app1_018",
       "gloss": "four",
-      "woccon_reconstituted": "páraparı",
+      "woccon_reconstituted": "párapari",
       "catawba_form": "párapari",
       "alignments": [
         {
@@ -555,6 +637,15 @@
           "c_start": 6,
           "c_end": 7,
           "rule_id": "legacy_wc_r_r"
+        },
+        {
+          "w_span": "i",
+          "c_span": "i",
+          "w_start": 7,
+          "w_end": 8,
+          "c_start": 7,
+          "c_end": 8,
+          "rule_id": null
         }
       ],
       "ruled_count": 4
@@ -563,7 +654,7 @@
       "cognate_id": "rudes2000_app1_020",
       "gloss": "give it to me",
       "woccon_reconstituted": "(ni) witite•",
-      "catawba_form": "ni",
+      "catawba_form": "ni wĺtide",
       "alignments": [
         {
           "w_span": "n",
@@ -582,14 +673,59 @@
           "c_start": 1,
           "c_end": 2,
           "rule_id": null
+        },
+        {
+          "w_span": "w",
+          "c_span": "w",
+          "w_start": 5,
+          "w_end": 6,
+          "c_start": 3,
+          "c_end": 4,
+          "rule_id": "legacy_wc_w_w"
+        },
+        {
+          "w_span": "t",
+          "c_span": "t",
+          "w_start": 7,
+          "w_end": 8,
+          "c_start": 5,
+          "c_end": 6,
+          "rule_id": "legacy_wc_t_t"
+        },
+        {
+          "w_span": "i",
+          "c_span": "i",
+          "w_start": 8,
+          "w_end": 9,
+          "c_start": 6,
+          "c_end": 7,
+          "rule_id": null
+        },
+        {
+          "w_span": "t",
+          "c_span": "d",
+          "w_start": 9,
+          "w_end": 10,
+          "c_start": 7,
+          "c_end": 8,
+          "rule_id": "rudes_c_d_to_w_t_medial"
+        },
+        {
+          "w_span": "e",
+          "c_span": "e",
+          "w_start": 10,
+          "w_end": 11,
+          "c_start": 8,
+          "c_end": 9,
+          "rule_id": null
         }
       ],
-      "ruled_count": 1
+      "ruled_count": 4
     },
     {
       "cognate_id": "rudes2000_app1_021",
       "gloss": "goose",
-      "woccon_reconstituted": "á hq?",
+      "woccon_reconstituted": "á·hą?",
       "catawba_form": "á·ha-?",
       "alignments": [
         {
@@ -599,6 +735,51 @@
           "w_end": 1,
           "c_start": 0,
           "c_end": 1,
+          "rule_id": null
+        },
+        {
+          "w_span": "·",
+          "c_span": "·",
+          "w_start": 1,
+          "w_end": 2,
+          "c_start": 1,
+          "c_end": 2,
+          "rule_id": null
+        },
+        {
+          "w_span": "h",
+          "c_span": "h",
+          "w_start": 2,
+          "w_end": 3,
+          "c_start": 2,
+          "c_end": 3,
+          "rule_id": "legacy_wc_h_h"
+        },
+        {
+          "w_span": "ą",
+          "c_span": "a",
+          "w_start": 3,
+          "w_end": 4,
+          "c_start": 3,
+          "c_end": 4,
+          "rule_id": "rudes_c_oral_to_w_nasal"
+        }
+      ],
+      "ruled_count": 2
+    },
+    {
+      "cognate_id": "rudes2000_app1_022",
+      "gloss": "item 22",
+      "woccon_reconstituted": "ruhiyu",
+      "catawba_form": "bu-hi hiyu",
+      "alignments": [
+        {
+          "w_span": "u",
+          "c_span": "u",
+          "w_start": 1,
+          "w_end": 2,
+          "c_start": 1,
+          "c_end": 2,
           "rule_id": null
         }
       ],
@@ -698,15 +879,61 @@
       "cognate_id": "rudes2000_app1_027",
       "gloss": "king",
       "woccon_reconstituted": "rumíra?",
-      "catawba_form": "ɩ",
-      "alignments": [],
-      "ruled_count": 0
+      "catawba_form": "yɩ míra?",
+      "alignments": [
+        {
+          "w_span": "m",
+          "c_span": "m",
+          "w_start": 2,
+          "w_end": 3,
+          "c_start": 3,
+          "c_end": 4,
+          "rule_id": "legacy_wc_m_m"
+        },
+        {
+          "w_span": "í",
+          "c_span": "í",
+          "w_start": 3,
+          "w_end": 4,
+          "c_start": 4,
+          "c_end": 5,
+          "rule_id": null
+        },
+        {
+          "w_span": "r",
+          "c_span": "r",
+          "w_start": 4,
+          "w_end": 5,
+          "c_start": 5,
+          "c_end": 6,
+          "rule_id": "legacy_wc_r_r"
+        },
+        {
+          "w_span": "a",
+          "c_span": "a",
+          "w_start": 5,
+          "w_end": 6,
+          "c_start": 6,
+          "c_end": 7,
+          "rule_id": null
+        },
+        {
+          "w_span": "?",
+          "c_span": "?",
+          "w_start": 6,
+          "w_end": 7,
+          "c_start": 7,
+          "c_end": 8,
+          "rule_id": null
+        }
+      ],
+      "ruled_count": 2
     },
     {
       "cognate_id": "rudes2000_app1_028",
       "gloss": "loblolly Pine Place",
       "woccon_reconstituted": "Pyap wári ma",
-      "catawba_form": "yap",
+      "catawba_form": "yap wari",
       "alignments": [],
       "ruled_count": 0
     },
@@ -714,7 +941,7 @@
       "cognate_id": "rudes2000_app1_029",
       "gloss": "mortar",
       "woccon_reconstituted": "wársa·?",
-      "catawba_form": "wá",
+      "catawba_form": "wá sa ?",
       "alignments": [
         {
           "w_span": "w",
@@ -792,11 +1019,47 @@
       "ruled_count": 1
     },
     {
+      "cognate_id": "rudes2000_app1_032",
+      "gloss": "one",
+      "woccon_reconstituted": "ty",
+      "catawba_form": "ty",
+      "alignments": [
+        {
+          "w_span": "t",
+          "c_span": "t",
+          "w_start": 0,
+          "w_end": 1,
+          "c_start": 0,
+          "c_end": 1,
+          "rule_id": "legacy_wc_t_t"
+        },
+        {
+          "w_span": "y",
+          "c_span": "y",
+          "w_start": 1,
+          "w_end": 2,
+          "c_start": 1,
+          "c_end": 2,
+          "rule_id": "legacy_wc_y_y"
+        }
+      ],
+      "ruled_count": 2
+    },
+    {
       "cognate_id": "rudes2000_app1_033",
       "gloss": "one",
       "woccon_reconstituted": "napiné",
       "catawba_form": "dapiné",
       "alignments": [
+        {
+          "w_span": "n",
+          "c_span": "d",
+          "w_start": 0,
+          "w_end": 1,
+          "c_start": 0,
+          "c_end": 1,
+          "rule_id": "rudes_c_d_to_w_n_initial"
+        },
         {
           "w_span": "a",
           "c_span": "a",
@@ -841,6 +1104,69 @@
           "c_start": 5,
           "c_end": 6,
           "rule_id": null
+        }
+      ],
+      "ruled_count": 3
+    },
+    {
+      "cognate_id": "rudes2000_app1_034",
+      "gloss": "paint",
+      "woccon_reconstituted": "wiyq",
+      "catawba_form": "wydka ?",
+      "alignments": [
+        {
+          "w_span": "w",
+          "c_span": "w",
+          "w_start": 0,
+          "w_end": 1,
+          "c_start": 0,
+          "c_end": 1,
+          "rule_id": "legacy_wc_w_w"
+        }
+      ],
+      "ruled_count": 1
+    },
+    {
+      "cognate_id": "rudes2000_app1_035",
+      "gloss": "peak wampum",
+      "woccon_reconstituted": "iták",
+      "catawba_form": "itá kče",
+      "alignments": [
+        {
+          "w_span": "i",
+          "c_span": "i",
+          "w_start": 0,
+          "w_end": 1,
+          "c_start": 0,
+          "c_end": 1,
+          "rule_id": null
+        },
+        {
+          "w_span": "t",
+          "c_span": "t",
+          "w_start": 1,
+          "w_end": 2,
+          "c_start": 1,
+          "c_end": 2,
+          "rule_id": "legacy_wc_t_t"
+        },
+        {
+          "w_span": "á",
+          "c_span": "á",
+          "w_start": 2,
+          "w_end": 3,
+          "c_start": 2,
+          "c_end": 3,
+          "rule_id": null
+        },
+        {
+          "w_span": "k",
+          "c_span": "k",
+          "w_start": 3,
+          "w_end": 4,
+          "c_start": 4,
+          "c_end": 5,
+          "rule_id": "legacy_wc_k_k"
         }
       ],
       "ruled_count": 2
@@ -939,7 +1265,7 @@
       "cognate_id": "rudes2000_app1_038",
       "gloss": "potato",
       "woccon_reconstituted": "wá-ti",
-      "catawba_form": "with",
+      "catawba_form": "wá-ti",
       "alignments": [
         {
           "w_span": "w",
@@ -949,14 +1275,50 @@
           "c_start": 0,
           "c_end": 1,
           "rule_id": "legacy_wc_w_w"
+        },
+        {
+          "w_span": "á",
+          "c_span": "á",
+          "w_start": 1,
+          "w_end": 2,
+          "c_start": 1,
+          "c_end": 2,
+          "rule_id": null
+        },
+        {
+          "w_span": "-",
+          "c_span": "-",
+          "w_start": 2,
+          "w_end": 3,
+          "c_start": 2,
+          "c_end": 3,
+          "rule_id": null
+        },
+        {
+          "w_span": "t",
+          "c_span": "t",
+          "w_start": 3,
+          "w_end": 4,
+          "c_start": 3,
+          "c_end": 4,
+          "rule_id": "legacy_wc_t_t"
+        },
+        {
+          "w_span": "i",
+          "c_span": "i",
+          "w_start": 4,
+          "w_end": 5,
+          "c_start": 4,
+          "c_end": 5,
+          "rule_id": null
         }
       ],
-      "ruled_count": 1
+      "ruled_count": 2
     },
     {
       "cognate_id": "rudes2000_app1_039",
       "gloss": "rat",
-      "woccon_reconstituted": "wi-ta-7",
+      "woccon_reconstituted": "wi-ta-?",
       "catawba_form": "wita?",
       "alignments": [
         {
@@ -1032,6 +1394,15 @@
       "catawba_form": "nú?mą?",
       "alignments": [
         {
+          "w_span": "r",
+          "c_span": "n",
+          "w_start": 0,
+          "w_end": 1,
+          "c_start": 0,
+          "c_end": 1,
+          "rule_id": "rudes_c_n_to_w_r_initial"
+        },
+        {
           "w_span": "ú",
           "c_span": "ú",
           "w_start": 1,
@@ -1059,6 +1430,15 @@
           "rule_id": "legacy_wc_m_m"
         },
         {
+          "w_span": "a",
+          "c_span": "ą",
+          "w_start": 4,
+          "w_end": 5,
+          "c_start": 4,
+          "c_end": 5,
+          "rule_id": "rudes_c_nasal_to_w_oral"
+        },
+        {
           "w_span": "?",
           "c_span": "?",
           "w_start": 5,
@@ -1068,7 +1448,7 @@
           "rule_id": null
         }
       ],
-      "ruled_count": 1
+      "ruled_count": 3
     },
     {
       "cognate_id": "rudes2000_app1_042",
@@ -1155,15 +1535,24 @@
           "c_start": 3,
           "c_end": 4,
           "rule_id": "legacy_wc_s_s"
+        },
+        {
+          "w_span": "í",
+          "c_span": "i",
+          "w_start": 4,
+          "w_end": 5,
+          "c_start": 4,
+          "c_end": 5,
+          "rule_id": "rudes_c_i_to_w_i_acute"
         }
       ],
-      "ruled_count": 2
+      "ruled_count": 3
     },
     {
       "cognate_id": "rudes2000_app1_045",
       "gloss": "snake",
-      "woccon_reconstituted": "yá Park",
-      "catawba_form": "ya",
+      "woccon_reconstituted": "yá ?",
+      "catawba_form": "ya ?",
       "alignments": [
         {
           "w_span": "y",
@@ -1173,6 +1562,15 @@
           "c_start": 0,
           "c_end": 1,
           "rule_id": "legacy_wc_y_y"
+        },
+        {
+          "w_span": "?",
+          "c_span": "?",
+          "w_start": 3,
+          "w_end": 4,
+          "c_start": 3,
+          "c_end": 4,
+          "rule_id": null
         }
       ],
       "ruled_count": 1
@@ -1384,6 +1782,33 @@
       "ruled_count": 1
     },
     {
+      "cognate_id": "rudes2000_app1_053",
+      "gloss": "tobacco",
+      "woccon_reconstituted": "pa",
+      "catawba_form": "pa",
+      "alignments": [
+        {
+          "w_span": "p",
+          "c_span": "p",
+          "w_start": 0,
+          "w_end": 1,
+          "c_start": 0,
+          "c_end": 1,
+          "rule_id": "legacy_wc_p_p"
+        },
+        {
+          "w_span": "a",
+          "c_span": "a",
+          "w_start": 1,
+          "w_end": 2,
+          "c_start": 1,
+          "c_end": 2,
+          "rule_id": null
+        }
+      ],
+      "ruled_count": 1
+    },
+    {
       "cognate_id": "rudes2000_app1_054",
       "gloss": "two",
       "woccon_reconstituted": "napari",
@@ -1478,9 +1903,18 @@
           "c_start": 4,
           "c_end": 5,
           "rule_id": "legacy_wc_y_y"
+        },
+        {
+          "w_span": "a",
+          "c_span": "e",
+          "w_start": 5,
+          "w_end": 6,
+          "c_start": 5,
+          "c_end": 6,
+          "rule_id": "rudes_c_e_to_w_a_final"
         }
       ],
-      "ruled_count": 3
+      "ruled_count": 4
     },
     {
       "cognate_id": "rudes2000_app1_056",

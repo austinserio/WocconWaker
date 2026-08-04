@@ -1,0 +1,1348 @@
+{
+  "source_path": "Catawba Language/Gallatin-ArchaeologiaAmericana-Vol2-1836.pdf",
+  "source_url": null,
+  "content_language": "catawba",
+  "lexicon_entries": [],
+  "grammar_notes": [],
+  "pronunciation_notes": [],
+  "cultural_notes": [],
+  "catawba_entries": [
+    {
+      "catawba": "yaxu",
+      "english": "Mother",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 310,
+      "source_excerpt": "Mother, yaxu.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "yakezuh",
+      "english": "Husband",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 310,
+      "source_excerpt": "Husband, yakezuh.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "yakezuh",
+      "english": "Wife",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 310,
+      "source_excerpt": "Wife, yakezuh.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "koorewa",
+      "english": "Son",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 311,
+      "source_excerpt": "Son, koorewa.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "enewah",
+      "english": "Daughter",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 311,
+      "source_excerpt": "Daughter, enewah.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "murraundau",
+      "english": "Brother",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 311,
+      "source_excerpt": "Brother, murraundau.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "yadah",
+      "english": "Sister",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 312,
+      "source_excerpt": "Sister, yadah.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "yayeh",
+      "english": "An Indian",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 312,
+      "source_excerpt": "An Indian, yayeh.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "iska",
+      "english": "Head",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 312,
+      "source_excerpt": "Head, iska.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "iskonsa",
+      "english": "Hair",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 313,
+      "source_excerpt": "Hair, iskonsa.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "heemoh",
+      "english": "Face",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 313,
+      "source_excerpt": "Face, heemoh.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "eetaup",
+      "english": "Forehead",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 313,
+      "source_excerpt": "Forehead, eetaup.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "doxu",
+      "english": "Ear",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 314,
+      "source_excerpt": "Ear, doxu.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "heetoooh",
+      "english": "Eye",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 314,
+      "source_excerpt": "Eye, heetoooh.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "eepeesoooh",
+      "english": "Nose",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 314,
+      "source_excerpt": "Nose, eepeesoooh.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "esomo",
+      "english": "Mouth",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 315,
+      "source_excerpt": "Mouth, esomo.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "heesoomosch",
+      "english": "Tongue",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 315,
+      "source_excerpt": "Tongue, heesoomosch.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "heeaup",
+      "english": "Tooth",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 315,
+      "source_excerpt": "Tooth, heeaup.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "esomoesa",
+      "english": "Beard",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 316,
+      "source_excerpt": "Beard, esomoesa.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "ecksapeeah",
+      "english": "Hand",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 317,
+      "source_excerpt": "Hand, ecksapeeah.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "eehageo",
+      "english": "Body",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 318,
+      "source_excerpt": "Body, eehageo.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "eepah",
+      "english": "Belly",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 318,
+      "source_excerpt": "Belly, eepah.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "hepapeeah",
+      "english": "Feet",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 319,
+      "source_excerpt": "Feet, hepapeeah.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "epuhyetah",
+      "english": "Toes",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 319,
+      "source_excerpt": "Toes, epuhyetah.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "heposaup",
+      "english": "Bone",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 319,
+      "source_excerpt": "Bone, heposaup.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "deehauh",
+      "english": "Heart",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 320,
+      "source_excerpt": "Heart, deehauh.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "eet",
+      "english": "Blood",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 320,
+      "source_excerpt": "Blood, eet.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "wa",
+      "english": "Town, Village",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 320,
+      "source_excerpt": "Town, Village, wa.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "yahmerae",
+      "english": "Chief",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 321,
+      "source_excerpt": "Chief, yahmerae.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "weeseeweedhcu",
+      "english": "Warrior",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 321,
+      "source_excerpt": "Warrior, weeseeweedhcu.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "ya-atehune-ee",
+      "english": "Friend",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 321,
+      "source_excerpt": "Friend, ya-atehune-ee.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "sook",
+      "english": "House, Hut",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 322,
+      "source_excerpt": "House, Hut, sook.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "kaupeyaweeracha",
+      "english": "Kettle",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 322,
+      "source_excerpt": "Kettle, kaupeyaweeracha.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "wah",
+      "english": "Arrow",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 322,
+      "source_excerpt": "Arrow, wah.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "eecheka",
+      "english": "Bow",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 323,
+      "source_excerpt": "Bow, eecheka.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "pot-tateerawah",
+      "english": "Axe, Hatchet",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 323,
+      "source_excerpt": "Axe, Hatchet, pot-tateerawah.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "seepah",
+      "english": "Knife",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 323,
+      "source_excerpt": "Knife, seepah.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "dupomorya",
+      "english": "Canoe, Boat",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 324,
+      "source_excerpt": "Canoe, Boat, dupomorya.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "weeda",
+      "english": "Indian Shoes",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 324,
+      "source_excerpt": "Indian Shoes, weeda.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "koostauh",
+      "english": "Bread",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 324,
+      "source_excerpt": "Bread, koostauh.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "wahmezu",
+      "english": "Pipe, Calumet",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 325,
+      "source_excerpt": "Pipe, Calumet, wahmezu.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "opah",
+      "english": "Tobacco",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 325,
+      "source_excerpt": "Tobacco, opah.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "wahpeeh",
+      "english": "Sky, Heaven",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 325,
+      "source_excerpt": "Sky, Heaven, wahpeeh.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "nooteeh",
+      "english": "Sun",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 326,
+      "source_excerpt": "Sun, nooteeh.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "weechawa",
+      "english": "Moon",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 326,
+      "source_excerpt": "Moon, weechawa.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "nooteeh-wahpeeknu",
+      "english": "Star",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 326,
+      "source_excerpt": "Star, nooteeh-wahpeeknu.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "yahbra",
+      "english": "Day",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 327,
+      "source_excerpt": "Day, yahbra.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "weechawa",
+      "english": "Night",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 327,
+      "source_excerpt": "Night, weechawa.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "heakuh",
+      "english": "Light",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 327,
+      "source_excerpt": "Light, heakuh.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "weechaupku",
+      "english": "Darkness",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 328,
+      "source_excerpt": "Darkness, weechaupku.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "yahwup",
+      "english": "Morning",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 328,
+      "source_excerpt": "Morning, yahwup.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "weechawa-rare",
+      "english": "Evening",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 328,
+      "source_excerpt": "Evening, weechawa-rare.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "yahrunkquechuh",
+      "english": "Spring",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 329,
+      "source_excerpt": "Spring, yahrunkquechuh.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "yahruh",
+      "english": "Summer",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 329,
+      "source_excerpt": "Summer, yahruh.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "yup-hasohuh",
+      "english": "Autumn",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 329,
+      "source_excerpt": "Autumn, yup-hasohuh.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "weeyah",
+      "english": "Winter",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 330,
+      "source_excerpt": "Winter, weeyah.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "yahho",
+      "english": "Wind",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 330,
+      "source_excerpt": "Wind, yahho.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "hiunk-hiunk-huh",
+      "english": "Lightning",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 330,
+      "source_excerpt": "Lightning, hiunk-hiunk-huh.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "tere-re-hera",
+      "english": "Thunder",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 331,
+      "source_excerpt": "Thunder, tere-re-hera.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "ooksoreh",
+      "english": "Rain",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 331,
+      "source_excerpt": "Rain, ooksoreh.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "wauh",
+      "english": "Snow",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 331,
+      "source_excerpt": "Snow, wauh.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "wauh",
+      "english": "Hail",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 332,
+      "source_excerpt": "Hail, wauh.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "sah",
+      "english": "Fire",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 332,
+      "source_excerpt": "Fire, sah.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "epee-eyau",
+      "english": "Water",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 332,
+      "source_excerpt": "Water, epee-eyau.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "moha",
+      "english": "Ice",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 333,
+      "source_excerpt": "Ice, moha.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "munno",
+      "english": "Earth, Land",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 333,
+      "source_excerpt": "Earth, Land, munno.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "iswasekera",
+      "english": "Sea",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 333,
+      "source_excerpt": "Sea, iswasekera.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "eesauh",
+      "english": "River",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 334,
+      "source_excerpt": "River, eesauh.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "haukhè",
+      "english": "Lake",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 334,
+      "source_excerpt": "Lake, haukhè.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "uhwah",
+      "english": "Valley",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 334,
+      "source_excerpt": "Valley, uhwah.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "sookterrowa",
+      "english": "Hill",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 335,
+      "source_excerpt": "Hill, sookterrowa.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "sookterro",
+      "english": "Mountain",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 335,
+      "source_excerpt": "Mountain, sookterro.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "sauwa",
+      "english": "Island",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 335,
+      "source_excerpt": "Island, sauwa.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "eedee",
+      "english": "Stone, Rock",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 336,
+      "source_excerpt": "Stone, Rock, eedee.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "koos",
+      "english": "Maize",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 337,
+      "source_excerpt": "Maize, koos.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "yup",
+      "english": "Tree",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 337,
+      "source_excerpt": "Tree, yup.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "eeup",
+      "english": "Wood",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 337,
+      "source_excerpt": "Wood, eeup.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "ee-up-hah",
+      "english": "Leaf",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 338,
+      "source_excerpt": "Leaf, ee-up-hah.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "yunnup-pees",
+      "english": "Bark",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 338,
+      "source_excerpt": "Bark, yunnup-pees.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "surrak",
+      "english": "Grass",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 338,
+      "source_excerpt": "Grass, surrak.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "yay",
+      "english": "Oak",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 339,
+      "source_excerpt": "Oak, yay.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "chaupee",
+      "english": "Beaver",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 340,
+      "source_excerpt": "Beaver, chaupee.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "weedaboy-ah",
+      "english": "Deer",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 340,
+      "source_excerpt": "Deer, weedaboy-ah.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "yunnaus",
+      "english": "Bison, Buffalo",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 340,
+      "source_excerpt": "Bison, Buffalo, yunnaus.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "nomeh",
+      "english": "Bear",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 341,
+      "source_excerpt": "Bear, nomeh.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "yaunt",
+      "english": "Wolf",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 341,
+      "source_excerpt": "Wolf, yaunt.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "esoore-ee-tauntsee",
+      "english": "Dog",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 341,
+      "source_excerpt": "Dog, esoore-ee-tauntsee.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "dupoyamo-eeha",
+      "english": "Fox",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 342,
+      "source_excerpt": "Fox, dupoyamo-eeha.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "piup",
+      "english": "Squirrel",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 342,
+      "source_excerpt": "Squirrel, piup.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "depauksa",
+      "english": "Rabbit, Hare",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 342,
+      "source_excerpt": "Rabbit, Hare, depauksa.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "yah",
+      "english": "Snake",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 343,
+      "source_excerpt": "Snake, yah.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "ahah",
+      "english": "Goose",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 344,
+      "source_excerpt": "Goose, ahah.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "kosaunsopee",
+      "english": "Duck",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 344,
+      "source_excerpt": "Duck, kosaunsopee.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "eetoosewee-yachuh",
+      "english": "Pigeon",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 344,
+      "source_excerpt": "Pigeon, eetoosewee-yachuh.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "eepahka",
+      "english": "Partridge",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 345,
+      "source_excerpt": "Partridge, eepahka.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "watkunterro",
+      "english": "Turkey",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 345,
+      "source_excerpt": "Turkey, watkunterro.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "yee",
+      "english": "Fish",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 345,
+      "source_excerpt": "Fish, yee.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "saukchuh",
+      "english": "White",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 346,
+      "source_excerpt": "White, saukchuh.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "houkchuh",
+      "english": "Black",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 346,
+      "source_excerpt": "Black, houkchuh.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "sikechuh",
+      "english": "Red",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 346,
+      "source_excerpt": "Red, sikechuh.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "yahwe-hah",
+      "english": "Blue",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 347,
+      "source_excerpt": "Blue, yahwe-hah.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "pauktehera",
+      "english": "Great, Big",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 348,
+      "source_excerpt": "Great, Big, pauktehera.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "tee-huera",
+      "english": "Small, Little",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 348,
+      "source_excerpt": "Small, Little, tee-huera.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "yahneerochora",
+      "english": "Strong",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 348,
+      "source_excerpt": "Strong, yahneerochora.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "sebahēh",
+      "english": "Old",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 349,
+      "source_excerpt": "Old, sebahēh.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "worera",
+      "english": "Young",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 349,
+      "source_excerpt": "Young, worera.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "koonera",
+      "english": "Good",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 349,
+      "source_excerpt": "Good, koonera.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "imbahow-ara",
+      "english": "Bad",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 350,
+      "source_excerpt": "Bad, imbahow-ara.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "koonehara",
+      "english": "Handsome",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 350,
+      "source_excerpt": "Handsome, koonehara.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "ehechowehara",
+      "english": "Ugly",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 350,
+      "source_excerpt": "Ugly, ehechowehara.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "yawalrahcha",
+      "english": "Alive, Life",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 351,
+      "source_excerpt": "Alive, Life, yawalrahcha.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "chehuh chara",
+      "english": "Cold",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 351,
+      "source_excerpt": "Cold, chehuh chara.",
+      "extraction_method": "parser_hint"
+    },
+    {
+      "catawba": "weehuhchechora",
+      "english": "Warm, Hot",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 352,
+      "source_excerpt": "Warm, Hot, weehuhchechora.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "derah-yayah",
+      "english": "Thou",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 352,
+      "source_excerpt": "Thou, derah-yayah.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "ouwah-wupchahaora-yayah",
+      "english": "You",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 353,
+      "source_excerpt": "You, ouwah-wupchahaora-yayah.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "kera-arrera",
+      "english": "They",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 354,
+      "source_excerpt": "They, kera-arrera.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "aya",
+      "english": "This",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 354,
+      "source_excerpt": "This, aya.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "heya",
+      "english": "That",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 354,
+      "source_excerpt": "That, heya.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "needem",
+      "english": "All",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 355,
+      "source_excerpt": "All, needem.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "yahkano",
+      "english": "Many, Much",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 355,
+      "source_excerpt": "Many, Much, yahkano.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "tou-a-ena",
+      "english": "Who",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 355,
+      "source_excerpt": "Who, tou-a-ena.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "yahpasa",
+      "english": "Near",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 356,
+      "source_excerpt": "Near, yahpasa.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "sodah",
+      "english": "To-Day",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 356,
+      "source_excerpt": "To-Day, sodah.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "dupunna",
+      "english": "One",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": 358,
+      "source_excerpt": "One, dupunna.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "naperra",
+      "english": "Two",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": 358,
+      "source_excerpt": "Two, naperra.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "namunda",
+      "english": "Three",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": 358,
+      "source_excerpt": "Three, namunda.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "purrepurra",
+      "english": "Four",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": 359,
+      "source_excerpt": "Four, purrepurra.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "pukte-arra",
+      "english": "Five",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": 359,
+      "source_excerpt": "Five, pukte-arra.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "dip-kurra",
+      "english": "Six",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": 359,
+      "source_excerpt": "Six, dip-kurra.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "wassin-e-u",
+      "english": "Seven",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": 360,
+      "source_excerpt": "Seven, wassin-e-u.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "lubbosa",
+      "english": "Eight",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": 360,
+      "source_excerpt": "Eight, lubbosa.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "wunchah",
+      "english": "Nine",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": 360,
+      "source_excerpt": "Nine, wunchah.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "pechuna",
+      "english": "Ten",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": 361,
+      "source_excerpt": "Ten, pechuna.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "pechuna",
+      "english": "Twenty",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": 362,
+      "source_excerpt": "Twenty, pechuna.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "napurra",
+      "english": "Thirty",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": 362,
+      "source_excerpt": "Thirty, napurra.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "pechuna-namunda-pechu-hahrüh",
+      "english": "One Hundred",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": 362,
+      "source_excerpt": "One Hundred, pechuna-namunda-pechu-hahrüh.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "noyah",
+      "english": "To Eat",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 363,
+      "source_excerpt": "To Eat, noyah.",
+      "extraction_method": "parser_hint"
+    },
+    {
+      "catawba": "dehashnowya",
+      "english": "To Drink",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 363,
+      "source_excerpt": "To Drink, dehashnowya.",
+      "extraction_method": "parser_hint"
+    },
+    {
+      "catawba": "tereeksera",
+      "english": "To Run",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 364,
+      "source_excerpt": "To Run, tereeksera.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "barreeeda",
+      "english": "To Dance",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 364,
+      "source_excerpt": "To Dance, barreeeda.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "koreda",
+      "english": "To Go",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 364,
+      "source_excerpt": "To Go, koreda.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "mana",
+      "english": "To Sing",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 365,
+      "source_excerpt": "To Sing, mana.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "hemoda",
+      "english": "To Sleep",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 365,
+      "source_excerpt": "To Sleep, hemoda.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "nedaukwunada",
+      "english": "To Speak",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 365,
+      "source_excerpt": "To Speak, nedaukwunada.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "kawmeda",
+      "english": "To See",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 366,
+      "source_excerpt": "To See, kawmeda.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "nummosara",
+      "english": "To Love",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 366,
+      "source_excerpt": "To Love, nummosara.",
+      "extraction_method": "parser"
+    },
+    {
+      "catawba": "eekwah",
+      "english": "To Kill",
+      "pos": null,
+      "woccon_cited": null,
+      "source_page": 366,
+      "source_excerpt": "To Kill, eekwah.",
+      "extraction_method": "parser"
+    }
+  ],
+  "audit": {
+    "raw_lexicon_count": 0,
+    "kept_lexicon_count": 0,
+    "kept_catawba_count": 147,
+    "extraction_method": "gallatin_miller_parser",
+    "pdf_page_range": [
+      352,
+      408
+    ],
+    "printed_page_range": [
+      310,
+      366
+    ]
+  }
+}
