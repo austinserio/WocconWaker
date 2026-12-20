@@ -190,6 +190,47 @@ _NOT_A_FORM = {"not", "unknown", "unclear", "uncertain", "undocumented", "missin
                "the", "no", "documented", "recorded", "attested", "unavailable", "lost"}
 
 
+_REFUSAL = re.compile(
+    r"\b(not (?:a )?(?:documented|recorded|attested|in the)|isn't (?:a )?(?:documented|in)|"
+    r"no documented|don't have|do not have|undocumented|not found|couldn't find|could not find)\b", re.I)
+_VOCAB_QUESTION = re.compile(r"\b(words?|vocabulary|vocab|say|called|names?|terms?|list)\b", re.I)
+# A list item that presents an entry: "1. **Dápa** - (wild) animal", "- tauh-he: fox", "* Fox – tauh-he"
+_LIST_ITEM = re.compile(r"^\s*(?:\d+[.)]|[-*\u2022])\s+(.+?)\s*$")
+_ITEM_SPLIT = re.compile(r"\s+[-\u2013\u2014:]\s+|\s*\(|\*\*\s*[-\u2013\u2014:]?\s*")
+
+
+def filter_vocabulary_list(text: str, documented: set, question: str) -> str:
+    """Drop list items that present a word not in the documented vocabulary.
+
+    Only for vocabulary questions ("what words are there for animals"). An item is kept when any
+    run of 1-3 of its words matches a documented form, so "Fox - tauh-he" and "tauh-he (fox)"
+    both pass; "Dápa - wild animal" does not.
+    """
+    if not _VOCAB_QUESTION.search(question or ""):
+        return text
+    kept, dropped = [], 0
+    for line in (text or "").split("\n"):
+        m = _LIST_ITEM.match(line)
+        if not m or not re.search(r"[-\u2013\u2014:(]", m.group(1)):
+            kept.append(line)
+            continue
+        tokens = re.findall(r"[A-Za-z\u00c0-\u024f\-'\u00b7]+", m.group(1))
+        keys = set()
+        for n in (1, 2, 3):
+            for i in range(len(tokens) - n + 1):
+                keys.add(_letters("".join(tokens[i:i + n])))
+        if {k for k in keys if len(k) >= 3} & documented:
+            kept.append(line)
+        else:
+            dropped += 1
+            log.warning("[GUARD] Dropped list item with no documented form: %r", line.strip()[:80])
+    out = "\n".join(kept)
+    if dropped:
+        out = out.rstrip() + (f"\n\n(I left out {dropped} item{'s' if dropped > 1 else ''} that "
+                              f"{'are' if dropped > 1 else 'is'} not in the documented vocabulary.)")
+    return out
+
+
 def extract_claimed_forms(text: str) -> List[str]:
     """Words a reply presents as Woccon forms, quoted or not."""
     found: List[str] = []
@@ -310,6 +351,9 @@ class WocconAssistant:
         lawson_chunks: List[str] = []
         for e in self.dictionary.get("lexicon", []):
             line = f"Woccon: {e['woccon']} | English: {e['english']} | POS: {e['pos']}"
+            topic = (e.get("teaching_unit") or "").strip()
+            if topic and topic != "other":
+                line += f" | Topic: {topic.replace('_', ' ')}"
             if e.get("source_url") or (e.get("source") or "").strip().lower() == "community_drive":
                 community_chunks.append("[Community] " + line)
             else:
@@ -579,7 +623,7 @@ class WocconAssistant:
             )["message"]["content"]
             
             # Only verify for word hallucination if LLM response claims specific Woccon words
-            answer = self._verify_word_claims_only(raw)
+            answer = self._verify_word_claims_only(raw, question=text)
             answer = self._enforce_lookup(answer, lookup)
             
             # Check if LLM detected a lesson request anywhere in the response
@@ -833,7 +877,8 @@ class WocconAssistant:
                 "You are a Woccon language expert assistant. Your role is to provide accurate, comprehensive educational information about the documented Woccon language.\n\n"
                 
                 "## YOUR EXPERTISE\n"
-                "You have access to John Lawson's complete 1709 documentation of the Woccon language - the only historical record of this Eastern Siouan language.\n\n"
+                "You have access to John Lawson's 1709 Woccon word list and the Waccamaw community's word lists, which outrank it where they differ. Entries marked [Community] come from the community lists; cite each word's own source, not Lawson by default.\n\n"
+                "Lines starting LEXICON LOOKUP are the exact database entries for this question: give those forms exactly as written. If a LEXICON LOOKUP line says a word is not documented, say so and do not offer any Woccon form for it. Never list, suggest or reconstruct a Woccon word that is not in the documents below, and do not break words into parts unless a document gives the breakdown.\n\n"
                 
                 "## CRITICAL CLASSIFICATION INFORMATION\n"
                 "WOCCON LANGUAGE CLASSIFICATION (this is documented fact, not speculation):\n"
@@ -1062,7 +1107,7 @@ class WocconAssistant:
         return (f"\u201c{first['woccon']}\u201d is documented as meaning \u201c{first['english']}\u201d "
                 f"(from {source}).")
 
-    def _verify_word_claims_only(self, text: str) -> str:
+    def _verify_word_claims_only(self, text: str, question: str = "") -> str:
         """
         Verify only that the response doesn't hallucinate specific Woccon words.
         Allow all educational content about documented language features.
@@ -1074,10 +1119,15 @@ class WocconAssistant:
         # Then check for word hallucinations. There is no "safe phrase" bypass: a reply that
         # says "Lawson's word list" or "unfortunately" can still put an invented form next to it.
         documented = {_letters(w) for w in self.documented_words if _letters(w)}
+        asked_forms = {_letters(w) for w in re.findall(r"[A-Za-z\-'\u00b7]+", question or "")}
+        refusing = bool(_REFUSAL.search(text))
+        text = filter_vocabulary_list(text, documented, question)
         for candidate in extract_claimed_forms(text):
             key = _letters(candidate)
             if len(key) <= 2 or key in documented:
                 continue
+            if refusing and key in asked_forms:
+                continue  # "zimbaloo is not a documented word" names the asked form; that's fine
             # Allow slight spelling variations of a documented form (hyphens, a letter or two).
             if any(abs(len(key) - len(d)) <= 2 and (key in d or d in key) for d in documented):
                 continue

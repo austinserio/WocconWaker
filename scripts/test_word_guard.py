@@ -134,5 +134,21 @@ for r in bad:
 for r in good:
     check(guard(r) == r, f"kept: {r[:60]!r} (claimed {extract_claimed_forms(r)})")
 
+# -- refusals may name the asked form; vocabulary lists lose invented items
+q = "what does zimbaloo mean"
+r = "\u201czimbaloo\u201d is not a documented Woccon word, so I can't give a meaning for it."
+check(WocconAssistant._verify_word_claims_only(A, r, question=q) == r, "refusal naming the asked form is kept")
+r = 'The Woccon word "zimbaloo" means fox.'
+check(WocconAssistant._verify_word_claims_only(A, r, question=q) != r, "claim about the asked form is still caught")
+q = "what words are there for animals?"
+r = ("Here are some Woccon words for animals:\n\n1. **Tauh-he** - Fox\n2. **D\u00e1pa** - (Wild) animal\n"
+     "3. **Hannatockore** - Fox-skin\n4. **Tocco** - possibly bear\n\nAsk me about any of them.")
+out = WocconAssistant._verify_word_claims_only(A, r, question=q)
+check("Tauh-he" in out and "Hannatockore" in out, "documented list items kept")
+check("D\u00e1pa" not in out and "Tocco" not in out and "left out 2 items" in out, f"invented list items dropped: {out!r}")
+r = "Woccon grammar has:\n1. **Suffixes** - added to roots\n2. **Prefixes** - mark person"
+check(WocconAssistant._verify_word_claims_only(A, r, question="tell me about woccon grammar") == r,
+      "lists in non-vocabulary answers are left alone")
+
 print("all passed" if not failures else f"{failures} failed")
 sys.exit(1 if failures else 0)

@@ -48,6 +48,12 @@ def main() -> int:
         if not ok:
             for s, c in top[1:]:
                 print("      next:", c[:80], f"({s:.1f})")
+    # Topic questions retrieve entries tagged with that topic
+    top = [c for s, c in rank_chunks("what words are there for animals", chunks)[:12] if s > 0]
+    n = sum("Topic: animals" in c for c in top)
+    ok = n >= 8
+    failures += not ok
+    print(("PASS" if ok else "FAIL"), f"'words for animals' retrieves {n}/12 animal entries")
     # A question with no content words still retrieves something (classification etc.)
     general = [c for s, c in rank_chunks("tell me about woccon", chunks)[:12] if s > 0]
     ok = bool(general)
