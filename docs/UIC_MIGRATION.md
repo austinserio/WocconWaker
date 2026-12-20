@@ -91,6 +91,25 @@ verify token = `VERIFY_TOKEN`. Azure must stay up until this is done and confirm
 with the pronunciation clips copied from the previous image; database backed up first to
 `backups/uic_before_deploy_86f467b.dump`. The previous image name is kept in `.env` for rollback.
 
+**Vocabulary sync from the live docs (Dec 20, 2026):** production had never run the base
+vocabulary sync against the live Google Docs (no Drive key), so it lacked most of English-Woccon
+(e.g. Mother = Yi). The Drive service-account key is at `/opt/wocconwaker/secrets/drive-sa.json`
+(chmod 600) and is mounted only for the sync run, not into the running app:
+
+```bash
+cd /opt/wocconwaker
+docker compose exec -T db pg_dump -U woccon -d woccon -Fc > backups/before_vocab_sync_$(date +%Y%m%d).dump
+docker compose run --rm --no-deps -T \
+  -v /opt/wocconwaker/secrets/drive-sa.json:/secrets/drive-sa.json:ro \
+  -e GOOGLE_APPLICATION_CREDENTIALS=/secrets/drive-sa.json \
+  app python -c "from panel_api.db import get_session_factory, init_db; from panel_api.services.base_vocab import import_base_vocab; init_db(); db=get_session_factory()(); print(import_base_vocab(db)); db.close()"
+docker compose restart app   # reload the bot's language data
+```
+
+First run: English-Woccon read live from Drive (284 rows): 162 entries created, 22 promoted, 145
+merged; lexicon 403 → 562 rows. Swan's "after" (a copying error; Lawson prints "Atter") is
+corrected by curation on every sync.
+
 Notes from staging:
 - On startup the app re-applies the Messenger page profile (get-started button, menu) with the
   page token. Azure does the same, so a second copy running is harmless, but it is a write to
