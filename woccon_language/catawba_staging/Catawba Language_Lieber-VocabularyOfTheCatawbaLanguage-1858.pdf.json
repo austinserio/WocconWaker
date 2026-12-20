@@ -1,0 +1,4994 @@
+{
+  "source_path": "Catawba Language/Lieber-VocabularyOfTheCatawbaLanguage-1858.pdf",
+  "source_url": "https://drive.google.com/file/d/1SUusY0cDPUIRLs9YPa-O1w_3ZLV-7rCT/view",
+  "content_language": "catawba",
+  "lexicon_entries": [],
+  "grammar_notes": [
+    {
+      "text": "The Catawba language exhibits comparative and superlative forms derived from the root for 'good'. The positive is 'co-ne-he-rîh', the comparative is 'him-baar me rîh-e-deh', and the superlative is 'him-baar me-rîh-h'r'. The author notes that the word 'him-baar' is no longer used to mean 'good' but is retained as an affirmative particle.",
+      "source_page": 4,
+      "source_page_end": 4,
+      "source_excerpt": "An instance of the former we find in the word co-ne-he-rîh, good, the comparative of which is him-baar me rîh-e-deh, and the superlative him-baar me-rîh-h'r, for now they possess no word him-baar for our “good,” although we still find him-baar or him-bah employed as the affirmative, “yes.”",
+      "source_chunk_index": 1,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The verb 'tareh' signifies the past tense, likely functioning as a perfect marker meaning 'have'. The verb 'horeh' signifies the future tense.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "As a rule, it appears that tareh signifies the past, and horeh the future, though in some verbs as in de-tchahn-deh, I eat, the past is irregular:—doo-tchahn-che-reh, and in others the irregularity is found in the future, di-gūa-wīh-sūu-wā-rēh, I shall kill, and dā-sō-ī-rechn-dēh, I shall play.",
+      "source_chunk_index": 2,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The imperative form 'dū-kō-ā-dēh' (go kill) suggests that 'dū' means 'go', indicating a serial verb construction or directional imperative.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "The imperative is dū-kō-ā-dēh; but it would rather seem from other cases that dū means “go,” and that therefore dū-kō-ā-dēh signifies “go kill.”",
+      "source_chunk_index": 2,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Catawba speakers frequently truncate words or splice mutilated portions into sentences, similar to German compounding or abbreviation. For example, 'wheet' is used for 'wheetsanguayeh' (horse) and 'hūak-pang' for 'hūak-pāng-hūy' (saddle).",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Here again, however, a difficulty occurred, for it is customary with them to cut up words most barbarously, and either to leave a part of it only to indicate its presence in the sentence, or else to splice the mutilated portion into it in the most singular way—not unlike the German in fact. As an instance of the former, I might give the sentence: “Da wheet haak-pang hōreh,” “Go saddle the horse;” literally, “Go horse saddle put.” In this wheet stands for wheetsanguayeh, which is the word for horse, and hūak-pang for hūak-pāng-hūy, saddle.",
+      "source_chunk_index": 2,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Word order in the example 'Da wheet haak-pang hōreh' translates literally to 'Go horse saddle put', suggesting a verb-final or SOV-like structure where the main verb 'put' (implied by context or omitted in the literal gloss provided) follows the objects.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "As an instance of the former, I might give the sentence: “Da wheet haak-pang hōreh,” “Go saddle the horse;” literally, “Go horse saddle put.”",
+      "source_chunk_index": 2,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The suffix 'noh' functions as a diminutive, as seen in tangsehnoh (puppy) from tangseh (dog) and hopkehnoh (kitten) from hopkeh (cat). Another diminutive termination is 'nuh', as in wīd-dā-hī-nūh (calf) from wīd-dā-yūh (cow).",
+      "source_page": 5,
+      "source_page_end": null,
+      "source_excerpt": "Strange to say, star, wapitnoh, is literally little sky or skylings, perhaps child of the sky, for sky is wapit, and noh is the diminutive, as tangseh, dog; tangsehnoh, puppy; hopkeh, cat; hopkehnoh, kitten; though we have also a diminu- tive termination nuh, as in wīd-dā-hī-nūh, calf, from wīd-dā-yūh, cow.",
+      "source_chunk_index": 3,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Derivational morphology is evident in compound words. For example, 'yellow' (wūl-kā-nō-nō-sāing-wi-hē-rēh) is derived from 'egg' (wūl-kā-nōh), meaning egg-colored. 'Moon' (nuh-too-tcha-o-weh) is derived from 'sun' (nuh-teh) and 'night' (weet-tcha-wah). 'Evening' (wēet-tchā-wāh-reh) is derived from 'night' (wēet-tcha-wāh).",
+      "source_page": 5,
+      "source_page_end": null,
+      "source_excerpt": "A fine instance is wūl-kā-nō-nō-sāing-wi-hē-rēh, yellow, from wūl-kā-nōh, egg, meaning therefore egg-colored... Thus the moon is termed nuh-too-tcha-o-weh, evidently derived from nuh-teh, sun, and weet-tcha-wah, night or darkness... wēet-tchā-wāh-reh, evening, derived from wēet-tcha-wāh, night.",
+      "source_chunk_index": 3,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Negation or opposition can be formed by combining roots. 'Ugly' (conehaareh) is derived from 'good' (conehorch) and 'not' (onehaareh), meaning 'not good'. 'Little' (itarowah) is connected with 'large' (taro), meaning 'not large' or 'unlarge'.",
+      "source_page": 5,
+      "source_page_end": null,
+      "source_excerpt": "That yāi-trō-wāh, baby, is derived from ī-tā-rō-wāh, little, is self-evident, and it is also very plain that itarowah is connected with taro, large, meaning, indeed, that which is not large, unlarge. Thus also is ugly, conehaareh, derived from conehorch, good, and onehaareh, not, meaning therefore not good, not pretty.",
+      "source_chunk_index": 3,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Complex nouns are formed by compounding descriptive elements. 'Panther' (Nepetoosehaapreh) is composed of 'tail' (tooseh), 'long' (haapreh), and 'beast' (nepe), meaning 'the long-tailed beast'. 'Rice' (gusseraak taaktscheh) is composed of 'wheat' (gusseraak) and 'white' (taaktcheh).",
+      "source_page": 5,
+      "source_page_end": null,
+      "source_excerpt": "Nepetoosehaapreh, panther, is composed of tooseh, tail, haapreh long and nepe, which may be a part of the word for beast—the long-tailed beast therefore. For many simple things two words are used, as rice, gusseraak taaktscheh, from gusseraak, wheat, and taaktcheh, white",
+      "source_chunk_index": 3,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "When tri is prefixed to these it denotes the fruit; if not, the tree is meant.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "* When tri is prefixed to these it denotes the fruit; if not, the tree is meant.",
+      "source_chunk_index": 8,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Whether there is really a distinct word for “they” I could not find out, owing to the difficulty of explaining what I wanted.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "† Whether there is really a distinct word for “they” I could not find out, owing to the difficulty of explaining what I wanted.",
+      "source_chunk_index": 8,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The same may be said in reference to “her.”",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "‡ The same may be said in reference to “her.”",
+      "source_chunk_index": 8,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "It is very difficult to discover the rules for conjugating the verbs, although with the assistance of the irregularly used auxiliary, a regular conjugation may be made which is intelligible to the Catawbas themselves. To discover any hidden rules in the correct conjugation, where such a mere handful of words is known, is almost impossible.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "As already remarked, it is very difficult to discover the rules for conjugating the verbs, although with the assistance of the irregularly used auxiliary, a regular conjugation may be made which is intelligible to the Catawbas themselves. To discover any hidden rules in the correct conjugation, where such a mere handful of words is known, is almost impossible.",
+      "source_chunk_index": 11,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Here therefore we have a very simple conjugation in which the auxiliary “tareh” is regularly used. Whether its use is only of later origin and similar to that of the Latin auxiliary, with the lower classes of Romans at later periods, as Niebuhr has shown, it is impossible to say. With the two following verbs, the auxiliary is partially employed in the past and not at all in the future.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Here therefore we have a very simple conjugation in which the auxiliary “tareh” is regularly used. Whether its use is only of later origin and similar to that of the Latin auxiliary, with the lower classes of Romans at later periods, as Niebuhr has shown, it is impossible to say. With the two following verbs, the auxiliary is partially employed in the past and not at all in the future.",
+      "source_chunk_index": 11,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The cardinal numbers are used for all the following ordinal numbers.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "The cardinal numbers are used for all the following ordinal numbers.",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Ock-sah may mean “ and” though otherwise not used.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "* Ock-sah may mean “ and” though otherwise not used.",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "hĭm-băh (Yes) probably originally meaning “good,” “well,” “all right,” and is the source of the him-baar in the comparative and superlative of cone horeh.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Yes, hĭm-băh, (probably originally meaning “good,” “well,” “all right,” and is the source of the him-baar in the comparative and superlative of cone horeh.)",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The terminations reh, deh, neh, seh are appendages added for the purpose of giving a peculiar Indian aspirative ending. These are generally dropped when another word follows.",
+      "source_page": 15,
+      "source_page_end": null,
+      "source_excerpt": "The terminations reh, deh, neh, seh, perhaps might more properly be termed appendages of words, added for the purpose only of giving that peculiar Indian aspirative ending. These are therefore very generally dropped when another word follows.",
+      "source_chunk_index": 13,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The participle ending 'ihreh' in wheep-ihreh is evidently the same as 'yeeherch' in the past participle of the verb nemosah (nemosahyeehereh). Little distinction can be drawn between the two when pronounced by an Indian mouth.",
+      "source_page": 15,
+      "source_page_end": null,
+      "source_excerpt": "The “ihreh” of the participle wheep-ihreh is evidently the same as “yeeherch” in the past participle of the verb nemosah, nemosahyeehereh. Indeed, but little distinction can be drawn between the two when pronounced by an Indian mouth.",
+      "source_chunk_index": 13,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "In the following verb the auxiliary is not used in the past, but we find it in the first person singular of the future.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "In the following verb the auxiliary is not used in the past, but we find it in the first person singular of the future.",
+      "source_chunk_index": 12,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "This is a fine instance of the severing of words, tainkehechnch meaning whose.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "* This is a fine instance of the severing of words, tainkehechnch meaning whose.",
+      "source_chunk_index": 15,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "There is no declension in the Catawba language. The forms yaakeketcheh and yaaweketcheh, used for yaaketcheh in the first and second persons plural, are not related to declension as they are omitted in the third person plural and differ between persons. They correspond to yaadeketcheh and yaayeketcheh used in the first and second persons singular of the present tense.",
+      "source_page": 16,
+      "source_page_end": 16,
+      "source_excerpt": "Of an approach to a declension I have not been able to perceive any thing in the Catawba language. The yaakeketcheh and yaaweketcheh used for yaaketcheh in the first and second persons plural of the sentence yaaketcheh dedeh nemosah has nothing to do with declining, for we find it omitted in the third person plural. Besides it is different in the two persons, and corresponds with the yaadeketcheh and yaayeketcheh sometimes used in the first and second persons singular of the present tense.",
+      "source_chunk_index": 14,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The insertion of the syllables de, ye, he, and we has no connection with anything but the persons of the verb, specifically corresponding to dedeh, yeyey, do-wotē, and wewer.",
+      "source_page": 16,
+      "source_page_end": 16,
+      "source_excerpt": "The insertion of the syllables de, ye, he, and we, have no connection with any thing but the persons of the verb, in other words only with dedeh, yeyey, do-wotē and wewer.",
+      "source_chunk_index": 14,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Comparisons are very regular and are always made by the addition of the adverbs more (me-rāaedēh) and most (mērāahēr). The only irregular adjective mentioned is conehoreh.",
+      "source_page": 16,
+      "source_page_end": 16,
+      "source_excerpt": "The comparisons are very regular, and are always made by the addition of the adverbs more, me-rāaedēh and most, mērāahēr. The only irregular adjective that I am acquainted with is conehoreh, already mentioned.",
+      "source_chunk_index": 14,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The ordinary form of the interrogative is not entirely regular, but the most regular form appears to be changing the ending into neh. For example, 'gustah nachereh' (he has eaten bread) becomes 'gustah nacheneh' (has he eaten bread?).",
+      "source_page": 16,
+      "source_page_end": 16,
+      "source_excerpt": "The most regular form appears to be in changing the ending into neh. Thus, “he has eaten bread” is “gustah nachereh,” while “has he eaten bread?” is “gustah nacheneh?”",
+      "source_chunk_index": 14,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Another example of interrogative formation: 'wamesuh taasaareh' (I am making pipes) becomes 'wamesuh taasaench' (am I making pipes?).",
+      "source_page": 16,
+      "source_page_end": 16,
+      "source_excerpt": "“I am making pipes,” is “wamesuh taasaareh,” and “am I making pipes?” is “wamesuh taasaench?”",
+      "source_chunk_index": 14,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "pronunciation_notes": [
+    {
+      "text": "The author states an intention to explain the pronunciation of the words learned, noting that the study is difficult due to lost or modified words from contact with English.",
+      "source_page": 4,
+      "source_page_end": 4,
+      "source_excerpt": "All that I propose to do, is to give the words which I learnt, to point out some perceptible derivations of words, to explain their pronunciation, and to show the little that it was possible to learn ",
+      "source_chunk_index": 1,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The strong German guttural ch as in hēh-ich-sē-reh, I cook, or coch-rūh-hē-rēh, I go. The pronunciation of the ch in these two words is, however, somewhat different. The second is the German sound exactly; the first is spoken more through the nose.",
+      "source_page": 42,
+      "source_page_end": null,
+      "source_excerpt": "and the strong German guttural ch as in hēh-ich-sē-reh, I cook, or coch-rūh-hē-rēh, I go. The pronunciation of the ch in these two words is, however, somewhat different. The second is the German sound",
+      "source_chunk_index": 4,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The text uses macrons (ā, ō, ū) and acute accents (á, é, í, ó, ú) to denote vowel length or stress. Glottal stops are not explicitly marked with a symbol in the provided excerpt, but hyphens are used to separate syllables or morphemes (e.g., di-guah, dū-kō-ā-dēh).",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "The imperative is dū-kō-ā-dēh... di-gūa-wīh-sūu-wā-rēh... dā-sō-ī-rechn-dēh",
+      "source_chunk_index": 2,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The pronunciation of the Catawba language is peculiar and presents a great variety. A notable feature is the nasal sound, which is indicated by italics in the vocabulary (e.g., i-scang, tangseh, scang-treh, scang-seh, wongh).",
+      "source_page": 5,
+      "source_page_end": null,
+      "source_excerpt": "The pronunciation of this language is peculiar, and presents a great variety, although in this it may not differ from other Indian tongues... Most noticeable to me appeared the nasal sound indicated b",
+      "source_chunk_index": 3,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The sound 'ch' is used for the simple ch sound, while 'tch' indicates the sound in 'cheese'. This tch sound is very common.",
+      "source_page": 6,
+      "source_page_end": null,
+      "source_excerpt": "In the vocabulary this is spelt with a simple ch, while the tch sound which occurs in our word “cheese” is indicated by tch. This is a very common sound.",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The word hē-hūn contains a singular sound resembling a stone cast into water. The u in cus is short, like German 'kuss'. The u in sook is broad and prolonged more than in English 'cook' or 'book'.",
+      "source_page": 6,
+      "source_page_end": null,
+      "source_excerpt": "A very singular, but not so common sound is that heard in the word hē-hūn, screech-owl... Besides this peculiar pronunciation of the u, we have a short u as in cus, corn, pronounced precisely like the",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The vowel A is frequently pronounced very broad. The sound ai is a rare passage from broad a to e.",
+      "source_page": 6,
+      "source_page_end": null,
+      "source_excerpt": "A seems to be the only other vowel which has a peculiar pronunciation... A is frequently pronounced very broad... The sound ai, really a passage from the broad a to e is rare",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The word wongh contains a nasal o, possibly onomatopoeic for a flying arrow. The word dōwote contains a peculiar prolonged o.",
+      "source_page": 6,
+      "source_page_end": null,
+      "source_excerpt": "if we except the nasal o in wongh, also perhaps onomatopoeic in reference to the sound of a flying arrow, and that peculiar prolonged o in dōwote.",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Salt, tûss (very short).",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Salt, tûss (very short).",
+      "source_chunk_index": 8,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Corn, koôs (like German kuss).",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Corn, koôs (like German kuss).",
+      "source_chunk_index": 8,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Valley, â-gûa, (like Spanish for water, precisely.)",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Valley, â-gûa, (like Spanish for water, precisely.)",
+      "source_chunk_index": 8,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The language is spoken without moving the lips perceptibly on any occasion. All labial sounds are lost or at least subdued, and gutterals or nasal sounds alone remain.",
+      "source_page": 15,
+      "source_page_end": null,
+      "source_excerpt": "That vowels alone should acquire any importance in the language, which is spoken without moving the lips perceptibly on any occasion, is very natural. All the labial sounds are lost or at least subdue",
+      "source_chunk_index": 13,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Apparent irregularities are ascribable to the separation of words, transposition of syllables, and the ease with which consonants are replaced by one another.",
+      "source_page": 15,
+      "source_page_end": null,
+      "source_excerpt": "Many of the apparent irregularities are probably ascribable to the separation of words and the transposition of the syllables. Another cause may be the ease with which they replace one consonant by an",
+      "source_chunk_index": 13,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Perhaps this a-u-a means awer.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "* Perhaps this a-u-a means awer.",
+      "source_chunk_index": 12,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "cultural_notes": [
+    {
+      "text": "In 1856, the Catawba nation numbered only fifty individuals. The decline was attributed to debauchery and disease rather than conflict with whites, with whom they had maintained amicable terms.",
+      "source_page": 4,
+      "source_page_end": 4,
+      "source_excerpt": "the Catawba nation at present numbers but fifty human beings, men, women and children. Nevertheless, since this once powerful tribe is thus rapidly passing away, owing to debauchery and disease—for th",
+      "source_chunk_index": 1,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The author notes that creating new words for new objects introduced by whites was necessary, citing the Creek word 'tcholocco' (horse) derived from 'tchoco' (deer) and 'locco' (large) as a comparative example of semantic derivation, though this specific example is Creek, not Catawba.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "A feature which appeared to me very singular, is the fact, that even now it is easy to perceive the derivation of words, and these are not those alone which relate to new objects, and for which, since",
+      "source_chunk_index": 2,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Catawba tribe was historically powerful in South Carolina but was dwindling rapidly at the time of writing. They were noted for their amity with white settlers, having assisted South Carolina troops during the Revolution rather than taking up arms against them.",
+      "source_page": 18,
+      "source_page_end": null,
+      "source_excerpt": "for no instance is on record of the Catawbas having taken up arms against us. On the contrary, during the re-volution, when they were a powerful tribe and could muster many warriors, they assisted the",
+      "source_chunk_index": 16,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Language transmission was still occurring among children, who learned no English until age ten or twelve. However, adults were aware of significant lexical loss, stating that the deceased elders knew many more words.",
+      "source_page": 18,
+      "source_page_end": null,
+      "source_excerpt": "Even now, however, their papooses learn no English until they arrive at the age of ten or twelve... Nevertheless the present adults are conscious of having lost many words and frequently tell you that",
+      "source_chunk_index": 16,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "catawba_entries": [
+    {
+      "catawba": "co-ne-he-rîh",
+      "english": "good",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": 4,
+      "source_excerpt": "An instance of the former we find in the word co-ne-he-rîh, good, the comparative of which is him-baar me rîh-e-deh"
+    },
+    {
+      "catawba": "him-baar me rîh-e-deh",
+      "english": "better (comparative of good)",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": 4,
+      "source_excerpt": "the comparative of which is him-baar me rîh-e-deh, and the superlative him-baar me-rîh-h'r"
+    },
+    {
+      "catawba": "him-baar me-rîh-h'r",
+      "english": "best (superlative of good)",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": 4,
+      "source_excerpt": "and the superlative him-baar me-rîh-h'r, for now they possess no word him-baar for our “good,”"
+    },
+    {
+      "catawba": "him-baar",
+      "english": "yes (affirmative)",
+      "pos": "particle",
+      "woccon_cited": null,
+      "source_page": 4,
+      "source_excerpt": "although we still find him-baar or him-bah employed as the affirmative, “yes.”"
+    },
+    {
+      "catawba": "him-bah",
+      "english": "yes (affirmative)",
+      "pos": "particle",
+      "woccon_cited": null,
+      "source_page": 4,
+      "source_excerpt": "although we still find him-baar or him-bah employed as the affirmative, “yes.”"
+    },
+    {
+      "catawba": "di-guah",
+      "english": "I kill",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Take for instance the verb to kill. “I kill” is di-guah, but how do we know that di-guah may not mean “I am killing?”"
+    },
+    {
+      "catawba": "Di-quan tareh",
+      "english": "I killed (past)",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Di-quan tareh is the past; but whether it is the perfect or imperfect, it is difficult to say."
+    },
+    {
+      "catawba": "tareh",
+      "english": "have (indicating perfect tense)",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "The probability, however, is that tareh means “have” in this application, and that this is therefore the perfect."
+    },
+    {
+      "catawba": "dū-kō-ā-dēh",
+      "english": "go kill (imperative)",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "The imperative is dū-kō-ā-dēh; but it would rather seem from other cases that dū means “go,” and that therefore dū-kō-ā-dēh signifies “go kill.”"
+    },
+    {
+      "catawba": "dū",
+      "english": "go",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "but it would rather seem from other cases that dū means “go,” and that therefore dū-kō-ā-dēh signifies “go kill.”"
+    },
+    {
+      "catawba": "horeh",
+      "english": "future marker",
+      "pos": "particle",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "As a rule, it appears that tareh signifies the past, and horeh the future"
+    },
+    {
+      "catawba": "de-tchahn-deh",
+      "english": "I eat",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "though in some verbs as in de-tchahn-deh, I eat, the past is irregular"
+    },
+    {
+      "catawba": "doo-tchahn-che-reh",
+      "english": "I ate (irregular past)",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "the past is irregular:—doo-tchahn-che-reh"
+    },
+    {
+      "catawba": "di-gūa-wīh-sūu-wā-rēh",
+      "english": "I shall kill",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "and in others the irregularity is found in the future, di-gūa-wīh-sūu-wā-rēh, I shall kill"
+    },
+    {
+      "catawba": "dā-sō-ī-rechn-dēh",
+      "english": "I shall play",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "and dā-sō-ī-rechn-dēh, I shall play."
+    },
+    {
+      "catawba": "wheet",
+      "english": "horse (shortened form)",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "In this wheet stands for wheetsanguayeh, which is the word for horse"
+    },
+    {
+      "catawba": "wheetsanguayeh",
+      "english": "horse",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "In this wheet stands for wheetsanguayeh, which is the word for horse"
+    },
+    {
+      "catawba": "hūak-pang",
+      "english": "saddle (shortened form)",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "and hūak-pang for hūak-pāng-hūy, saddle."
+    },
+    {
+      "catawba": "hūak-pāng-hūy",
+      "english": "saddle",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "and hūak-pang for hūak-pāng-hūy, saddle."
+    },
+    {
+      "catawba": "yatchah",
+      "english": "toe",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ihm-püh",
+      "english": "foot",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "eek-sa-ya-tchah",
+      "english": "finger",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "eek-sah",
+      "english": "arm",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "eek-seh",
+      "english": "arm",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "Eek-seh peh",
+      "english": "arm alone",
+      "pos": "phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "pieh",
+      "english": "alone",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wūl-kā-nō-nō-sāing-wi-hē-rēh",
+      "english": "yellow",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wūl-kā-nōh",
+      "english": "egg",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "nuh-too-tcha-o-weh",
+      "english": "moon",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "nuh-teh",
+      "english": "sun",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "weet-tcha-wah",
+      "english": "night or darkness",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wapitnoh",
+      "english": "star",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wapit",
+      "english": "sky",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "noh",
+      "english": "diminutive suffix",
+      "pos": "suffix",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "tangseh",
+      "english": "dog",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "tangsehnoh",
+      "english": "puppy",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "hopkeh",
+      "english": "cat",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "hopkehnoh",
+      "english": "kitten",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "nuh",
+      "english": "diminutive termination",
+      "pos": "suffix",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wīd-dā-hī-nūh",
+      "english": "calf",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wīd-dā-yūh",
+      "english": "cow",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "Wūss-in-tōo-tā-hēh",
+      "english": "dirt-dobber",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wuss",
+      "english": "wasp",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ihn-tōh",
+      "english": "clay",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wēet-tchā-wāh-reh",
+      "english": "evening",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wēet-tcha-wāh",
+      "english": "night",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wī-dō-bō-yēh",
+      "english": "a deer",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "bō-hēh",
+      "english": "gun",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yāi-trō-wāh",
+      "english": "baby",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ī-tā-rō-wāh",
+      "english": "little",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "itarowah",
+      "english": "little",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "taro",
+      "english": "large",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "conehaareh",
+      "english": "ugly",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "conehorch",
+      "english": "good",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "onehaareh",
+      "english": "not",
+      "pos": "adverb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "Nepetoosehaapreh",
+      "english": "panther",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "tooseh",
+      "english": "tail",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "haapreh",
+      "english": "long",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "nepe",
+      "english": "beast (part of word)",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "gusseraak taaktscheh",
+      "english": "rice",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "gusseraak",
+      "english": "wheat",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "taaktcheh",
+      "english": "white",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "i-scang",
+      "english": "head",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "scang-treh",
+      "english": "white man",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "scang-seh",
+      "english": "hair",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wongh",
+      "english": "arrow",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "i-tch-wēh",
+      "english": "pine",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 6,
+      "source_excerpt": "We have it in i-tch-wēh, pine; tri-tchick-nēh, plum; yā-witch-tcha-hāh, girl, and a great number of other words."
+    },
+    {
+      "catawba": "tri-tchick-nēh",
+      "english": "plum",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 6,
+      "source_excerpt": "We have it in i-tch-wēh, pine; tri-tchick-nēh, plum; yā-witch-tcha-hāh, girl, and a great number of other words."
+    },
+    {
+      "catawba": "yā-witch-tcha-hāh",
+      "english": "girl",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 6,
+      "source_excerpt": "We have it in i-tch-wēh, pine; tri-tchick-nēh, plum; yā-witch-tcha-hāh, girl, and a great number of other words."
+    },
+    {
+      "catawba": "hē-hūn",
+      "english": "screech-owl",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 6,
+      "source_excerpt": "A very singular, but not so common sound is that heard in the word hē-hūn, screech-owl, which resembles the one emitted when a stone is cast into water"
+    },
+    {
+      "catawba": "what-kūe-yān-ēh",
+      "english": "whip-poor-will",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 6,
+      "source_excerpt": "and may be onomatopoeic as the word what-kūe-yān-ēh, whip-poor-will, certainly is."
+    },
+    {
+      "catawba": "cus",
+      "english": "corn",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 6,
+      "source_excerpt": "Besides this peculiar pronunciation of the u, we have a short u as in cus, corn, pronounced precisely like the German “kuss,”"
+    },
+    {
+      "catawba": "sook",
+      "english": "house",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 6,
+      "source_excerpt": "and the broad u as in sook, house, which is prolonged more than in the English words “cook” or “book.”"
+    },
+    {
+      "catawba": "wongh",
+      "english": "flying arrow (onomatopoeic)",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 6,
+      "source_excerpt": "if we except the nasal o in wongh, also perhaps onomatopoeic in reference to the sound of a flying arrow,"
+    },
+    {
+      "catawba": "dōwote",
+      "english": "unknown",
+      "pos": "unknown",
+      "woccon_cited": null,
+      "source_page": 6,
+      "source_excerpt": "and that peculiar prolonged o in dōwote."
+    },
+    {
+      "catawba": "ā-gē-raāp",
+      "english": "they, the others",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": 6,
+      "source_excerpt": "A is frequently pronounced very broad, as in ā-gē-raāp, they, the others, hōb-kāat, now; haap, up; paāk-sāing, rabbit."
+    },
+    {
+      "catawba": "hōb-kāat",
+      "english": "now",
+      "pos": "adverb",
+      "woccon_cited": null,
+      "source_page": 6,
+      "source_excerpt": "A is frequently pronounced very broad, as in ā-gē-raāp, they, the others, hōb-kāat, now; haap, up; paāk-sāing, rabbit."
+    },
+    {
+      "catawba": "haap",
+      "english": "up",
+      "pos": "adverb",
+      "woccon_cited": null,
+      "source_page": 6,
+      "source_excerpt": "A is frequently pronounced very broad, as in ā-gē-raāp, they, the others, hōb-kāat, now; haap, up; paāk-sāing, rabbit."
+    },
+    {
+      "catawba": "paāk-sāing",
+      "english": "rabbit",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 6,
+      "source_excerpt": "A is frequently pronounced very broad, as in ā-gē-raāp, they, the others, hōb-kāat, now; haap, up; paāk-sāing, rabbit."
+    },
+    {
+      "catawba": "cāi-yah",
+      "english": "turtle",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 6,
+      "source_excerpt": "The sound ai, really a passage from the broad a to e is rare, but occurs for example in cāi-yah, turtle, and yaitrowah, baby."
+    },
+    {
+      "catawba": "yaitrowah",
+      "english": "baby",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 6,
+      "source_excerpt": "The sound ai, really a passage from the broad a to e is rare, but occurs for example in cāi-yah, turtle, and yaitrowah, baby."
+    },
+    {
+      "catawba": "do-we-te",
+      "english": "unknown",
+      "pos": "unknown",
+      "woccon_cited": null,
+      "source_page": 6,
+      "source_excerpt": "I need scarcely here allude to the additionally most difficult task of inventing an orthography for such odd sounding words as do-we-te, wongh or he-hun,"
+    },
+    {
+      "catawba": "wât-kûe-yân-êh",
+      "english": "Whip-poor-will",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "trîh",
+      "english": "Fruit",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wûss in-tôo-tâ-lêh",
+      "english": "Dirt dobber",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ĭ-âp",
+      "english": "Wood, (also tree)",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wûss",
+      "english": "Wasp",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ĭtch-wêh",
+      "english": "Pine",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yâ-daâs",
+      "english": "Buffalo",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yâb-yêh",
+      "english": "Oak",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "câ-yâ",
+      "english": "Turtle",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "gûs-tû-pêh",
+      "english": "Sassafrass",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "sâr-râak",
+      "english": "Grass",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "gûs-sê-raak taak-tchch",
+      "english": "Rice",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yer-ô-pêh",
+      "english": "Chesnut",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "*Chesnut, yer-ô-pêh. (literally white wheat)."
+    },
+    {
+      "catawba": "ohn-êh-kûh",
+      "english": "Hickory",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wôt-kâ-nôh",
+      "english": "Egg",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "tchick-neh",
+      "english": "Plum",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "sück",
+      "english": "Mountain",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yêh",
+      "english": "Peach",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "â-gûa",
+      "english": "Valley",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Valley, â-gûa, (like Spanish for water, precisely.)"
+    },
+    {
+      "catawba": "tchô-gêh",
+      "english": "Apple",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "tchi-ri-tchâh",
+      "english": "Grape",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "sôr-rôh-bêh",
+      "english": "Watermelon",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "sôck",
+      "english": "House",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "hâb-nêh tâch",
+      "english": "Tent",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "nô-yang",
+      "english": "Victuals",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "sîm-pâh",
+      "english": "Knife",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "gûsh-shûh",
+      "english": "Homini",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "bô-hêh",
+      "english": "Gun",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wît-tê-kêh",
+      "english": "Potatoe",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wît-tê-kêh tchôo-wâh",
+      "english": "Sweet potatoe",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "koôs",
+      "english": "Corn",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Corn, koôs (like German kuss)."
+    },
+    {
+      "catawba": "tûss",
+      "english": "Salt",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Salt, tûss (very short)."
+    },
+    {
+      "catawba": "wâ-dêh",
+      "english": "Gourd",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "gûs-sê-raak",
+      "english": "Wheat",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "â-tchêh",
+      "english": "A little (of something)",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "whîd-yôh",
+      "english": "Meat",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "gûstâh",
+      "english": "Bread",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "haak-pang-hây",
+      "english": "Saddle",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wâh-me-sûh",
+      "english": "Pipe",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ate-koö-ni-wâh",
+      "english": "Enemy",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dêh-rêh",
+      "english": "I",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dêh-dêh-ê-dêh",
+      "english": "Mine",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yêh-yêh",
+      "english": "Thou",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yêh-têh",
+      "english": "Thou",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yêh-yêh-ê-dêh",
+      "english": "Thine",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "â-wêr",
+      "english": "He",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "â-wô-kâ",
+      "english": "He",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ôur-ê-hê-dêh",
+      "english": "His",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "mni-yâh",
+      "english": "Her",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "n'-yâh",
+      "english": "Her",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dô-wâh",
+      "english": "We",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dô-wô-tê",
+      "english": "We",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dô-wô-kê",
+      "english": "We",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dôh-wâh",
+      "english": "Our",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yêh-yêh-ê-dêh",
+      "english": "Your",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wê-wêr",
+      "english": "You",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "hê-â-kân-ê-hêr",
+      "english": "You",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wi-â-kân-ê-hêr",
+      "english": "You",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ow-wâh-êh",
+      "english": "Their",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "â-gê-raâp",
+      "english": "They",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "They, â-gê-raâp, (others,†) î-â-kân-ê-hêr."
+    },
+    {
+      "catawba": "î-â-kân-ê-hêr",
+      "english": "They",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "They, â-gê-raâp, (others,†) î-â-kân-ê-hêr."
+    },
+    {
+      "catawba": "hâ-rêe",
+      "english": "This",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "cōo-rêe",
+      "english": "that",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "tâ-rêh-têh",
+      "english": "What",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "tōê-wên-têh",
+      "english": "Who",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "tām-bê-têh",
+      "english": "When",
+      "pos": "adverb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "taing-kê-êch-nêh",
+      "english": "Whose",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "tâ-têh",
+      "english": "Where",
+      "pos": "adverb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "tâ-nêch-nêh",
+      "english": "Why",
+      "pos": "adverb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "tâ-nêck",
+      "english": "Why",
+      "pos": "adverb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wāh-rō-wēh",
+      "english": "God",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yēh-ōō-rēn-tchēh",
+      "english": "Devil, (evil spirit,)",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "scāng-trēh",
+      "english": "White man",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yēh-hōke-tchēh",
+      "english": "Negro",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yēh-tchā-hāh",
+      "english": "Boy",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yā-wīch-tchā-hāh",
+      "english": "Girl",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yēh-mūh-sēh-hāh",
+      "english": "Father",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yāk-sūh",
+      "english": "Mother",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "cūr-rīh-dēh",
+      "english": "Son",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ē-nō-wāh",
+      "english": "Daughter",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yāa-kē-tchēh",
+      "english": "Wife",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ike-sēh pī-ēh",
+      "english": "Hand",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "eek-šā-yā-tchā",
+      "english": "Finger",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "im-pō-yā-tchā",
+      "english": "Toe",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ihs-skā",
+      "english": "Head",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "scāng-sēh",
+      "english": "Hair",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "sō-mūs-ēh",
+      "english": "Tongue",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ī-toō",
+      "english": "Eye",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "pīng-sūh",
+      "english": "Nose",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ihs-sō-mūh",
+      "english": "Mouth",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "tūs-soōh",
+      "english": "Thigh",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ī-kēh",
+      "english": "Leg",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "eēk-sāh",
+      "english": "Arm",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ī-tchē-pīt",
+      "english": "Heel",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ē-rē-tūck",
+      "english": "Back",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "tōō-sēh",
+      "english": "Tail",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "haāk-pēh",
+      "english": "Side",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dār-rāng",
+      "english": "Middle",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ik-sō-wōh",
+      "english": "Fist",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "is-sō-mō-hā-pis",
+      "english": "Chin",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "nō-yānk",
+      "english": "Fat",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "tāng-sēh",
+      "english": "Dog",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "hōp-kēh",
+      "english": "Cat",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wunk",
+      "english": "Opossum",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ihn-sūi",
+      "english": "Skunk",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yēhm-būrt-tcheh",
+      "english": "Man",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "in'-yāh",
+      "english": "Woman",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yē-yēh",
+      "english": "Indian",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "tchī-wīh-hā-ūh",
+      "english": "Mosquito",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yā-sīd-waīng",
+      "english": "Bull",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wīd-dā-hī-mūh",
+      "english": "Calf",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yi-eh",
+      "english": "Fish",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ā-tchīg-nēh",
+      "english": "Raccoon",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "pā-yāng",
+      "english": "Squirrel",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wī-dō-bō-yēh",
+      "english": "Deer",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "nī-mēh",
+      "english": "Bear",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dāh or yāh",
+      "english": "Snake",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ar-ra-raīng",
+      "english": "Frog",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "whēet-sang-wā-yēh",
+      "english": "Horse",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "nē-pē-tōo-sē-hāa-prēh",
+      "english": "Panther",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "paāk-saīng",
+      "english": "Rabbit",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wēct-tchā-hēr",
+      "english": "Darkness",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yā-brēh",
+      "english": "Day",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "weēt-tchā-wāh-rēh",
+      "english": "Evening",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yā-ōpe",
+      "english": "Morning",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "soōn-dāh",
+      "english": "Yesterday",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yā-wēr",
+      "english": "To-morrow",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "nūh-tēh",
+      "english": "Sun",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "nūh-tōo-tchā-ō-wēh",
+      "english": "Moon",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wā-pīt",
+      "english": "Sky",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wā-pīt-nōh",
+      "english": "Star",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yāng-yēh",
+      "english": "Water",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "im-peēh",
+      "english": "Fire",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "hi-yeh",
+      "english": "Wind",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "mō-hāy",
+      "english": "Ice",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wā-tāh",
+      "english": "Frost",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yā-wō-tāh",
+      "english": "Sand",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "mā-nūh",
+      "english": "Mud",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "en-tīh",
+      "english": "Rock",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ihs-swāng",
+      "english": "River",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "d'na-pā-sīng-wēh",
+      "english": "Flower",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "it-ta-cher",
+      "english": "Anus",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": "* Anus, it-ta-cher; flatus, na-pung; partes genitales:—masc. ch-yān; fem. ih-mi-tun."
+    },
+    {
+      "catawba": "na-pung",
+      "english": "flatus",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": "* Anus, it-ta-cher; flatus, na-pung; partes genitales:—masc. ch-yān; fem. ih-mi-tun."
+    },
+    {
+      "catawba": "ch-yān",
+      "english": "partes genitales:—masc.",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": "* Anus, it-ta-cher; flatus, na-pung; partes genitales:—masc. ch-yān; fem. ih-mi-tun."
+    },
+    {
+      "catawba": "ih-mi-tun",
+      "english": "partes genitales:—fem.",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 7,
+      "source_excerpt": "* Anus, it-ta-cher; flatus, na-pung; partes genitales:—masc. ch-yān; fem. ih-mi-tun."
+    },
+    {
+      "catawba": "nē-mo-sāh",
+      "english": "I love",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "VERB: I LOVE, nē-mo-sāh, (wife, yāa-kē-tcheh.)"
+    },
+    {
+      "catawba": "yāa-kē-tcheh",
+      "english": "wife",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "VERB: I LOVE, nē-mo-sāh, (wife, yāa-kē-tcheh.)"
+    },
+    {
+      "catawba": "yaaketcheh",
+      "english": "wife",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "I love my wife, yaaketcheh dedeh nemosah"
+    },
+    {
+      "catawba": "dedeh",
+      "english": "my",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "I love my wife, yaaketcheh dedeh nemosah"
+    },
+    {
+      "catawba": "nemosah",
+      "english": "love",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "I love my wife, yaaketcheh dedeh nemosah"
+    },
+    {
+      "catawba": "ychyehe",
+      "english": "thy",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Thou lovest thy wife, yaaketcheh ychyehe yemosah"
+    },
+    {
+      "catawba": "yemosah",
+      "english": "lovest",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Thou lovest thy wife, yaaketcheh ychyehe yemosah"
+    },
+    {
+      "catawba": "awer",
+      "english": "his",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "He loves his wife, awer yaaketcheh mosah."
+    },
+    {
+      "catawba": "mosah",
+      "english": "loves",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "He loves his wife, awer yaaketcheh mosah."
+    },
+    {
+      "catawba": "dowote",
+      "english": "our",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "We love our wives, dowote yaaheketcheh hamesahreh."
+    },
+    {
+      "catawba": "yaaheketcheh",
+      "english": "wives",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "We love our wives, dowote yaaheketcheh hamesahreh."
+    },
+    {
+      "catawba": "hamesahreh",
+      "english": "love",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "We love our wives, dowote yaaheketcheh hamesahreh."
+    },
+    {
+      "catawba": "wewer",
+      "english": "your",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "You love your wives, wewer yaaweketcheh womosahreh."
+    },
+    {
+      "catawba": "yaaweketcheh",
+      "english": "wives",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "You love your wives, wewer yaaweketcheh womosahreh."
+    },
+    {
+      "catawba": "womosahreh",
+      "english": "love",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "You love your wives, wewer yaaweketcheh womosahreh."
+    },
+    {
+      "catawba": "ageraap",
+      "english": "their",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "They love their wives, ageraap yaaketcheh mosahreh."
+    },
+    {
+      "catawba": "mosahreh",
+      "english": "love",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "They love their wives, ageraap yaaketcheh mosahreh."
+    },
+    {
+      "catawba": "na-mosah",
+      "english": "loved",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "I loved my wife, yaaketcheh (dedeh may be omitted here,) na-mosah tareh."
+    },
+    {
+      "catawba": "tareh",
+      "english": "past tense auxiliary",
+      "pos": "auxiliary",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "I loved my wife, yaaketcheh (dedeh may be omitted here,) na-mosah tareh."
+    },
+    {
+      "catawba": "yehyeh",
+      "english": "thy",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Thou lovedst thy wife, yaaketcheh (yehyeh) yamosah tareh."
+    },
+    {
+      "catawba": "yamosah",
+      "english": "lovedst",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Thou lovedst thy wife, yaaketcheh (yehyeh) yamosah tareh."
+    },
+    {
+      "catawba": "hamosah",
+      "english": "loved",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "We loved our wives, dowote yaaheketcheh hamosah tareh."
+    },
+    {
+      "catawba": "womosah",
+      "english": "loved",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "You loved your wives, wewer yaaweketcheh womosah tareh."
+    },
+    {
+      "catawba": "yaaneketcheh",
+      "english": "wife",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "I shall love my wife, yaaneketcheh namosah horeh."
+    },
+    {
+      "catawba": "namosah",
+      "english": "shall love",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "I shall love my wife, yaaneketcheh namosah horeh."
+    },
+    {
+      "catawba": "horeh",
+      "english": "future tense auxiliary",
+      "pos": "auxiliary",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "I shall love my wife, yaaneketcheh namosah horeh."
+    },
+    {
+      "catawba": "yehteh",
+      "english": "thy",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Thou wilt love thy wife, yehteh or yehyeh yaaheketcheh yamosah horeh."
+    },
+    {
+      "catawba": "yaaheketcheh",
+      "english": "wife",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Thou wilt love thy wife, yehteh or yehyeh yaaheketcheh yamosah horeh."
+    },
+    {
+      "catawba": "yamosah",
+      "english": "wilt love",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Thou wilt love thy wife, yehteh or yehyeh yaaheketcheh yamosah horeh."
+    },
+    {
+      "catawba": "mosah",
+      "english": "will love",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "He will love his wife, awer yaaheketcheh mosah horeh."
+    },
+    {
+      "catawba": "hamosah",
+      "english": "shall love",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "We shall love our wives, dowote yaaheketcheh hamosah horeh."
+    },
+    {
+      "catawba": "womosah",
+      "english": "will love",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "You will love your wife, wewer yaaweketcheh womosah horeh."
+    },
+    {
+      "catawba": "mosadeh",
+      "english": "love",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Love your (or thy) wife, mosadeh yaaheketcheh !"
+    },
+    {
+      "catawba": "mosahreh",
+      "english": "loving",
+      "pos": "participle",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Loving, mosahreh."
+    },
+    {
+      "catawba": "nemosahyeereh",
+      "english": "beloved",
+      "pos": "participle",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Beloved, nemosahyeereh."
+    },
+    {
+      "catawba": "digüa",
+      "english": "I kill",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "VERB: Digüa, I KILL."
+    },
+    {
+      "catawba": "digua",
+      "english": "kill",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "I kill, digua."
+    },
+    {
+      "catawba": "igua",
+      "english": "killest",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Thou killest, igua."
+    },
+    {
+      "catawba": "a-u-a*-cow-a-reh",
+      "english": "kills",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "He kills, a-u-a*-cow-a-reh."
+    },
+    {
+      "catawba": "dowoke",
+      "english": "we",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "We kill, dowoke higuareh."
+    },
+    {
+      "catawba": "higuareh",
+      "english": "kill",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "We kill, dowoke higuareh."
+    },
+    {
+      "catawba": "wewoke",
+      "english": "you",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "You kill, wewoke weguadeh."
+    },
+    {
+      "catawba": "weguadeh",
+      "english": "kill",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "You kill, wewoke weguadeh."
+    },
+    {
+      "catawba": "aguaraupe",
+      "english": "they",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "They kill, aguaraupe (ageraap) iguadeh."
+    },
+    {
+      "catawba": "iguadeh",
+      "english": "kill",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "They kill, aguaraupe (ageraap) iguadeh."
+    },
+    {
+      "catawba": "wŏng-sĕ-rīh",
+      "english": "Slow",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "cū-nī-hĕ-rĕh",
+      "english": "Rather, tolerable",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "o-kĕ-rū-mīch-hĕr",
+      "english": "Rather, tolerable",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ŭt-kā-nāh",
+      "english": "Soon",
+      "pos": "adverb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "hŭk",
+      "english": "Down",
+      "pos": "adverb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "hāap",
+      "english": "Up",
+      "pos": "adverb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "s'tcho-yĕa-ŭ-rĕh",
+      "english": "Enough, plenty",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "pi-eh",
+      "english": "Alone",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ya-aing-sah",
+      "english": "Drunk",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ih-mĕr-rĕr",
+      "english": "Sleepy",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ŏ-nĕ-kăn",
+      "english": "But",
+      "pos": "conjunction",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ŏ-nĕ-hāa-rĕh",
+      "english": "Not",
+      "pos": "adverb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ŏ-hāa-rĕh",
+      "english": "Not (root form)",
+      "pos": "adverb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dĕ-tāh",
+      "english": "After or afterwards",
+      "pos": "adverb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ihk-saām-bĕh",
+      "english": "Right",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "'it-chĕhd-kūt-tchĕh",
+      "english": "Left",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "hă-ynt",
+      "english": "Near",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ă-kīh",
+      "english": "Near",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "tăr-räng",
+      "english": "Our",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "tö-räng",
+      "english": "Our (also outside)",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ŭt-kā-nĕh",
+      "english": "Far",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ă-tchid-ück",
+      "english": "Beyond",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "hă-miht-coh",
+      "english": "This side of",
+      "pos": "preposition",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "tā-rĕh",
+      "english": "I have",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dŏ-rīhs-se-dĕh",
+      "english": "I work",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ih-sŏ-wĕh",
+      "english": "I play",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dŏ-sŏ-wĕh",
+      "english": "I play",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dĕ-tchŭn-dĕh",
+      "english": "I eat",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "cūr-rüh-sŏ-dĕh",
+      "english": "I drink",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "sāg-na-tĕ-dĕh",
+      "english": "I ride",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yōu-wāh-sŏ-dĕh",
+      "english": "I walk",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "nĕ-pō-nĕp-ko tā-rĕh",
+      "english": "I wash",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "pō-kĕ-sŭ-dĕh",
+      "english": "I smoke",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "nă-mō-rĕh",
+      "english": "I sleep",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dā-ta-rĕ-dĕh",
+      "english": "I am awake",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ih-tchäng-sŏ-rĕh",
+      "english": "I fish",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "p'no-pŏ-tchăr-ĕh",
+      "english": "I hunt",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "we-rüh-so-dĕh",
+      "english": "I hide",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "tchŭhk-să-rĕh",
+      "english": "I bite",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "n'dah-hă-rĕh",
+      "english": "I dig",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "hă-hă-sĕ-rĕh",
+      "english": "I laugh",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ŏ-wāih-sĕ-rĕh",
+      "english": "I cry",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "jĕ-hă-dŏ-rĕh",
+      "english": "I whip",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "so-mo-tchoh-so-rĕh",
+      "english": "I kiss",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ncën-daă-sĕ-rĕh",
+      "english": "I talk",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "hĕ-īch-sĕ-rĕh",
+      "english": "I cook",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "nă-căt-tche-rĕh",
+      "english": "I make",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "hăkes-sĕ-rĕh",
+      "english": "I smell",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "doh-trähn-dĕh",
+      "english": "I run (after something), I chase",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dā-nē-rēh",
+      "english": "I see",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "tchi-rīk-sē-dēh",
+      "english": "I run",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wāng-sō-dēh",
+      "english": "I jump",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "bōh-sō-dēh",
+      "english": "I shoot",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dīg-wā-rēh",
+      "english": "I kill",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dē-tchih-sēh",
+      "english": "I feel",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "nā-mū-rē-rēh",
+      "english": "I want",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "do-hōh-nēh",
+      "english": "I bring",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "cāt-sē-rēh",
+      "english": "I break",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ne-hū-ne-ē-rēh",
+      "english": "I marry",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yāg-na-te-dēh",
+      "english": "I copulate",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ē-hē-pēh-rēh",
+      "english": "I cough",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "hā-ō-pē-sīn-pēh-rēh",
+      "english": "I sneeze",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ō-wīn-sēr-ēh",
+      "english": "I whistle",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ō-nā-nēh",
+      "english": "I wish",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "sūn-wēh",
+      "english": "I smell (emit an odor)",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "sunwerch",
+      "english": "it smells",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "tchoo-rūh-hōo-dēh",
+      "english": "I take",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "cōch-rūh-ē-rēh",
+      "english": "I go",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dō-tchēh",
+      "english": "I go",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "cō-der-hē-rāy",
+      "english": "I go",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "whēep-sē-rēh",
+      "english": "I catch",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dā-tōok-cōh",
+      "english": "In",
+      "pos": "preposition",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dā-tōok",
+      "english": "In",
+      "pos": "preposition",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "mo-sē-rēh-tēr",
+      "english": "Through",
+      "pos": "preposition",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "nīhn-dāak",
+      "english": "Above",
+      "pos": "preposition",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "taāk-sāh",
+      "english": "On",
+      "pos": "preposition",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "hī-aāk",
+      "english": "Over",
+      "pos": "preposition",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "hā-pūt",
+      "english": "Over",
+      "pos": "preposition",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ā-kō-pēr",
+      "english": "Under, or below",
+      "pos": "preposition",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "hūk",
+      "english": "Under, or below",
+      "pos": "preposition",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ā-kēh",
+      "english": "By",
+      "pos": "preposition",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "aāk-pē-sāh",
+      "english": "By (meaning 'by the side of')",
+      "pos": "preposition",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "d'no-pō-nēh",
+      "english": "1",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "nē-pāing",
+      "english": "1",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "nāo-prēh",
+      "english": "2",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "nāo-me-nēh",
+      "english": "3",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "pār-ō-prēh",
+      "english": "4",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "pōck-trēh",
+      "english": "5",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dīp-crēh",
+      "english": "6",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wās-sīg-nīu",
+      "english": "7",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "nā-pō-sāh",
+      "english": "8",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wānt-tchāh",
+      "english": "9",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "pīch-ī-nēh",
+      "english": "10",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "pīch-ī-nē pā-ō-paing ōck-sāh",
+      "english": "11",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "pīch-ī-nē nāo-prēh ōck-sāh",
+      "english": "12",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "pīch-ī-nē nāo-mē-nēh ōck-sāh",
+      "english": "13",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "pīch-ī-nē pār-ō-prēh ōck-sāh",
+      "english": "14",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "pīch-ī-nē pōck-trēh ōck-sāh",
+      "english": "15",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "pīch-ī-nē dīp-crēh ōck-sāh",
+      "english": "16",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "pīch-ī-nē wās-sīg-nīu ōck-sāh",
+      "english": "17",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "pīch-ī-nē nā-pō-sāh ōck-sāh",
+      "english": "18",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "pīch-ī-nē wānt-tchāh ōck-sāh",
+      "english": "19",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "pīch-ī-nāo-prēh",
+      "english": "20",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "pīch-ī-nāo pōck-trēh ōck-sāh",
+      "english": "25",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "pīch-ī-nāo-me-nēh",
+      "english": "30",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "pīch-ī-pār-ō-prēh",
+      "english": "40",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "pīch-ī-hāa-rēh",
+      "english": "100",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "pīch-ī-hāa-rēh nāo-prēh ōck-sāh",
+      "english": "102",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "pīch-ī-hāa-rēh nāo-prēh",
+      "english": "200",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "pīch-ī-hāa-rēh nāo-mē-nēh",
+      "english": "300",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "īp-sī-ne-mōy-ēh",
+      "english": "1000",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ā-rāas-kē-hē",
+      "english": "First",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dē-kēh-hē",
+      "english": "Second",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dōo-gā-rē-hē",
+      "english": "Third",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "cū-nīhp",
+      "english": "All",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "cō-nē-hō-rēh",
+      "english": "Good",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "im-bār-rāh",
+      "english": "Bad",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "tā-rō-hā",
+      "english": "Little",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "tunher",
+      "english": "Little",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "tā-rōh",
+      "english": "Large",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "pōt-kī-hē-rēh",
+      "english": "Large",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ihs-sāing-dēh",
+      "english": "Old",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "īh-wōhl-dēh",
+      "english": "Young",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "īh-wāh-ē-rēh",
+      "english": "Dead",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "hāf-mēh",
+      "english": "High",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "mūn-ēh-kī-sā-ē-rēh",
+      "english": "Short, low",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "tchi-ō-wē-hē-dē",
+      "english": "Dirty",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "trāp-hē-de-dēh",
+      "english": "Clean",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "īh-mēh-roh",
+      "english": "Strong",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "hīt-tāh",
+      "english": "Sour",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ih-wāhn-āh",
+      "english": "Live, alive",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "sāb-meh",
+      "english": "Lean",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "nōh-ōh-tchoh-dēh",
+      "english": "Fat",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "īn-dōh",
+      "english": "Fat",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ā-woke-kāh",
+      "english": "Black",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yā-hāh",
+      "english": "Green",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "why-ān-kā-rēh",
+      "english": "Blue",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wāt-kā-nō-nō-sāing-wī-hē-rēh",
+      "english": "Yellow (egg-coloured)",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "taāk-tchē",
+      "english": "White",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ihm-taāk-tchē",
+      "english": "White",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wāh-rō-pā-rēh",
+      "english": "Hot",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "tchīng-hēr",
+      "english": "Cold",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "tōr-hē-rēh",
+      "english": "Pretty",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "haā-prēh",
+      "english": "Long",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "cō-nē-hāa-rēh",
+      "english": "Ugly",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ōck-sāh",
+      "english": "and",
+      "pos": "conjunction",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ĭ-tcho-wăh",
+      "english": "Sweet",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "căt-hĕr",
+      "english": "Broken",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ă-werk-tchĭ-rĕh",
+      "english": "Dark",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dă-tüc-cöh",
+      "english": "Inside",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wăn-tchach-ma-hi-dĕ-dĕh",
+      "english": "Well",
+      "pos": "adverb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ĕ-sö-wŏng",
+      "english": "Much",
+      "pos": "adverb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "me-rāa-ŭ-dĕh",
+      "english": "More",
+      "pos": "adverb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "mĕ-rāa-hĕr",
+      "english": "Most",
+      "pos": "adverb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ŏkĕ-sĕ-răn-hĕr",
+      "english": "As much as",
+      "pos": "adverb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ohn-ĕ-tcheh",
+      "english": "Perhaps",
+      "pos": "adverb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ŏh-nĕ-rĕh-dĕ-rĕh",
+      "english": "Almost",
+      "pos": "adverb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ŏh-nĕ-rĕh-de-dĕh",
+      "english": "Almost",
+      "pos": "adverb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ŏh-ni-nă-paing-räh",
+      "english": "Always",
+      "pos": "adverb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "kü-rāpe",
+      "english": "Sometimes",
+      "pos": "adverb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "nō-wŭng-süh-he-rĕh",
+      "english": "Back",
+      "pos": "adverb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "hāatĕh-hāatĕh",
+      "english": "Either, or",
+      "pos": "adverb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "hĕr-ĕch-nĕh",
+      "english": "Other",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "d'nĕ-pă-hă-yă-gĕh",
+      "english": "Painful (it pains)",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "hĭm-băh",
+      "english": "Yes",
+      "pos": "interjection",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ŏ-hāa-rĕh",
+      "english": "No",
+      "pos": "interjection",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "bāa-nĕh",
+      "english": "Fast, quick",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wheep-sëh",
+      "english": "I catch",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": 15,
+      "source_excerpt": "VERB: wheep-sëh, I catch, (pâak-sâing, rabbit)."
+    },
+    {
+      "catawba": "paaksaing",
+      "english": "rabbit",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": 15,
+      "source_excerpt": "I catch a rabbit, paaksaing (dedeh) wheepseh or wheepsereh."
+    },
+    {
+      "catawba": "wheepseh",
+      "english": "I catch",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": 15,
+      "source_excerpt": "I catch a rabbit, paaksaing (dedeh) wheepseh or wheepsereh."
+    },
+    {
+      "catawba": "wheepsereh",
+      "english": "I catch",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": 15,
+      "source_excerpt": "I catch a rabbit, paaksaing (dedeh) wheepseh or wheepsereh."
+    },
+    {
+      "catawba": "yehyeh",
+      "english": "thou",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": 15,
+      "source_excerpt": "Thou catchest a rabbit, paaksaing yehyeh wheepseh."
+    },
+    {
+      "catawba": "awer",
+      "english": "he",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": 15,
+      "source_excerpt": "He catches a rabbit, paaksaing awer wheepsch."
+    },
+    {
+      "catawba": "wheepsch",
+      "english": "he catches",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": 15,
+      "source_excerpt": "He catches a rabbit, paaksaing awer wheepsch."
+    },
+    {
+      "catawba": "tanreh",
+      "english": "past tense marker",
+      "pos": "particle",
+      "woccon_cited": null,
+      "source_page": 15,
+      "source_excerpt": "I caught a rabbit, paaksaing wheepseh tanreh (or tareh)."
+    },
+    {
+      "catawba": "tareh",
+      "english": "past tense marker",
+      "pos": "particle",
+      "woccon_cited": null,
+      "source_page": 15,
+      "source_excerpt": "I caught a rabbit, paaksaing wheepseh tanreh (or tareh)."
+    },
+    {
+      "catawba": "wheeps' horeh",
+      "english": "I shall catch",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": 15,
+      "source_excerpt": "I shall catch a rabbit, paaksaing wheeps' horeh."
+    },
+    {
+      "catawba": "wheep-handeh",
+      "english": "catch (imperative)",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": 15,
+      "source_excerpt": "Catch a rabbit, paaksaing wheep-handeh."
+    },
+    {
+      "catawba": "wheep-ihreh",
+      "english": "caught (participle)",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": 15,
+      "source_excerpt": "PARTICIPE. Caught, wheep-ihreh."
+    },
+    {
+      "catawba": "nemosah",
+      "english": "unknown",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": 15,
+      "source_excerpt": "The “ihreh” of the participle wheep-ihreh is evidently the same as “yeeherch” in the past participle of the verb nemosah, nemosahyeehereh."
+    },
+    {
+      "catawba": "nemosahyeehereh",
+      "english": "unknown",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": 15,
+      "source_excerpt": "The “ihreh” of the participle wheep-ihreh is evidently the same as “yeeherch” in the past participle of the verb nemosah, nemosahyeehereh."
+    },
+    {
+      "catawba": "cawan tareh",
+      "english": "He has killed",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dowoke higuareh",
+      "english": "We have killed",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "heakaneher higuareh",
+      "english": "You have killed",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "iakaneher iguareh",
+      "english": "They have killed",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "diguan tareh",
+      "english": "I have killed",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dehrrehmeh diguareh",
+      "english": "Thou hast killed",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "digua wahsau-warch",
+      "english": "I shall kill",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yegua-ereh",
+      "english": "Thou wilt kill",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ca-wadeh",
+      "english": "He will kill",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "diguaredeh",
+      "english": "We shall kill",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "weguadeh",
+      "english": "You will kill",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "iakaneher igua-nareh",
+      "english": "They will kill",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dakoadeh",
+      "english": "Kill !",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "igua hēunēooreh",
+      "english": "Killed",
+      "pos": "participle",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "ihsoweh",
+      "english": "I play",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "awoka hisuideh",
+      "english": "Thou playest",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "hisuideh",
+      "english": "He plays",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "hasuireh",
+      "english": "We play",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wasowichnuh",
+      "english": "You play",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wasowichnuh",
+      "english": "They play",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "iakaneher suichnuh",
+      "english": "They play",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dasuin tareh",
+      "english": "I have played",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dapāing sui-deh",
+      "english": "Thou hast played",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yasuin tadōh",
+      "english": "He has played",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dōwoka ha-suich hereh",
+      "english": "We have played",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "heakaneher sūich hereh",
+      "english": "You have played",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "iakaneher suich hereh",
+      "english": "They have played",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dasūī rechdeh",
+      "english": "I shall play",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wassuī rechneh",
+      "english": "Thou wilt play",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "awoka suich hereh",
+      "english": "He will play",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "hiacaneasuich hereh",
+      "english": "We shall play",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wiakaneher was-suich rechndoh",
+      "english": "You will play",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wewer wassūī rechn-doh",
+      "english": "They will play",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wassūī",
+      "english": "Play",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "detchandeh",
+      "english": "I eat",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yeyey detchandeh",
+      "english": "Thou eatest",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "awer dorandoh",
+      "english": "He eats",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dowoke dochahn he-reh",
+      "english": "We eat",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wewer ye-doyandoh",
+      "english": "You eat",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "awoka noyanchereh",
+      "english": "They eat",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "doo tchanchereh",
+      "english": "I have eaten",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yedopendoh rahn-deh",
+      "english": "Thou hast eaten",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "odoran tadch",
+      "english": "He has eaten",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dowote handeh",
+      "english": "We have eaten",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wewer dohwo-yango-wichnuh",
+      "english": "You have eaten",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dowe yāhn-doh",
+      "english": "They have eaten",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dōchan horeh",
+      "english": "I shall eat",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dorandeh",
+      "english": "Thou wilt eat",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "doyanredoh",
+      "english": "He will eat",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dowoke dochahn hereh",
+      "english": "We shall eat",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "wiakaneher do-yan wichdoh",
+      "english": "You will eat",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "awoka noyan rech-neh",
+      "english": "They will eat",
+      "pos": "verb phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "dorandeh",
+      "english": "Eat",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "noyang",
+      "english": "Eating",
+      "pos": "participle",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "yanecheh",
+      "english": "Eaten",
+      "pos": "participle",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": null
+    },
+    {
+      "catawba": "arraraing diguadeh",
+      "english": "a frog",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "a frog,” is “ arraraing diguadeh,” but “ have you killed a frog ?”"
+    },
+    {
+      "catawba": "arraraing diguaneh",
+      "english": "have you killed a frog ?",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "but “ have you killed a frog ?” is “ arraraing diguaneh ?”"
+    },
+    {
+      "catawba": "Yaope tine-eye-doh",
+      "english": "How do you do this morning ?",
+      "pos": "phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "How do you do this morning ? Yaope tine-eye-doh ?"
+    },
+    {
+      "catawba": "Weet-tchawahreh tine-eye-doh",
+      "english": "How do you do this evening ?",
+      "pos": "phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "How do you do this evening ? Weet-tchawahreh tine-eye-doh ?"
+    },
+    {
+      "catawba": "Conehedeh",
+      "english": "Pretty well",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Pretty well, Conehedeh."
+    },
+    {
+      "catawba": "Codch",
+      "english": "Come here !",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Come here ! Codch !"
+    },
+    {
+      "catawba": "Doraing yachneh",
+      "english": "What do you say ?",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "What do you say ? Doraing yachneh ?"
+    },
+    {
+      "catawba": "Tainkeh simpah ēchnch",
+      "english": "Whose knife (is this ?)",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Whose knife (is this ?) Tainkeh simpah ēchnch.*"
+    },
+    {
+      "catawba": "Tchooruhoodch",
+      "english": "I take (it.)",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "I take (it.) Tchooruhoodch !"
+    },
+    {
+      "catawba": "Da wheet haak pang hadeh",
+      "english": "Go, saddle the horse !",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Go, saddle the horse ! Da wheet haak pang hadeh."
+    },
+    {
+      "catawba": "Gusshuh catchadeh",
+      "english": "Make homini !",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Make homini ! Gusshuh catchadeh !"
+    },
+    {
+      "catawba": "Gusshuh hiricheneh",
+      "english": "Cook homini !",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Cook homini ! Gusshuh hiricheneh !"
+    },
+    {
+      "catawba": "Wahmesuh catchanehmdeh",
+      "english": "Make (me) a pipe !",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Make (me) a pipe ! Wahmesuh catchanehmdeh !"
+    },
+    {
+      "catawba": "D’ni-tarah",
+      "english": "Go away !",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Go away ! D’ni-tarah !"
+    },
+    {
+      "catawba": "Torang cootchedeh",
+      "english": "Go out !",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Go out ! Torang cootchedeh !"
+    },
+    {
+      "catawba": "Borry sahreh",
+      "english": "I dont know.",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "I dont know. Borry sahreh."
+    },
+    {
+      "catawba": "Tangseh hereh taro okeseranher herchnch",
+      "english": "This dog is as large as the other",
+      "pos": "phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "This dog is as large as the Tangseh hereh taro okeseranher other, dog this large as much as herchnch."
+    },
+    {
+      "catawba": "N’yah hereh conehorch cooree okeseranher",
+      "english": "This woman is as good as that",
+      "pos": "phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "This woman is as good as that, N’yah hereh conehorch cooree woman this good that okeseranher."
+    },
+    {
+      "catawba": "Simpah hereh haapreh ohnerederch okeseranher eksah dedeh",
+      "english": "This knife is almost as long as my arm",
+      "pos": "phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "This knife is almost as long as Simpah hereh haapreh my arm, knife this long ohnerederch okeseranher almost as much as eksah dedeh."
+    },
+    {
+      "catawba": "Cochruhhhereh tareh nowangsuh-ereh ohnerededeh",
+      "english": "I was near going back, I almost went back",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "I was near going back, I al- Cochruhhhereh tareh nowangsuh- most went back, I go have back ereh ohnerededeh."
+    },
+    {
+      "catawba": "Wheet itarowah indoh, onekan wheet taro onehaareh",
+      "english": "The little horse is fat, but the large horse is not.",
+      "pos": "phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "The little horse is fat, but the Wheet itarowah indoh, onekan large horse is not. horse little fat, but wheet taro onehaareh."
+    },
+    {
+      "catawba": "Wheet itarowah indoh-teh",
+      "english": "If the little horse is fat",
+      "pos": "phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "If the little horse is fat, Wheet itarowah indoh-teh, horse little fat if"
+    },
+    {
+      "catawba": "tanechneh wheet taro one-haareh",
+      "english": "why is the large horse not?",
+      "pos": "phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "why is the large horse tanechneh wheet taro one- not? why horse large haareh?"
+    },
+    {
+      "catawba": "Tangseh deh meraaedeh ne-mosah awer yaaketch mosah",
+      "english": "I love my dog more than he loves his wife.",
+      "pos": "phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "I love my dog more Tangseh deh meraaedeh ne- than he loves his wife. dog my more I mosah awer yaaketch love he wife mosah."
+    },
+    {
+      "catawba": "Araaskehe yaaketcheh ne-mosah onehaareh tarch detah onekan namosah tareh yeyeh yamosah one-rededeh okeseranh",
+      "english": "At first I did not love my wife, but afterwards I loved her almost as much as you love yours",
+      "pos": "phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "At first I did not love my wife, Araaskehe yaaketcheh ne- but afterwards I loved her first wife I almost as much as you mosah onehaareh tarch love not did detah onekan namosah love yours, tareh yeyeh "
+    },
+    {
+      "catawba": "Araskehe yaancketcheh ne-mosah saatankan hookaat nemosahteh yehyeh okeseran-her",
+      "english": "first wife I love have not (?) now I love you as much as",
+      "pos": "phrase",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Araskehe yaancketcheh ne- first wife I mosah saatankan hookaat love have not (?) now nemosahteh yehyeh okeseran- I love you as much her. as."
+    },
+    {
+      "catawba": "tainkehechnch",
+      "english": "whose",
+      "pos": "pronoun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "* This is a fine instance of the severing of words, tainkehechnch meaning whose."
+    },
+    {
+      "catawba": "yaakeketcheh",
+      "english": "unknown",
+      "pos": "unknown",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "The yaakeketcheh and yaaweketcheh used for yaaketcheh in the first and second persons plural..."
+    },
+    {
+      "catawba": "yaaweketcheh",
+      "english": "unknown",
+      "pos": "unknown",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "The yaakeketcheh and yaaweketcheh used for yaaketcheh in the first and second persons plural..."
+    },
+    {
+      "catawba": "yaaketcheh",
+      "english": "unknown",
+      "pos": "unknown",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "...used for yaaketcheh in the first and second persons plural of the sentence yaaketcheh dedeh nemosah..."
+    },
+    {
+      "catawba": "dedeh",
+      "english": "unknown",
+      "pos": "unknown",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "...sentence yaaketcheh dedeh nemosah has nothing to do with declining..."
+    },
+    {
+      "catawba": "yaadeketcheh",
+      "english": "unknown",
+      "pos": "unknown",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "...corresponds with the yaadeketcheh and yaayeketcheh sometimes used in the first and second persons singular..."
+    },
+    {
+      "catawba": "yaayeketcheh",
+      "english": "unknown",
+      "pos": "unknown",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "...corresponds with the yaadeketcheh and yaayeketcheh sometimes used in the first and second persons singular..."
+    },
+    {
+      "catawba": "de",
+      "english": "unknown",
+      "pos": "unknown",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "The insertion of the syllables de, ye, he, and we, have no connection with any thing but the persons of the verb..."
+    },
+    {
+      "catawba": "ye",
+      "english": "unknown",
+      "pos": "unknown",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "The insertion of the syllables de, ye, he, and we, have no connection with any thing but the persons of the verb..."
+    },
+    {
+      "catawba": "he",
+      "english": "unknown",
+      "pos": "unknown",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "The insertion of the syllables de, ye, he, and we, have no connection with any thing but the persons of the verb..."
+    },
+    {
+      "catawba": "we",
+      "english": "unknown",
+      "pos": "unknown",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "The insertion of the syllables de, ye, he, and we, have no connection with any thing but the persons of the verb..."
+    },
+    {
+      "catawba": "yeyey",
+      "english": "unknown",
+      "pos": "unknown",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "...only with dedeh, yeyey, do-wotē and wewer."
+    },
+    {
+      "catawba": "do-wotē",
+      "english": "unknown",
+      "pos": "unknown",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "...only with dedeh, yeyey, do-wotē and wewer."
+    },
+    {
+      "catawba": "wewer",
+      "english": "unknown",
+      "pos": "unknown",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "...only with dedeh, yeyey, do-wotē and wewer."
+    },
+    {
+      "catawba": "me-rāaedēh",
+      "english": "more",
+      "pos": "adverb",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "...addition of the adverbs more, me-rāaedēh and most, mērāahēr."
+    },
+    {
+      "catawba": "mērāahēr",
+      "english": "most",
+      "pos": "adverb",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "...addition of the adverbs more, me-rāaedēh and most, mērāahēr."
+    },
+    {
+      "catawba": "conehoreh",
+      "english": "unknown",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "The only irregular adjective that I am acquainted with is conehoreh, already mentioned."
+    },
+    {
+      "catawba": "Conchoreh",
+      "english": "Good",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "Good, Better, Best. Conchoreh, himbaar meraaedeh, himbaar meraaher."
+    },
+    {
+      "catawba": "himbaar meraaedeh",
+      "english": "Better",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "Good, Better, Best. Conchoreh, himbaar meraaedeh, himbaar meraaher."
+    },
+    {
+      "catawba": "himbaar meraaher",
+      "english": "Best",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "Good, Better, Best. Conchoreh, himbaar meraaedeh, himbaar meraaher."
+    },
+    {
+      "catawba": "Imbarrah",
+      "english": "Bad",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "Bad, Worse, Worst. Imbarrah, imbarrah meraaedeh, imbarrah meraaher."
+    },
+    {
+      "catawba": "imbarrah meraaedeh",
+      "english": "Worse",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "Bad, Worse, Worst. Imbarrah, imbarrah meraaedeh, imbarrah meraaher."
+    },
+    {
+      "catawba": "imbarrah meraaher",
+      "english": "Worst",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "Bad, Worse, Worst. Imbarrah, imbarrah meraaedeh, imbarrah meraaher."
+    },
+    {
+      "catawba": "taro meraaedeh",
+      "english": "Larger",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "Large, Larger, Largest. Taro, taro meraaedeh, taro meraaher."
+    },
+    {
+      "catawba": "taro meraaher",
+      "english": "Largest",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "Large, Larger, Largest. Taro, taro meraaedeh, taro meraaher."
+    },
+    {
+      "catawba": "Tunher",
+      "english": "Small",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "Small, Smaller, Smallest. Tunher or, tunher meraaedeh, tunher meraaher."
+    },
+    {
+      "catawba": "tunher meraaedeh",
+      "english": "Smaller",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "Small, Smaller, Smallest. Tunher or, tunher meraaedeh, tunher meraaher."
+    },
+    {
+      "catawba": "tunher meraaher",
+      "english": "Smallest",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "Small, Smaller, Smallest. Tunher or, tunher meraaedeh, tunher meraaher."
+    },
+    {
+      "catawba": "Taroha",
+      "english": "unknown",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "Taroha, taroha meraaedeh, taroha meraaher."
+    },
+    {
+      "catawba": "taroha meraaedeh",
+      "english": "unknown",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "Taroha, taroha meraaedeh, taroha meraaher."
+    },
+    {
+      "catawba": "taroha meraaher",
+      "english": "unknown",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "Taroha, taroha meraaedeh, taroha meraaher."
+    },
+    {
+      "catawba": "Hittah",
+      "english": "Sour",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "Sour, Sourer, Sourest. Hittah, littah meraaedeh, hittah meraaher."
+    },
+    {
+      "catawba": "littah meraaedeh",
+      "english": "Sourer",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "Sour, Sourer, Sourest. Hittah, littah meraaedeh, hittah meraaher."
+    },
+    {
+      "catawba": "hittah meraaher",
+      "english": "Sourest",
+      "pos": "adjective",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "Sour, Sourer, Sourest. Hittah, littah meraaedeh, hittah meraaher."
+    },
+    {
+      "catawba": "gustah nachereh",
+      "english": "he has eaten bread",
+      "pos": "sentence",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "Thus, “he has eaten bread” is “gustah nachereh,” while “has he eaten bread?” is “gustah nacheneh?”"
+    },
+    {
+      "catawba": "gustah nacheneh",
+      "english": "has he eaten bread?",
+      "pos": "sentence",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "Thus, “he has eaten bread” is “gustah nachereh,” while “has he eaten bread?” is “gustah nacheneh?”"
+    },
+    {
+      "catawba": "wamesuh taasaareh",
+      "english": "I am making pipes",
+      "pos": "sentence",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "“I am making pipes,” is “wamesuh taasaareh,” and “am I making pipes?” is “wamesuh taasaench?”"
+    },
+    {
+      "catawba": "wamesuh taasaench",
+      "english": "am I making pipes?",
+      "pos": "sentence",
+      "woccon_cited": null,
+      "source_page": 16,
+      "source_excerpt": "“I am making pipes,” is “wamesuh taasaareh,” and “am I making pipes?” is “wamesuh taasaench?”"
+    }
+  ],
+  "audit": {
+    "raw_lexicon_count": 0,
+    "kept_lexicon_count": 0,
+    "dropped_missing_fields": [],
+    "dropped_duplicates": [],
+    "dropped_non_dict": 0,
+    "kept_catawba_count": 572
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "source_path": "Articles/Woccon by Carter.pdf",
+  "source_url": "https://drive.google.com/file/d/1709qKAVgUD1opM8tIhdAO9LiR6F5CNnC/view",
+  "content_language": "woccon",
+  "lexicon_entries": [],
+  "grammar_notes": [
+    {
+      "text": "Claim: Woccon exhibits a quinary number system with an apparent reversal in the derivation of seven and eight compared to standard Siouan patterns. Evidence: The text provides attested Woccon forms: 'Num-perre' (two), 'Nupsau' (eight), 'Nam-mee' (three), and 'Nommis-sau' (seven). Structure: In typical southeastern quinary systems, seven is derived from five + two, and eight from five + three. However, the Woccon data suggests a reversal where the root for 'two' (Num-perre) appears associated with 'eight' (Nupsau) and the root for 'three' (Nam-mee) appears associated with 'seven' (Nommis-sau). Use: This pattern is crucial for reconstructing the Woccon numeral system and understanding potential historical restructuring or transcription errors by Lawson. Caveats: The author notes that this 'confusion' may represent either genuine historical restructuring of the number system or a misunderstanding on the part of the recorder (Lawson). The status of this reversal is an open question.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Close examination of the Woccon number system suggests that Woccon may preserve other Siouan roots. Such an examination also shows, however, that there has been some \"confusion\" of expected patterns... This \"confusion\" can be seen in the numbers which Lawson glossed as seven, eight, ten, eleven, and twelve. Most of the native languages of the southeastern United States possessed quinary, or partial quinary, number systems. It is normally the case in such languages that the numbers for seven and eight are derived from the roots for two and three, respectively. Woccon also shows this pattern, but with an apparent reversal: Num-perre two, Nupsau eight, Nam-mee three, Nommis-sau seven.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 14,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Woccon uses a modal suffix cognate to Catawba [-we] to mark potential states or weather phenomena. Evidence: The Woccon form 'Wawawa' (snow) contains this suffix, paralleling Catawba 'waʔwowe' (it may snow). Similarly, 'Yawowa' (rain) parallels 'Wawawa' and contains the same modal suffix. Structure: Root + [-wa/-wa] (modal suffix). Use: To indicate potentiality or atmospheric conditions. Caveats: The exact phonological shape in Woccon appears as [-wa] in these examples, while Catawba uses [-we].",
+      "source_page": 174,
+      "source_page_end": 174,
+      "source_excerpt": "(19) W Wawawa snow; C waʔ, waʔwə snow, waʔwowe it may snow. The Woccon word apparently contains a suffix cognate to the Catawba [-we], a modal suffix marking potential states. (20) W Yup-se rum, Yawowa rain; C yə, yahe, ye, yehiyə water. The Woccon form Yawowa rain parallels the form Wawawa snow and again contains the modal suffix.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 6,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Woccon forms for 'Indians' and 'dog' appear to use a plural or collective suffix [-he]. Evidence: 'Yauh-he' is glossed as 'Indians', contrasting with Catawba 'ye' (man/person) and 'yeje' (Indians). 'Tauh-he' is glossed as 'dog', contrasting with Catawba 'təsi' (dog). Structure: Noun Stem + [-he]. Use: Likely marks plurality or a collective group for animate nouns. Caveats: The source does not explicitly define [-he] as a pluralizer, but the contrast between singular roots (Yauh/Tauh) and the glossed meanings (Indians/dog, often implying plurality in colonial vocabularies or distinct from singular 'man') suggests a derivational or inflectional role. Further attestation is needed to confirm if this is strictly plural or a specific nominal classifier.",
+      "source_page": 174,
+      "source_page_end": 174,
+      "source_excerpt": "(8) W Tauh-he dog; C təsi dog. ... (15) W Yauh-he Indians; C ye man, person, yeje Indians.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 6,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "CLAIM: Woccon forms higher numerals (specifically eleven) using a compound structure consisting of the numeral 'one', a linker/plus morpheme, and the numeral 'ten'.\n\nEVIDENCE: The attested Woccon form for eleven is 'Tonne hauk pea'.\n\nMORPHEME BREAKDOWN:\n- Tonne: 'one' (Woccon root for one)\n- hauk: linker/plus morpheme (possibly cognate with Lakhota [akhe] 'plus')\n- pea: 'ten' (Woccon root for ten, cognate with Catawba [pičanə])\n\nSTRUCTURE: [Numeral-1] + [Linker] + [Numeral-10]\n\nUSE: This pattern allows for the construction of 'eleven' as 'one plus ten'. The text notes that in many Siouan languages, the root for 'ten' can be optionally deleted in such compounds (e.g., Lakhota [akhe wąži]), but the Woccon form 'Tonne hauk pea' retains the root for ten ('pea').\n\nCAVEATS: The author suggests Lawson may have transposed numbers or recorded errors. The form 'Soone noponne' was originally recorded as 'ten' but is hypothesized to be an error for 'eleven' using a different root for 'one' (noponne) and a different linker (Sonne, cognate with Lakhota [sapa] 'more than'). However, 'Tonne hauk pea' is the primary attested form analyzed for the 'one-plus-ten' structure. The root for ten is identified as [pi ~ wi] based on this form and 'Winnop' (twenty).",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Lawson's Woccon forms are as follows: Tonne one, Num-perre two, Nam-mee three, Soone noponne ten, Tonne hauk pea eleven, Soone nomme twelve. The Woccon Tonne hauk pea looks quite plausible as eleven in the light of the fact that the Catawba word for ten is [pičanə]. The Woccon form thus looks like Tonne one, hauk plus, and pea ten, where the latter root is cognate, in part, with the corresponding form in Catawba.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 16,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "CLAIM: Woccon forms the numeral 'twenty' as a compound of the root for 'ten' and the root for 'two'.\n\nEVIDENCE: The attested Woccon form for twenty is 'Winnop'.\n\nMORPHEME BREAKDOWN:\n- Wi: 'ten' (variant of the root [pi ~ wi], cognate with Catawba [pičanə])\n- nop: 'two' (cognate with Lakhota [nupa])\n\nSTRUCTURE: [Numeral-10] + [Numeral-2]\n\nUSE: This demonstrates a multiplicative or additive compounding strategy for higher numerals, specifically 'ten-two' for twenty. This supports the identification of the Woccon root for ten as [pi ~ wi], distinct from the form 'Soone noponne' which is hypothesized to be an error for eleven/thirteen.\n\nCAVEATS: The analysis relies on the hypothesis that Lawson's recording of 'Soone noponne' as 'ten' was an error, and that 'Winnop' correctly reflects the composition of twenty. The root for two is identified as [nup] based on this form and the Lakhota cognate.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Support for this latter possibility is seen in the Woccon form Winnop twenty, which can now be analyzed as a compound of [pi ~ wi] ten and [nup] two. The Woccon Soone noponne ten shows no relationship to this form, though, and seems to contain a root cognate with Catawba [nəpə] one.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 16,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "CLAIM: Woccon exhibits a specific phonological simplification of the Proto-Siouan medial cluster [*mn] by dropping the nasal element, resulting in a vowel-consonant sequence, distinct from other Siouan languages that drop the consonant.\n\nEVIDENCE & STRUCTURE:\n- Proto-Siouan root for 'three' contained [*mn].\n- Woccon form: Nam-mee [nami].\n- Comparison: Tutelo [nani] (lost first element 'm'), Catawba [naməne] (retained cluster/complex structure).\n- Rule: In Woccon, the second element of the [*mn] cluster is lost, preserving the initial nasal and the following vowel/consonant structure differently than Tutelo/Ofo/Biloxi/Chiwere.\n\nUSE: When analyzing or reconstructing Woccon forms derived from Proto-Siouan roots with [*mn], apply the deletion of the nasal 'n' if it follows 'm' in this specific cluster context, or rather, note that Woccon simplifies [*mn] to [mV] (as in [nami] from *namni), whereas other branches simplify to [nV] (as in [nani]).\n\nCAVEATS: This is a specific historical sound change attested in the numeral 'three'. It serves as a diagnostic feature for Woccon's position within Siouan, showing it shares this specific innovation with Hidatsa and Crow, distinct from the Eastern Siouan branch's typical retention or different simplification paths.",
+      "source_page": 180,
+      "source_page_end": null,
+      "source_excerpt": "The word for three provides an instructive example in this regard. That the Proto-Siouan root contained a medial [*mn] cluster is clearly shown by such forms as Catawba [naməne], Lakhota [yamni], and Omaha [dabdi]. Woccon and Tutelo have both simplified this cluster, but they have done so in different ways: Tutelo, like Ofo, Biloxi, and the Chiwere dialects, has lost the first element, while Woccon, like Hidatsa and Crow, has lost the second. Thus, Tutelo has [nani], while Woccon has Nam-mee, phonetically [nami].",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 19,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "CLAIM: The citation form of the number 'two' in Woccon incorporates the predicative suffix [-re], a morphological innovation shared uniquely with Catawba.\n\nEVIDENCE & STRUCTURE:\n- Woccon citation form for 'two' includes the suffix [-re].\n- Catawba citation form for 'two' also includes [-re].\n- Note: Various compounds in Woccon show the root alone (without [-re]), indicating [-re] is a predicative marker added in the citation/isolated form.\n\nUSE: When citing the number 'two' in Woccon, use the form with the predicative suffix [-re]. When forming compounds, the root may appear without this suffix. This distinguishes the citation form from the bound root form.\n\nCAVEATS: This is a shared innovation with Catawba. The text notes that while the citation form has [-re], compounds show the root alone, suggesting [-re] is not part of the core lexical root but a grammatical marker for predicative use in isolation.",
+      "source_page": 180,
+      "source_page_end": null,
+      "source_excerpt": "For example, the citation form of the number two in both languages has incorporated the predicative suffix [-re], although various compounds in Woccon show the root alone.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 19,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "pronunciation_notes": [],
+  "cultural_notes": [],
+  "audit": {
+    "raw_lexicon_count": 0,
+    "kept_lexicon_count": 0,
+    "dropped_missing_fields": [],
+    "dropped_duplicates": [],
+    "dropped_non_dict": 0,
+    "kept_catawba_count": 0
+  }
+}

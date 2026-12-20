@@ -1,0 +1,108 @@
+{
+  "source_path": "Articles/Carter-WocconLanguageNorth-1980",
+  "source_url": "https://drive.google.com/file/d/10Sg53_D1mTjwBt-ZLkL9wb3mgbIShcVUmtfqdlvsjTA/view",
+  "content_language": "woccon",
+  "lexicon_entries": [],
+  "grammar_notes": [
+    {
+      "text": "Claim: Woccon utilizes a modal suffix cognate with Catawba [-we] to mark potential states or possibility. Evidence: The Woccon form 'Wawawa' (snow) is analyzed as containing this suffix, compared to Catawba 'wa?wowe' (it may snow). Structure: Root + [-wa/we] (modal/potential). Use: To express that a state (like snowing) is possible or occurring in a potential sense. Caveats: The text notes that the Woccon word 'Wawawa' apparently contains this suffix, but the exact segmentation is inferred from comparison with Catawba. The Catawba form 'wa?wo' means 'snow', while 'wa?wowe' adds the modal nuance.",
+      "source_page": 173,
+      "source_page_end": 173,
+      "source_excerpt": "(19) W Wawawa snow, C wa?, wa?wo snow, wa?wowe it may snow. The Woccon word apparently contains a suffix cognate to the Catawba [-we], a modal suffix marking potential states.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "CLAIM: Woccon utilizes a modal suffix to form nouns, evidenced by the parallel structure of weather-related terms.\n\nEVIDENCE: The text identifies the Woccon form 'Yawowa' (rain) as paralleling 'Wawawa' (snow). Both forms are explicitly stated to contain a 'modal suffix'.\n\nSTRUCTURE: \n- Stem: Yaw- (rain) / Waw- (snow)\n- Suffix: -wa (modal suffix)\n- Result: Yawowa (rain), Wawawa (snow)\n\nUSE: This pattern suggests that certain nominal categories, particularly natural phenomena like weather, may be formed by adding a modal suffix to a root. Revitalization workers can apply this suffix to other potential roots to generate nominal forms, assuming the root is compatible with this morphological template.\n\nCAVEATS: The text does not provide a comprehensive list of roots that take this suffix, nor does it define the semantic scope of 'modal' in this context beyond these two examples. The Catawba cognates (ye/yeho for wind, etc.) do not show this specific suffixation, marking this as a Woccon-specific morphological feature.",
+      "source_page": 174,
+      "source_page_end": 174,
+      "source_excerpt": "The Woccon form Yawowa rain parallels the form Wawawa snow and again contains the modal suffix.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 6,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Woccon exhibits a specific phonological simplification of the Proto-Siouan [*mn] cluster by dropping the nasal element, resulting in a plain bilabial stop [m]. This distinguishes Woccon from Tutelo, which drops the stop element.\n\nEvidence: The text contrasts the treatment of the [*mn] cluster across Siouan languages. While Catawba retains the cluster (e.g., [namone]), Tutelo simplifies it by losing the first element (the stop), resulting in forms like [nani]. In contrast, Woccon simplifies the cluster by losing the second element (the nasal), resulting in the form 'Nam-mee', phonetically transcribed as [nami].\n\nStructure: \n- Proto-Siouan input: [*mn]\n- Woccon output: [m]\n- Attested Woccon form: Nam-mee [nami]\n- Comparative Tutelo form: [nani] (for the same root)\n\nUse: When analyzing or reconstructing Woccon words from Proto-Siouan roots containing [*mn], apply the rule of nasal deletion to yield [m]. This rule is Woccon-specific within the context of the provided comparison, as it differs from the Tutelo pattern of stop deletion.\n\nCaveats: This rule is derived from a single cited example ('Nam-mee') and comparative data. It applies specifically to the simplification of the [*mn] cluster. The text notes that Woccon behaves like Hidatsa and Crow in this specific loss, distinguishing it from Tutelo, Ofo, Biloxi, and Chiwere dialects.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Woccon and Tutelo have both simplified this cluster, but they have done so in different ways: Tutelo, like Ofo, Biloxi, and the Chiwere dialects, has lost the first element, while Woccon, like Hidatsa and Crow, has lost the second. Thus, Tutelo has [nani], while Woccon has Nam-mee, phonetically [nami].",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 14,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Woccon forms the numeral 'twenty' using a compound structure combining the root for 'ten' and the root for 'two'. Evidence: The attested Woccon form 'Winnop' is analyzed as a compound of [pi ~ wi] (ten) and [nlp] (two). Structure: The pattern suggests a multiplicative or additive compounding strategy for higher numerals, specifically Ten + Two = Twenty. Use: This rule allows for the analysis of 'Winnop' and potentially the reconstruction of other multiples if the stems for ten and other numbers are known. Caveats: The text notes that the Woccon form for ten 'pea' is cognate with Catawba [picano], but the specific stem used in the compound 'Winnop' is reconstructed as [pi ~ wi]. The text contrasts this with 'Soone noponne' (ten) which shows no relationship to this specific compound form, indicating potential variation or distinct roots for 'ten' in different contexts or dialects.",
+      "source_page": 179,
+      "source_page_end": 179,
+      "source_excerpt": "Support for this latter possibility is seen in the Woccon form Winnop twenty, which can now be analyzed as a compound of [pi ~ wi] ten and [nlp] two.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 13,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Woccon forms the numeral 'twelve' using a compound structure combining the root for 'ten' and the root for 'three'. Evidence: The attested Woccon form 'Soone nomme' is identified as 'twelve'. Structure: The text states this form 'clearly contains the root for three, rather than that for two'. This implies a pattern of Ten + Three = Twelve. Use: This supports the hypothesis that Woccon higher numerals are formed by compounding the base ten with the unit digit. Caveats: The text notes that 'Soone noponne' is 'ten', which seems to contain a root cognate with Catawba [nopq] 'one', creating a contrast with the 'twelve' form. The author suggests appealing to errors in Lawson's recording to explain discrepancies, implying the attested forms may have transcription issues.",
+      "source_page": 179,
+      "source_page_end": 179,
+      "source_excerpt": "The Woccon Soone noponne ten shows no relationship to this form, though, and seems to contain a root cognate with Catawba [nopq] one. The form Soone nomme twelve clearly contains the root for three, rather than that for two.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 13,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Woccon forms the number eleven using a compound structure consisting of the root for 'one', a connector/plus morpheme, and the root for 'ten'. Evidence: The attested Woccon form is 'Tonne hauk pea'. Structure: 'Tonne' (one) + 'hauk' (plus/connector) + 'pea' (ten, variant of pi/wi). Use: This construction parallels Siouan patterns where eleven is 'ten plus one' (e.g., Lakhota [wikcemna akhe w,zi]), but utilizes specific Woccon lexical items. Caveats: The author notes that 'hauk' is possibly cognate with Lakhota [akhe] and 'pea' is a variant of the ten root [pi ~ wi]. The form 'Tonne hauk pea' is presented as plausible evidence for this compositional rule.",
+      "source_page": 178,
+      "source_page_end": 178,
+      "source_excerpt": "Lawson recorded two different forms for eleven: Tonne hauk pea, where hauk is possibly cognate with Lakhota [akhe]... The Woccon Tonne hauk pea looks quite plausible as eleven in the light of the fact that the numbers eleven and twelve mean ten plus one and ten plus two, respectively...",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 12,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Woccon possesses two distinct roots for the number 'one', which can be used in different numerical contexts. Evidence: The text identifies 'Tonne' and 'noponne' as two roots for one. 'Tonne' appears in the form for eleven ('Tonne hauk pea'). 'noponne' appears in the form for ten ('Soone noponne'). Structure: The root 'one' is lexically variable. Use: Speakers may select 'Tonne' or 'noponne' depending on the numerical compound or context. Caveats: The author suggests 'noponne' might be cognate with Lakhota [w,zi] (one) or related to the 'ten' root structure, noting 'Soone noponne' as a form for ten. The existence of two roots is a specific feature of the attested Woccon data recorded by Lawson.",
+      "source_page": 178,
+      "source_page_end": 178,
+      "source_excerpt": "Second, Woccon had two roots for one, Tonne and noponne... Lawson's Woccon forms are as follows: Tonne one... Soone noponne ten...",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 12,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Woccon forms the number ten using a compound structure involving a prefix/root 'Soone' and the root 'noponne'. Evidence: The attested Woccon form for ten is 'Soone noponne'. Structure: 'Soone' (possibly 'more than' or a specific ten-marker) + 'noponne' (one/root). Use: This form serves as the base for higher numbers. Caveats: The author notes 'Soone' is possibly cognate with Lakhota [sapa] (more than) and 'noponne' is one of the roots for 'one'. The text suggests 'Soone noponne' is the form for ten, distinct from the root 'pi/wi' which appears in 'pea' (eleven) and 'Winnop' (twenty).",
+      "source_page": 178,
+      "source_page_end": 178,
+      "source_excerpt": "Lawson's Woccon forms are as follows: ... Soone noponne ten... More than: W Soone; L sqpa.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 12,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Woccon exhibits noun incorporation, where a noun root is embedded within a verb complex to form a compound meaning. Evidence: The text cites the form 'tey9thwahastha?' meaning 'belt'. Structure: The analysis identifies '-(h/')w(a)-' as an incorporated noun root within this verb form. Use: This pattern allows for the creation of specific action-noun compounds (e.g., 'belt' as a verb or nominalized action). Caveats: The specific morpheme breakdown of the full form 'tey9thwahastha?' is not fully detailed beyond the identification of the incorporated root '-(h/')w(a)-'. This is a Woccon-specific attestation of a broader Siouan feature.",
+      "source_page": 182,
+      "source_page_end": 182,
+      "source_excerpt": "-(h/')w(a)- incorporated noun root in tey9thwahastha? belt.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 18,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "pronunciation_notes": [],
+  "cultural_notes": [],
+  "audit": {
+    "raw_lexicon_count": 0,
+    "kept_lexicon_count": 0,
+    "dropped_missing_fields": [],
+    "dropped_duplicates": [],
+    "dropped_non_dict": 0,
+    "kept_catawba_count": 0
+  }
+}

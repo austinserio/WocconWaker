@@ -97,7 +97,10 @@ try:
 
         print(f"Control panel UI at /panel/ (SPA fallback, {_panel_dist})")
 except ImportError as _panel_err:
+    import traceback
+
     print(f"Panel API not loaded: {_panel_err}")
+    traceback.print_exc()
 
 # Create a global assistant instance
 assistant = None

@@ -10,6 +10,7 @@ Monorepo admin UI for reviewing extracted lexicon and grammar rules, uploading s
 cp .env.example .env        # set JWT_SECRET, PANEL_ADMIN_PASSWORD, etc.
 alembic upgrade head        # optional; startup also runs create_all + bootstrap
 ./run-panel-dev.sh          # starts backend + Vite; Ctrl+C stops both
+# If port 8000 is busy: PORT=8003 ./run-panel-dev.sh
 # Open http://localhost:5173/panel/login
 ```
 
@@ -126,6 +127,9 @@ All panel routes are under `/api` with `Authorization: Bearer <token>` except lo
 - `GET /api/admin/backfill-citations/status` — last citation backfill run status
 - `GET /api/pending/rules`, `PATCH /api/pending/rules/{id}`, `POST /api/pending/rules`, bulk approve
 - `GET /api/pending/lexicon`, `PATCH /api/pending/lexicon/{id}`, `POST /api/pending/lexicon`, bulk approve
+- `GET /api/pending/catawba`, `GET /api/pending/catawba/stats`, `PATCH /api/pending/catawba/{id}`, `POST /api/pending/catawba/bulk` — Catawba comparative lexicon from `catawba_staging/` (never enters Woccon Commit)
+- `GET /api/pending/comparative-links`, `GET /api/pending/comparative-links/stats`, `PATCH /api/pending/comparative-links/{item_key}` — cognate link review queue from `data/catawba_link_review_queue.json`; Approve/Alias writes the decision and immediately updates `woccon_language/cognate_sets/rudes_carter_seed.json` (stats include `seed_pool_size`)
+- `POST /api/admin/staging/sync` — admin; register/update library cards from `catawba_staging/` and `drive_staging_local/` JSON; import Catawba pending rows
 - `GET /api/rules?category=grammar`, `PATCH /api/rules/{id}`, `PATCH /api/rules/reorder`, `DELETE /api/rules/{id}`
 - `GET /api/lexicon?q=...` — paginated list with `teaching_unit`, `word_class`, `lesson_band` filters
 - `PATCH /api/lexicon/{id}`, `DELETE /api/lexicon/{id}`
@@ -236,6 +240,10 @@ The Google Doc **Documentation of Woccon Words** (`WOCCON_BASE_VOCAB_DRIVE_ID`) 
 - Scripts: `python scripts/import_base_vocab.py`, `python scripts/link_lexicon_to_base.py`
 
 Pronunciations from **English-Woccon** (`WOCCON_PRONUNCIATION_DRIVE_ID`) are merged onto base entries when you sync base vocabulary (exact or fuzzy woccon/english match). The pronunciation doc appears in Library as a pronunciation guide.
+
+**Pre-generated Listen clips (Kokoro):** See **[PRONUNCIATION_AUDIO.md](PRONUNCIATION_AUDIO.md)** for batch generation, speakability rules, CAPS stress, and troubleshooting. Clips live in `data/pronunciation_audio/`; panel shows **Listen** when `pronunciation_audio_url` is set on the base entry.
+
+**Local dev port:** If `./run-panel-dev.sh` warns that port 8000 is in use (often Caddy or another app), run `PORT=8003 ./run-panel-dev.sh` so Vite proxies `/api` to the Woccon backend.
 
 API: `GET /api/lexicon/base`, `GET /api/lexicon/{id}/variants`, `GET /api/pending/lexicon?unmatched_only=true`, `POST /api/pending/lexicon/{id}/link-base`, `POST /api/pending/lexicon/{id}/promote-base`.
 

@@ -14,7 +14,7 @@ The system should be **less like “ChatGPT for Woccon”** and more like:
 
 > **Structured comparative database + reconstruction engine + confidence scoring + explanation layer + community review interface**
 
-Learners and committee members interact with **approved, cited** material; speculative reconstructions stay labeled and quarantined until reviewed.
+Learners and committee members interact with **approved, cited** material; speculative reconstructions stay labeled and quarantined until reviewed. Success is **calibration** (precision within high-confidence bands + growing coverage), not a single blended holdout accuracy — see [RECONSTRUCTION_AGENT_HANDOFF.md](RECONSTRUCTION_AGENT_HANDOFF.md) §1.
 
 ---
 
@@ -104,7 +104,7 @@ flowchart TB
 
 | Phase | Work | DoD |
 |-------|------|-----|
-| **R3-a** | Candidate schema | `reconstruction_candidates` table: proposed_form, gloss, input_cognates[], applied_rules[], confidence, explanation, status |
+| **R3-a** | Candidate schema | `reconstruction_candidates` table: proposed_form, gloss, input_cognates[], applied_rules[], confidence_band, confidence_features, explanation, status |
 | **R3-b** | Rule-based proposer | Apply correspondence registry + suffix rules to generate candidates from cognate sets (deterministic) |
 | **R3-c** | ByT5 / seq2seq | Train on attested Woccon + aligned Catawba; output only routed through validation (R4) |
 | **R3-d** | LLM assist (optional) | Plain-language “explore this candidate” in panel using RAG — clearly labeled speculative |
@@ -139,8 +139,9 @@ flowchart TB
 | **R5-b** | Roles | New role e.g. `committee` (or per-item approval by named approvers); separate from `admin` |
 | **R5-c** | Approval record | Who approved, when, optional meeting reference; immutable history |
 | **R5-d** | Assistant gating | Messenger/lessons use only `official_teaching` (configurable staging mode for workers) |
+| **R5-e** | Band-specific policy | Map confidence bands → publish eligibility (e.g. high + precision bar → classroom disclaimer; medium/low → reference) |
 
-**Exit criteria:** No learner-facing surface shows unapproved reconstructions; committee sign-off is queryable and auditable.
+**Exit criteria:** No learner-facing surface shows unapproved reconstructions; committee sign-off is queryable and auditable; Tier 2 classroom use is gated by confidence band, not a blunt on/off.
 
 ---
 
@@ -150,8 +151,8 @@ flowchart TB
 
 | Phase | Work | DoD |
 |-------|------|-----|
-| **R6-a** | Tier-aware lessons | `lesson_manager` / `grammar_lesson_manager` pull only approved Tier 1 (configurable Tier 2) |
-| **R6-b** | Pronunciation layer | Merge pronunciation guide onto approved entries; Kokoro CPU batch → MP3 clips served at `/api/pronunciation-audio/` |
+| **R6-a** | Tier-aware lessons | `lesson_manager` / `grammar_lesson_manager` pull only approved Tier 1 (+ high-confidence Tier 2 when committee enables) |
+| **R6-b** | Pronunciation layer | **Done (Aug 2026):** Kokoro CPU batch → MP3 in `data/pronunciation_audio/`, served at `/api/pronunciation-audio/`; panel **Listen** button. See [PRONUNCIATION_AUDIO.md](PRONUNCIATION_AUDIO.md). |
 | **R6-c** | Export bundles | Generate phrasebook / printable lesson JSON from approved subset |
 | **R6-d** | Public dictionary | Read-only `/panel` or static site: official lexicon + “reconstruction” section clearly separated |
 | **R6-e** | Tutor guardrails | RAG + validation: assistant cites chunk IDs; refuses to coin new forms without “speculative” label |
@@ -170,8 +171,8 @@ Target hybrid stack (not one general LLM):
 | **Rule engine** | Morphology, suffix order, phonology checks | `WocconT5.generate_form`, morph analyzer | R3-b deterministic proposer; R4 validation API |
 | **ByT5 / byte-level** | G2P-style transforms, alignment, small-data forms | Loaded, not fine-tuned | R1-d eval; R3-c train on approved pairs only |
 | **LLM (Llama/Foundry/Claude)** | Extraction, explanations, conversation | Production for ingest + chat | R4-d explore mode; R6-e cite-only tutor |
-| **Validation gate** | Block wild outputs | Partial (suffix legality, lesson heuristics) | R4 service: every candidate gets pass/fail + reasons |
-| **Explanation layer** | Why this form was suggested | Provenance on commits only | R3 candidate `explanation` + rule IDs used |
+| **Validation gate** | Block wild outputs; **calibrate** trust | Partial (suffix legality, lesson heuristics); legacy blended holdout is diagnostic only | R4: every candidate gets pass/fail + reasons + confidence band; holdout reports precision/coverage **per band** |
+| **Explanation layer** | Why this form was suggested / why this band | Provenance on commits only | R3 candidate `explanation` + rule IDs + confidence features |
 
 ```mermaid
 flowchart LR
@@ -203,10 +204,10 @@ Map vision tiers to implementation fields:
 | Teaching tier | Meaning | Implementation target |
 |---------------|---------|-------------------------|
 | **Tier 1** | Directly attested in Woccon (Lawson + confirmed community) | `grammar_tier=1`, `grammar_lineage=woccon_attested`, `lesson_band=lawson_core` |
-| **Tier 2** | Strongly supported by Catawba + broader Siouan; not attested in Woccon | `grammar_tier=2`, `pattern_origin=inherited_siouan` or `proto_catawban`, `lesson_band=intermediate` |
+| **Tier 2** | Strongly supported by Catawba + broader Siouan; not attested in Woccon | `grammar_tier=2`, `pattern_origin=…`, `confidence_band=high\|medium\|low`, `lesson_band` depends on band + committee policy |
 | **Tier 3** | Reconstruction / speculative | `grammar_tier=3`, `pattern_origin=uncertain`, `lesson_band=reference`, excluded from default drills |
 
-Existing `grammar_lineage` values remain for **scholarly** classification; add `grammar_tier` (1–3) for **pedagogy and publication**.
+Existing `grammar_lineage` values remain for **scholarly** classification; add `grammar_tier` (1–3) for **pedagogy and publication**, plus `confidence_band` for **calibration** (see handoff §1).
 
 ---
 
@@ -272,10 +273,11 @@ Ongoing ops: Azure Postgres, `pull_panel_db_from_postgres.sh`, email invites —
 Record choices when the committee or lead linguist decides:
 
 1. **Orthography authority** — Lawson spelling vs phonetic (Shea/Carter) for “official” forms?  
-2. **Tier 2 in classrooms** — allowed in lessons with disclaimer, or reference-only?  
+2. **Tier 2 in classrooms** — **band-specific:** high-confidence with disclaimer above committee precision bar, or reference-only for all Tier 2?  
 3. **ByT5 vs rules-first** — deterministic proposer as source of truth with ML as ranker?  
 4. **Public vs private** — which dictionary rows are web-public vs panel-only?  
+5. **Confidence scoring formula** — weights on rule status, carrier count, cognate type, disagreement flags?  
 
 ---
 
-*Last updated: 2026-08-01. Revise when R0–R6 phases ship or priorities change. Linguistic method detail lives in RECONSTRUCTION_METHODOLOGY.md.*
+*Last updated: 2026-08-03 (calibration reframe). Revise when R0–R6 phases ship or priorities change. Linguistic method detail lives in RECONSTRUCTION_METHODOLOGY.md; agent onboarding in RECONSTRUCTION_AGENT_HANDOFF.md.*

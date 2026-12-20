@@ -1,0 +1,22 @@
+{
+  "files": [
+    {
+      "file": "Articles_Woccon by Carter.json",
+      "source_path": "Articles/Woccon by Carter",
+      "source_url": "https://drive.google.com/file/d/1SHgTiE2opMYW0amfBBI5Fst1Zdmb7WeMPdWJ49n6YuY/view",
+      "lexicon_count": 0,
+      "grammar_count": 9,
+      "pronunciation_count": 0,
+      "cultural_count": 0
+    },
+    {
+      "file": "Articles_Woccon by Carter.pdf.json",
+      "source_path": "Articles/Woccon by Carter.pdf",
+      "source_url": "https://drive.google.com/file/d/1709qKAVgUD1opM8tIhdAO9LiR6F5CNnC/view",
+      "lexicon_count": 0,
+      "grammar_count": 7,
+      "pronunciation_count": 0,
+      "cultural_count": 0
+    }
+  ]
+}

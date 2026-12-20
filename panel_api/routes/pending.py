@@ -1,13 +1,25 @@
 from typing import List, Optional
 
 from fastapi import APIRouter, HTTPException, Query
+from sqlalchemy import func, or_
 from sqlalchemy.orm import Session
 
-from panel_api.db import CanonicalLexicon, PendingLexicon, PendingRule, SourceDocument
+from panel_api.db import CanonicalLexicon, PendingCatawbaLexicon, PendingLexicon, PendingRule, SourceDocument
 from panel_api.deps import DbSession, RequireWorker
 from panel_api.schemas import (
     BulkStatusRequest,
+    CatawbaGrammarDraftOut,
+    CatawbaGrammarDraftPatch,
+    CatawbaGrammarStatsOut,
+    ComparativeLinkDecisionPatch,
+    ComparativeLinkOut,
+    ComparativeLinkStatsOut,
     LinkBaseRequest,
+    PendingCatawbaListResponse,
+    PendingCatawbaOut,
+    PendingCatawbaPatch,
+    PendingCatawbaStatsOut,
+    PendingCatawbaSourceOut,
     PendingLexiconCreate,
     PendingLexiconOut,
     PendingLexiconPatch,
@@ -21,16 +33,42 @@ from panel_api.services.vocab_match import apply_base_link_to_pending
 from panel_api.lexicon_taxonomy import LESSON_BAND_IDS, TEACHING_UNIT_IDS, WORD_CLASS_IDS
 from panel_api.services.lexicon_classifier import apply_lexicon_classification
 from panel_api.services.rule_classifier import apply_classification_to_rule
-from panel_api.services.serializers import pending_lexicon_out, pending_rule_out
+from panel_api.services.serializers import pending_catawba_out, pending_lexicon_out, pending_rule_out
+from panel_api.services import comparative_links
+from panel_api.services import catawba_grammar as catawba_grammar_svc
+from panel_api.services.staging_sync import counts_from_staging_file, load_link_review_stats
 from panel_api.taxonomy import CONSTRUCTION_IDS, DOMAIN_IDS, POS_IDS
 
 router = APIRouter(prefix="/pending", tags=["pending"])
+
+
+def _require_woccon_source(db: Session, source_document_id: Optional[str], *, for_rules: bool) -> None:
+    """Source-material gate: block manual pending rows tied to Catawba/context documents."""
+    if not source_document_id:
+        return
+    doc = db.get(SourceDocument, source_document_id)
+    if not doc:
+        return
+    from content_language import allows_woccon_lexicon, allows_woccon_rules
+
+    allowed = allows_woccon_rules(doc.content_language) if for_rules else allows_woccon_lexicon(doc.content_language)
+    if not allowed:
+        detail = (
+            "Catawba/context sources cannot create Woccon pending rules"
+            if for_rules
+            else "Catawba/context sources cannot create Woccon pending lexicon entries"
+        )
+        raise HTTPException(status_code=400, detail=detail)
+
 
 _LEXICON_CONTENT_FIELDS = frozenset(
     {"woccon", "english", "pos", "pronunciation", "source_page", "source_page_end", "source_excerpt"}
 )
 _RULE_CONTENT_FIELDS = frozenset(
     {"content", "category", "source_page", "source_page_end", "source_excerpt"}
+)
+_CATAWBA_CONTENT_FIELDS = frozenset(
+    {"catawba", "english", "pos", "woccon_cited", "source_page", "source_page_end", "source_excerpt"}
 )
 
 
@@ -93,6 +131,7 @@ def create_pending_lexicon(body: PendingLexiconCreate, db: DbSession, user: Requ
     _validate_lexicon_taxonomy(data)
     if data.get("source_document_id") and not db.get(SourceDocument, data["source_document_id"]):
         raise HTTPException(status_code=400, detail="Invalid source_document_id")
+    _require_woccon_source(db, data.get("source_document_id"), for_rules=False)
 
     row = PendingLexicon(
         woccon=data["woccon"],
@@ -265,6 +304,7 @@ def create_pending_rule(body: PendingRuleCreate, db: DbSession, user: RequireWor
     _validate_rule_taxonomy(data)
     if data.get("source_document_id") and not db.get(SourceDocument, data["source_document_id"]):
         raise HTTPException(status_code=400, detail="Invalid source_document_id")
+    _require_woccon_source(db, data.get("source_document_id"), for_rules=True)
 
     row = PendingRule(
         category=data["category"],
@@ -337,3 +377,226 @@ def bulk_rules(body: BulkStatusRequest, db: DbSession, user: RequireWorker):
         updated += 1
     db.commit()
     return {"updated": updated}
+
+
+@router.get("/catawba", response_model=List[PendingCatawbaOut])
+def list_pending_catawba(
+    db: DbSession,
+    user: RequireWorker,
+    status: Optional[str] = Query(None),
+    document_id: Optional[str] = Query(None),
+):
+    q = db.query(PendingCatawbaLexicon)
+    if status:
+        if status == "pending":
+            q = q.filter(PendingCatawbaLexicon.status.in_(["pending", "modified"]))
+        else:
+            q = q.filter(PendingCatawbaLexicon.status == status)
+    if document_id:
+        q = q.filter(PendingCatawbaLexicon.source_document_id == document_id)
+    return [pending_catawba_out(db, r) for r in q.order_by(PendingCatawbaLexicon.created_at.desc()).all()]
+
+
+@router.get("/catawba/dictionary", response_model=PendingCatawbaListResponse)
+def list_catawba_dictionary(
+    db: DbSession,
+    status: str = Query("approved"),
+    document_id: Optional[str] = Query(None),
+    q: Optional[str] = Query(None),
+    page: int = Query(1, ge=1),
+    page_size: int = Query(100, ge=1, le=500),
+    sort: str = Query("catawba"),
+):
+    """Paginated browse of Catawba lexicon for the Dictionary page (approved by default)."""
+    query = db.query(PendingCatawbaLexicon)
+    if status == "pending":
+        query = query.filter(PendingCatawbaLexicon.status.in_(["pending", "modified"]))
+    else:
+        query = query.filter(PendingCatawbaLexicon.status == status)
+    if document_id:
+        query = query.filter(PendingCatawbaLexicon.source_document_id == document_id)
+    if q and q.strip():
+        needle = f"%{q.strip()}%"
+        query = query.filter(
+            or_(
+                PendingCatawbaLexicon.catawba.ilike(needle),
+                PendingCatawbaLexicon.english.ilike(needle),
+                PendingCatawbaLexicon.woccon_cited.ilike(needle),
+            )
+        )
+    total = query.with_entities(func.count(PendingCatawbaLexicon.id)).scalar() or 0
+    order_col = (
+        PendingCatawbaLexicon.english
+        if sort == "english"
+        else PendingCatawbaLexicon.catawba
+    )
+    rows = (
+        query.order_by(order_col.asc())
+        .offset((page - 1) * page_size)
+        .limit(page_size)
+        .all()
+    )
+    return PendingCatawbaListResponse(
+        items=[pending_catawba_out(db, r) for r in rows],
+        total=total,
+        page=page,
+        page_size=page_size,
+    )
+
+
+@router.get("/catawba/stats", response_model=PendingCatawbaStatsOut)
+def pending_catawba_stats(db: DbSession):
+    docs = (
+        db.query(SourceDocument)
+        .filter(SourceDocument.content_language == "catawba")
+        .order_by(SourceDocument.title)
+        .all()
+    )
+    sources: List[PendingCatawbaSourceOut] = []
+    total_pending = total_approved = total_rejected = 0
+    for doc in docs:
+        pending = (
+            db.query(PendingCatawbaLexicon)
+            .filter(
+                PendingCatawbaLexicon.source_document_id == doc.id,
+                PendingCatawbaLexicon.status.in_(["pending", "modified"]),
+            )
+            .count()
+        )
+        approved = (
+            db.query(PendingCatawbaLexicon)
+            .filter(PendingCatawbaLexicon.source_document_id == doc.id, PendingCatawbaLexicon.status == "approved")
+            .count()
+        )
+        rejected = (
+            db.query(PendingCatawbaLexicon)
+            .filter(PendingCatawbaLexicon.source_document_id == doc.id, PendingCatawbaLexicon.status == "rejected")
+            .count()
+        )
+        staging_counts = counts_from_staging_file(doc.staging_path) or {}
+        total_pending += pending
+        total_approved += approved
+        total_rejected += rejected
+        sources.append(
+            PendingCatawbaSourceOut(
+                document_id=doc.id,
+                title=doc.title,
+                staging_path=doc.staging_path,
+                short_title=doc.short_title,
+                year=doc.year,
+                pending_count=pending,
+                approved_count=approved,
+                rejected_count=rejected,
+                staging_vocabulary=staging_counts.get("vocabulary", 0),
+            )
+        )
+    return PendingCatawbaStatsOut(
+        total_pending=total_pending,
+        total_approved=total_approved,
+        total_rejected=total_rejected,
+        sources=sources,
+        link_review=load_link_review_stats(),
+    )
+
+
+@router.patch("/catawba/{row_id}", response_model=PendingCatawbaOut)
+def patch_pending_catawba(row_id: str, body: PendingCatawbaPatch, db: DbSession, user: RequireWorker):
+    row = db.get(PendingCatawbaLexicon, row_id)
+    if not row:
+        raise HTTPException(status_code=404, detail="Not found")
+    data = body.model_dump(exclude_unset=True)
+    for k, v in data.items():
+        setattr(row, k, v)
+    _maybe_mark_modified(row, data, _CATAWBA_CONTENT_FIELDS)
+    if any(k in data for k in ("source_page", "source_page_end", "source_excerpt")):
+        row.provenance_status = "manual"
+    db.commit()
+    db.refresh(row)
+    return pending_catawba_out(db, row)
+
+
+@router.post("/catawba/bulk")
+def bulk_catawba(body: BulkStatusRequest, db: DbSession, user: RequireWorker):
+    if body.all_pending:
+        q = db.query(PendingCatawbaLexicon).filter(
+            PendingCatawbaLexicon.status.in_(["pending", "modified"])
+        )
+        if body.document_id:
+            q = q.filter(PendingCatawbaLexicon.source_document_id == body.document_id)
+        rows = q.all()
+    elif body.ids:
+        rows = db.query(PendingCatawbaLexicon).filter(PendingCatawbaLexicon.id.in_(body.ids)).all()
+    else:
+        raise HTTPException(status_code=400, detail="Provide ids or set all_pending=true")
+    updated = 0
+    for row in rows:
+        row.status = body.status
+        updated += 1
+    db.commit()
+    return {"updated": updated}
+
+
+@router.get("/comparative-links", response_model=List[ComparativeLinkOut])
+def list_comparative_links(
+    user: RequireWorker,
+    type: Optional[str] = Query(None, alias="type"),
+    status: Optional[str] = Query(None),
+):
+    items = comparative_links.load_queue_items()
+    if type:
+        items = [i for i in items if i["item_type"] == type]
+    if status == "open":
+        items = [i for i in items if i["status"] == "open"]
+    elif status == "resolved":
+        items = [i for i in items if i["status"] == "resolved"]
+    return items
+
+
+@router.get("/comparative-links/stats", response_model=ComparativeLinkStatsOut)
+def comparative_links_stats(user: RequireWorker):
+    return comparative_links.load_stats()
+
+
+@router.patch("/comparative-links/{item_key}", response_model=ComparativeLinkOut)
+def patch_comparative_link(item_key: str, body: ComparativeLinkDecisionPatch, user: RequireWorker):
+    try:
+        result = comparative_links.save_decision(
+            item_key,
+            body.decision,
+            reviewer_note=body.reviewer_note,
+            same_word_confirmed=bool(body.same_word_confirmed),
+        )
+    except KeyError:
+        raise HTTPException(status_code=404, detail="Not found")
+    except ValueError as e:
+        raise HTTPException(status_code=400, detail=str(e))
+    return result
+
+
+@router.get("/catawba-grammar", response_model=List[CatawbaGrammarDraftOut])
+def list_catawba_grammar_drafts(
+    user: RequireWorker,
+    status: Optional[str] = Query("pending"),
+):
+    """Comparative linguistics drafts — never Woccon Commit."""
+    return catawba_grammar_svc.list_drafts(status=status or "pending")
+
+
+@router.get("/catawba-grammar/stats", response_model=CatawbaGrammarStatsOut)
+def catawba_grammar_stats(user: RequireWorker):
+    return catawba_grammar_svc.grammar_stats()
+
+
+@router.patch("/catawba-grammar/{draft_id}", response_model=CatawbaGrammarDraftOut)
+def patch_catawba_grammar_draft(draft_id: str, body: CatawbaGrammarDraftPatch, user: RequireWorker):
+    try:
+        return catawba_grammar_svc.decide_draft(
+            draft_id,
+            body.decision,
+            reviewer_note=body.reviewer_note,
+            payload=body.payload,
+        )
+    except KeyError:
+        raise HTTPException(status_code=404, detail="Not found")
+    except ValueError as e:
+        raise HTTPException(status_code=400, detail=str(e))

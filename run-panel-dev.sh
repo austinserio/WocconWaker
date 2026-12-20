@@ -9,8 +9,13 @@
 set -e
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$ROOT"
+_CLI_PORT="${PORT:-}"
 # shellcheck disable=SC1091
 source "$ROOT/scripts/load_repo_env.sh" "$ROOT"
+if [[ -n "$_CLI_PORT" ]]; then
+  export PORT="$_CLI_PORT"
+fi
+unset _CLI_PORT
 
 BACKEND_PID=""
 VITE_PID=""
@@ -37,7 +42,7 @@ stop_woccon_dev_on_port() {
 
 stop_all_woccon_dev() {
   stop_woccon_dev_on_port 5173
-  stop_woccon_dev_on_port 8000
+  stop_woccon_dev_on_port "${PORT:-8000}"
   sleep 0.5
 }
 
@@ -83,9 +88,9 @@ export PORT="${PORT:-8000}"
 
 stop_all_woccon_dev
 
-if lsof -tiTCP:8000 -sTCP:LISTEN >/dev/null 2>&1; then
-  echo "Warning: port 8000 is still in use by another process (not WocconWaker)."
-  echo "         Stop it first or set PORT to a free port, e.g. PORT=8002 ./run-panel-dev.sh"
+if lsof -tiTCP:"${PORT}" -sTCP:LISTEN >/dev/null 2>&1; then
+  echo "Warning: port ${PORT} is still in use by another process (not WocconWaker)."
+  echo "         Stop it first or set PORT to a free port, e.g. PORT=8003 ./run-panel-dev.sh"
   exit 1
 fi
 
@@ -105,6 +110,7 @@ for _ in $(seq 1 30); do
 done
 
 echo "Starting panel frontend on http://localhost:5173/panel/login ..."
+export WOCCON_BACKEND_PORT="${PORT}"
 (cd panel && npm run dev) &
 VITE_PID=$!
 

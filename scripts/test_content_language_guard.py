@@ -88,7 +88,92 @@ def test_extraction_drops_woccon_from_catawba_source() -> None:
     check("catawba entries kept", len(out.get("catawba_entries") or []) == 1)
     check("dropped rows are audited",
           int((out.get("audit") or {}).get("dropped_non_woccon_source") or 0) == 1)
-    check("grammar notes still collected", len(out.get("grammar_notes") or []) == 1)
+    check("grammar notes kept in catawba extraction output (staging only)",
+          len(out.get("grammar_notes") or []) == 1)
+
+
+def test_ingest_blocks_catawba_pending_rules() -> None:
+    """Panel ingest must not insert PendingRule rows for Catawba documents."""
+    print("\npanel ingest guard (catawba grammar_notes → no PendingRule)")
+    import drive_extract
+    from panel_api.db import PendingRule, SourceDocument, get_engine, get_session_factory, init_db
+    from panel_api.services.ingest import process_document
+
+    rogue = {
+        "lexicon_entries": [{"woccon": "kus", "english": "corn"}],
+        "catawba_entries": [{"catawba": "kus", "english": "maize"}],
+        "grammar_notes": [{"text": "Catawba marks plurals with a suffix."}],
+        "pronunciation_notes": [{"text": "Stress is penultimate."}],
+        "cultural_notes": [],
+        "source_url": None,
+    }
+    original = drive_extract.extract_one_file
+    drive_extract.extract_one_file = lambda *a, **k: dict(rogue)
+
+    with tempfile.TemporaryDirectory() as tmp:
+        db_path = os.path.join(tmp, "guard_test.db")
+        os.environ["DATABASE_URL"] = f"sqlite:///{db_path}"
+        # Reset cached engine/session so the temp DB is used.
+        import panel_api.db as db_mod
+
+        db_mod._engine = None
+        db_mod._SessionLocal = None
+        init_db()
+        session = get_session_factory()()
+        try:
+            doc = SourceDocument(
+                title="Speck Catawba Texts",
+                source_type="catawba_staging",
+                content_language=cl.CATAWBA,
+                status="processing",
+            )
+            session.add(doc)
+            session.commit()
+            session.refresh(doc)
+
+            result = process_document(session, doc, "Catawba source text for extraction.")
+            rules = (
+                session.query(PendingRule)
+                .filter(PendingRule.source_document_id == doc.id)
+                .all()
+            )
+            check("process_document succeeds for catawba doc", result.get("status") == "ready")
+            check("no PendingRule rows from catawba document", len(rules) == 0, f"got {len(rules)}")
+            check("rules count in response is zero", result.get("counts", {}).get("rules") == 0)
+        finally:
+            drive_extract.extract_one_file = original
+            session.close()
+            db_mod._engine = None
+            db_mod._SessionLocal = None
+            get_engine().dispose()
+
+
+def test_merge_refuses_catawba_grammar_notes() -> None:
+    """Catawba staging files with grammar_notes must not reach community notes merge."""
+    print("\nmerge guard (catawba grammar_notes)")
+    from merge_staging import build_community_notes
+
+    with tempfile.TemporaryDirectory() as tmp:
+        def write(name, payload):
+            Path(tmp, name).write_text(json.dumps(payload), encoding="utf-8")
+
+        write("woccon.json", {
+            "source_path": "Articles/Rudes.pdf",
+            "content_language": "woccon",
+            "lexicon_entries": [{"woccon": "yau", "english": "fire"}],
+            "grammar_notes": [{"text": "Woccon verb prefixes mark person."}],
+        })
+        write("catawba.json", {
+            "source_path": "Catawba Language/Speck.pdf",
+            "content_language": "catawba",
+            "lexicon_entries": [{"woccon": "kus", "english": "corn"}],
+            "grammar_notes": [{"text": "Catawba plural suffix -re."}],
+        })
+        loaded = load_staging_files(tmp)
+        notes = build_community_notes(loaded)
+        grammar_texts = [n.get("text") for n in notes.get("grammar_notes") or []]
+        check("only Woccon grammar notes merged", grammar_texts == ["Woccon verb prefixes mark person."],
+              f"got {grammar_texts}")
 
 
 def test_staging_separation() -> None:
@@ -129,8 +214,10 @@ def main() -> int:
     test_classification()
     test_prompt()
     test_extraction_drops_woccon_from_catawba_source()
+    test_ingest_blocks_catawba_pending_rules()
     test_staging_separation()
     test_merge_refuses_non_woccon()
+    test_merge_refuses_catawba_grammar_notes()
     print(f"\n{'ALL CHECKS PASSED' if not failures else str(len(failures)) + ' FAILURE(S): ' + ', '.join(failures)}")
     return 1 if failures else 0
 

@@ -129,6 +129,9 @@ class SourceDocumentOut(BaseModel):
     extraction_focus: Optional[str] = "general"
     grammar_lineage: Optional[str] = None
     content_language: Optional[str] = "woccon"
+    staging_path: Optional[str] = None
+    has_pdf: bool = False
+    has_staging: bool = False
     work_group_key: Optional[str] = None
     work_group_label: Optional[str] = None
     merged_sources: Optional[List["MergedSourceOut"]] = None
@@ -358,8 +361,191 @@ class PendingRulePatch(BaseModel):
 
 
 class BulkStatusRequest(BaseModel):
-    ids: List[str]
+    ids: List[str] = []
     status: str
+    all_pending: bool = False
+    document_id: Optional[str] = None
+
+
+class PendingCatawbaOut(BaseModel):
+    id: str
+    source_document_id: Optional[str] = None
+    catawba: str
+    english: str
+    pos: str
+    woccon_cited: Optional[str] = None
+    source_url: Optional[str] = None
+    status: str
+    reviewer_notes: Optional[str] = None
+    source_page: Optional[int] = None
+    source_page_end: Optional[int] = None
+    source_excerpt: Optional[str] = None
+    provenance_status: Optional[str] = None
+    citation: Optional[CitationOut] = None
+    created_at: datetime
+
+    class Config:
+        from_attributes = True
+
+
+class PendingCatawbaPatch(BaseModel):
+    catawba: Optional[str] = None
+    english: Optional[str] = None
+    pos: Optional[str] = None
+    woccon_cited: Optional[str] = None
+    status: Optional[str] = None
+    reviewer_notes: Optional[str] = None
+    source_page: Optional[int] = None
+    source_page_end: Optional[int] = None
+    source_excerpt: Optional[str] = None
+    provenance_status: Optional[str] = None
+
+
+class PendingCatawbaSourceOut(BaseModel):
+    document_id: str
+    title: str
+    staging_path: Optional[str] = None
+    short_title: Optional[str] = None
+    year: Optional[str] = None
+    pending_count: int = 0
+    approved_count: int = 0
+    rejected_count: int = 0
+    staging_vocabulary: int = 0
+
+
+class PendingCatawbaStatsOut(BaseModel):
+    total_pending: int
+    total_approved: int
+    total_rejected: int
+    sources: List[PendingCatawbaSourceOut]
+    link_review: Optional[dict] = None
+
+
+class PendingCatawbaListResponse(BaseModel):
+    items: List[PendingCatawbaOut]
+    total: int
+    page: int
+    page_size: int
+
+
+class SameWordPrefixWarningOut(BaseModel):
+    detected: bool = True
+    form_a_prefix: Optional[str] = None
+    form_b_prefix: Optional[str] = None
+    form_a_label: Optional[str] = None
+    form_b_label: Optional[str] = None
+    stem_similarity: Optional[float] = None
+    message: Optional[str] = None
+
+
+class SameWordPosWarningOut(BaseModel):
+    detected: bool = True
+    woccon_pos: Optional[str] = None
+    staging_pos: Optional[str] = None
+    message: Optional[str] = None
+
+
+class SameWordCheckOut(BaseModel):
+    form_similarity: float
+    comparison: Optional[str] = None
+    woccon_staging_similarity: Optional[float] = None
+    rudes_staging_similarity: Optional[float] = None
+    prefix_warning: Optional[SameWordPrefixWarningOut] = None
+    pos_warning: Optional[SameWordPosWarningOut] = None
+    woccon_pos: Optional[str] = None
+    staging_pos: Optional[str] = None
+    gloss_only_risk: bool = False
+    source_gloss: Optional[str] = None
+    source_excerpt: Optional[str] = None
+    review_prompt: str
+    same_word_confidence: str
+
+
+class ComparativeLinkOut(BaseModel):
+    item_key: str
+    item_type: str
+    gloss: str
+    woccon: Optional[str] = None
+    lawson_form: Optional[str] = None
+    woccon_reconstituted: Optional[str] = None
+    rudes_catawba: Optional[str] = None
+    staging_catawba: Optional[str] = None
+    woccon_pos: Optional[str] = None
+    catawba_pos: Optional[str] = None
+    pos_clash: Optional[bool] = None
+    recommended_action: Optional[str] = None
+    source: Optional[str] = None
+    source_path: Optional[str] = None
+    seed_id: Optional[str] = None
+    match_kind: Optional[str] = None
+    form_similarity: Optional[float] = None
+    confidence: Optional[str] = None
+    action: Optional[str] = None
+    rudes_appendix: Optional[int] = None
+    evidence_tier: Optional[str] = None
+    priority: Optional[int] = None
+    decision: Optional[str] = None
+    reviewer_note: Optional[str] = None
+    decided_at: Optional[str] = None
+    status: str
+    same_word_check: Optional[SameWordCheckOut] = None
+    seed_apply: Optional[dict] = None
+    seed_pool_size: Optional[int] = None
+
+
+class ComparativeLinkStatsOut(BaseModel):
+    total: int
+    open: int
+    resolved: int
+    generated_at: Optional[str] = None
+    instructions: Optional[str] = None
+    queue_path: Optional[str] = None
+    by_type: dict
+    same_word: Optional[dict] = None
+    seed_pool_size: Optional[int] = None
+    panel_decisions_applied_at: Optional[str] = None
+
+
+class ComparativeLinkDecisionPatch(BaseModel):
+    decision: str
+    reviewer_note: Optional[str] = None
+    same_word_confirmed: Optional[bool] = None
+
+
+class CatawbaGrammarDraftOut(BaseModel):
+    id: str
+    draft_type: str
+    status: str
+    confidence: Optional[str] = None
+    source_path: Optional[str] = None
+    source_excerpt: Optional[str] = None
+    payload: dict = Field(default_factory=dict)
+    reviewer_note: Optional[str] = None
+    created_at: Optional[str] = None
+    decided_at: Optional[str] = None
+
+
+class CatawbaGrammarDraftPatch(BaseModel):
+    decision: str  # approved | rejected
+    reviewer_note: Optional[str] = None
+    payload: Optional[dict] = None
+
+
+class CatawbaGrammarStatsOut(BaseModel):
+    pending: int
+    approved_morphemes: int
+    approved_compounds: int
+    approved_senses: int
+
+
+class StagingSyncResponse(BaseModel):
+    documents_registered: int
+    documents_updated: int
+    catawba_pending_imported: int
+    catawba_sources: int
+    woccon_sources: int
+    context_sources: int
+    errors: List[str] = Field(default_factory=list)
 
 
 class CanonicalRuleOut(BaseModel):

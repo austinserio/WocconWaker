@@ -1,0 +1,387 @@
+{
+  "source_path": "Articles/New Life for a Lost Language.pdf",
+  "source_url": "https://drive.google.com/file/d/1FWw-_t_04oF4yIXibefcxDtG-zo8WkKv/view",
+  "content_language": "woccon",
+  "lexicon_entries": [
+    {
+      "woccon": "ka rukk",
+      "english": "my house",
+      "pos": "noun_phrase",
+      "pronunciation": null,
+      "source_page": null,
+      "source_excerpt": "ka rukk 'my house'",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "ka wattin",
+      "english": "I go/1 am going",
+      "pos": "verb_phrase",
+      "pronunciation": null,
+      "source_page": null,
+      "source_excerpt": "ka wattin 'I go/1 am going'",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Ka wattin rukk.",
+      "english": "I'm going home.",
+      "pos": "sentence",
+      "pronunciation": null,
+      "source_page": null,
+      "source_excerpt": "Ka wattin rukk. 'I'm going home.'",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "ana",
+      "english": "mother",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 431,
+      "source_excerpt": "ana 'mother'",
+      "source_chunk_index": 4,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "apa",
+      "english": "father",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 431,
+      "source_excerpt": "apa 'father'",
+      "source_chunk_index": 4,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "iswin",
+      "english": "son",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 431,
+      "source_excerpt": "iswin 'son'",
+      "source_chunk_index": 4,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "tarakta",
+      "english": "sky",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 431,
+      "source_excerpt": "tarakta 'sky'",
+      "source_chunk_index": 4,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "ummun",
+      "english": "hummingbird",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 431,
+      "source_excerpt": "ummun 'hummingbird'",
+      "source_chunk_index": 4,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "ieiexem",
+      "english": "pelican",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 431,
+      "source_excerpt": "ieiexem 'pelican'",
+      "source_chunk_index": 4,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "siirx",
+      "english": "golden eagle",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 431,
+      "source_excerpt": "siirx 'golden eagle'",
+      "source_chunk_index": 4,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "kallen",
+      "english": "ocean",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 431,
+      "source_excerpt": "kallen 'ocean'",
+      "source_chunk_index": 4,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "rechum",
+      "english": "rabbit-skin cape",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 432,
+      "source_excerpt": "rechum 'rabbit-skin cape'",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "ilup",
+      "english": "a handkerchief made of fine grass, longer than broad, and worn in the hot sun",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 432,
+      "source_excerpt": "ilup 'a handkerchief made of fine grass, longer than broad, and worn in the hot sun'",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "lupak",
+      "english": "white face paint",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 432,
+      "source_excerpt": "lupak 'white face paint'",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "hotoi",
+      "english": "tobacco bag",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 432,
+      "source_excerpt": "hotoi 'tobacco bag'",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "mahsh",
+      "english": "nettle thread",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 432,
+      "source_excerpt": "mahsh 'nettle thread'",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "oxhanun",
+      "english": "seed paddle for gathering oats",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 432,
+      "source_excerpt": "oxhanun 'seed paddle for gathering oats'",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "teperin",
+      "english": "small mush or soup-bowl basket",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 432,
+      "source_excerpt": "teperin 'small mush or soup-bowl basket'",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "soyosos",
+      "english": "huckleberries",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 432,
+      "source_excerpt": "soyosos [huckleberries]",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Ann-root kakk siiy",
+      "english": "Where's the whiskey?",
+      "pos": "phrase",
+      "pronunciation": null,
+      "source_page": 432,
+      "source_excerpt": "'Ann-root kakk siiy?' (Where's the whiskey?)",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Kuuwe rottey",
+      "english": "There isn't any",
+      "pos": "phrase",
+      "pronunciation": null,
+      "source_page": null,
+      "source_excerpt": "Amado Mendez answered, \"Kuuwe rottey.\" (There isn't any.)",
+      "source_chunk_index": 8,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "kakk sii y",
+      "english": "bitter water",
+      "pos": "noun phrase",
+      "pronunciation": null,
+      "source_page": null,
+      "source_excerpt": "I wondered what kakk sii y meant. Siiy means water, but I did not know what kakk meant. Then I learned that kakk means \"bitter.\"",
+      "source_chunk_index": 8,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "kakk",
+      "english": "bitter",
+      "pos": "adjective",
+      "pronunciation": null,
+      "source_page": null,
+      "source_excerpt": "Then I learned that kakk means \"bitter.\"",
+      "source_chunk_index": 8,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "siiy",
+      "english": "water",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": null,
+      "source_excerpt": "Siiy means water",
+      "source_chunk_index": 8,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Uttitha",
+      "english": "that is all",
+      "pos": "phrase",
+      "pronunciation": null,
+      "source_page": null,
+      "source_excerpt": "Uttitha 'that is all.'",
+      "source_chunk_index": 8,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    }
+  ],
+  "grammar_notes": [
+    {
+      "text": "In Woccon, pronominal elements exist only in composition, meaning they are affixed to other words rather than standing alone as independent pronouns. These affixes are used to conjugate verbs subjectively (indicating the subject) and often objectively (indicating the object). Additionally, noun possession is expressed by affixing pronominal elements to the noun. The pronominal affixes used for nouns may or may not be identical to those used with verbs. These affixes are described as one of the chief means by which the language has structure.",
+      "source_page": 431,
+      "source_page_end": 431,
+      "source_excerpt": "It is known that in many American languages the pronominal elements exist only in composition. The verb is conjugated subjectively and often objectively by the affixion of these elements. In the noun possession is expressed by the affixion of pronominal elements which may or may not be identical with those used with the verb. These pronominal affixes are one of the chief means by which the language has structure.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 4,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon utilizes descriptive compound nouns to coin new terms for modern concepts not present in the ancestral vocabulary. The example 'kakk siiy' (bitter water) is used for 'whiskey'. This demonstrates a compositional strategy where an adjective ('kakk', bitter) modifies a noun ('siiy', water) to create a specific lexical item. This pattern can be applied to create other descriptive terms by combining attested adjectives and nouns.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "They needed to create a word for something that was not in their vocabulary, and so they called whiskey \"bitter water.\" We will obviously need to create many words for this modern world, and kakk siiy serves as a great example.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 8,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "pronunciation_notes": [
+    {
+      "text": "In Rumsien words, the accent is more often than not on the first syllable. This pattern provides a basis for making informed decisions on accentuation when it is not explicitly provided in the source material.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "And over time, I have come to realize that more often than not, the accent in Rumsien words is on the first syllable. Seeing this pattern has given me a basis for making my own informed decisions in c",
+      "grammar_lineage": "other_comparative",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Pronunciation and orthography in Woccon sources can be confusing because different linguists or collectors used different orthographies to transliterate what they heard. Some collectors were trained linguists, while others were not. It was also not always clear where to place the accent in the words.",
+      "source_page": 431,
+      "source_page_end": 431,
+      "source_excerpt": "It was sometimes confusing because different linguists or collectors of these vocabularies had used different orthographies to transliterate what they had heard. Some were trained linguists, others we",
+      "source_chunk_index": 4,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "cultural_notes": [
+    {
+      "text": "The Rumsien Ohlone people experienced severe disruption due to the Spanish mission system, leading to displacement, disease, and social subjugation. This resulted in alcoholism, poverty, and a loss of pride, causing traditions to go underground and the language to be nearly lost. The community was declared extinct by anthropologists despite surviving.",
+      "source_page": 1331,
+      "source_page_end": null,
+      "source_excerpt": "The mission system was short-lived, but its effects lived on... native peoples began to scatter and intermarry... Alcoholism and poverty were rampant... anthropologists declared us extinct.",
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The text emphasizes that language, stories, baskets, and songs connect the Ohlone people to their past, ancestors, and land. It highlights the cultural power of language to defy stereotypes and bring pride and dignity. The author notes that learning the language allows them to appreciate its beauty and complexity, countering the stereotype that Indigenous people only 'talked with grunts.' The text also mentions the challenge of creating new words for modern concepts that did not exist in ancestors' time, citing a story from Isa bel Meadows about facing this difficulty.",
+      "source_page": 432,
+      "source_page_end": null,
+      "source_excerpt": "Our language, stories, baskets, and songs connect us to our past... People used to say that Indian people did not have language, they just talked with grunts... I wonder how we will create words for t",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The language is referred to as 'Carmelefio' in the context of Amado Mendez speaking it. The phrase 'Ia gente de antes' (the people of the past) is used to describe the ancestors who spoke the language together, highlighting the cultural memory of the language's use within the community before external interference.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Amado could talk some Carmelefio. Isabel Meadows said: What pretty talking \"Ia gente de antes\" [the people of the past) had, when they were all together speaking the language.",
+      "source_chunk_index": 8,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "audit": {
+    "raw_lexicon_count": 25,
+    "kept_lexicon_count": 25,
+    "dropped_missing_fields": [],
+    "dropped_duplicates": [],
+    "dropped_non_dict": 0,
+    "kept_catawba_count": 0
+  }
+}

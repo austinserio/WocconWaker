@@ -1,6 +1,7 @@
 """Tiered holdout scoring and rule-generality audit."""
 from __future__ import annotations
 
+import re
 from collections import Counter, defaultdict
 from typing import Any, Dict, List, Optional, Tuple
 
@@ -9,7 +10,10 @@ from woccon_reconstruction.orthography import (
     normalize_for_scoring,
     normalize_strict,
     normalized_similarity,
+    strip_parenthetical_for_scoring,
 )
+from woccon_reconstruction.english_woccon import norm_pronunciation
+from woccon_reconstruction.lawson_speller import format_for_display
 
 SMALL_SAMPLE_THRESHOLD = 15
 
@@ -131,37 +135,70 @@ def aggregate_metrics(
     bucket: Optional[str] = None,
     *,
     headline: bool = False,
+    tier_field: str = "tier",
 ) -> Dict[str, Any]:
     rows = results if bucket is None else [r for r in results if r.get("projectability") == bucket]
+    if tier_field != "tier":
+        rows = [r for r in rows if r.get(tier_field)]
     if not rows:
         return {"count": 0}
 
-    exact = sum(1 for r in rows if (r.get("tier") or {}).get("exact_normalized"))
-    strict = sum(1 for r in rows if (r.get("tier") or {}).get("exact_strict"))
-    partial = sum(1 for r in rows if (r.get("tier") or {}).get("label") == "partial")
-    miss = sum(1 for r in rows if (r.get("tier") or {}).get("label") == "miss")
-    top3 = sum(1 for r in rows if (r.get("tier") or {}).get("top3_hit"))
-    sims = [(r.get("tier") or {}).get("similarity", 0) for r in rows]
+    exact = sum(1 for r in rows if (r.get(tier_field) or {}).get("exact_normalized"))
+    strict = sum(1 for r in rows if (r.get(tier_field) or {}).get("exact_strict"))
+    partial = sum(1 for r in rows if (r.get(tier_field) or {}).get("label") == "partial")
+    miss = sum(1 for r in rows if (r.get(tier_field) or {}).get("label") == "miss")
+    top3 = sum(1 for r in rows if (r.get(tier_field) or {}).get("top3_hit"))
+    sims = [(r.get(tier_field) or {}).get("similarity", 0) for r in rows]
 
     seg_correct = seg_target = 0
     base_seg_correct = base_seg_target = 0
     seg_precisions: List[float] = []
     seg_recalls: List[float] = []
-    value_added_seg: List[float] = []
 
     for r in rows:
-        tier = r.get("tier") or {}
+        tier = r.get(tier_field) or {}
         c, t_len, _ = segment_counts(r.get("predicted", ""), r.get("target", ""))
+        if tier_field == "tier_phonetic":
+            target = strip_parenthetical_for_scoring(r.get("target_phonetic", "")) or r.get(
+                "target_phonetic", ""
+            )
+            c, t_len, _ = segment_counts(r.get("predicted", ""), target)
+        elif tier_field == "tier_pronunciation":
+            c, t_len, _ = segment_counts(
+                norm_pronunciation(r.get("predicted", "")),
+                norm_pronunciation(r.get("target_pronunciation", "")),
+            )
+        elif tier_field == "tier_attested":
+            c, t_len, _ = segment_counts(
+                r.get("predicted_display") or r.get("predicted", ""),
+                r.get("attested_form", ""),
+            )
         seg_correct += c
         seg_target += t_len
-        bc, bt_len, _ = segment_counts(r.get("baseline_prediction", r.get("catawba_form", "")), r.get("target", ""))
+        baseline = r.get("baseline_prediction", r.get("catawba_form", ""))
+        if tier_field == "tier_pronunciation":
+            baseline = norm_pronunciation(baseline)
+        bc, bt_len, _ = segment_counts(baseline, r.get("target", ""))
+        if tier_field == "tier_phonetic":
+            phonetic_target = strip_parenthetical_for_scoring(r.get("target_phonetic", "")) or r.get(
+                "target_phonetic", ""
+            )
+            bc, bt_len, _ = segment_counts(baseline, phonetic_target)
+        elif tier_field == "tier_pronunciation":
+            bc, bt_len, _ = segment_counts(
+                norm_pronunciation(baseline),
+                norm_pronunciation(r.get("target_pronunciation", "")),
+            )
+        elif tier_field == "tier_attested":
+            bc, bt_len, _ = segment_counts(
+                _attested_display_surface(None, baseline),
+                r.get("attested_form", ""),
+            )
         base_seg_correct += bc
         base_seg_target += bt_len
         if tier.get("segment_precision") is not None:
             seg_precisions.append(tier["segment_precision"])
             seg_recalls.append(tier["segment_recall"])
-        if tier.get("value_added_segment") is not None:
-            value_added_seg.append(tier["value_added_segment"])
 
     n = len(rows)
     seg_acc = seg_correct / seg_target if seg_target else 0.0
@@ -176,7 +213,7 @@ def aggregate_metrics(
         "accuracy_exact": round(exact / n, 4),
         "accuracy_exact_partial": round((exact + partial) / n, 4),
         "top3_accuracy": round(top3 / n, 4)
-        if any((r.get("tier") or {}).get("top3_hit") is not None for r in rows)
+        if any((r.get(tier_field) or {}).get("top3_hit") is not None for r in rows)
         else None,
         "mean_similarity": round(sum(sims) / n, 4),
         "segment_accuracy": round(seg_acc, 4),
@@ -189,10 +226,10 @@ def aggregate_metrics(
         "baseline_segment_accuracy": round(base_seg_acc, 4),
         "value_added_segment": round(seg_acc - base_seg_acc, 4),
         "baseline_whole_exact": round(
-            sum(1 for r in rows if (r.get("tier") or {}).get("baseline_whole_exact")) / n, 4
+            sum(1 for r in rows if (r.get(tier_field) or {}).get("baseline_whole_exact")) / n, 4
         ),
         "value_added_whole_exact": round(exact / n - sum(
-            1 for r in rows if (r.get("tier") or {}).get("baseline_whole_exact")
+            1 for r in rows if (r.get(tier_field) or {}).get("baseline_whole_exact")
         ) / n, 4),
     }
 
@@ -211,17 +248,47 @@ def aggregate_metrics(
         )
 
     # Rows where copying already scores perfectly cannot show rule value.
-    # Report the discriminative subset so a flat delta is not read as failure.
-    disc = [r for r in rows if (r.get("tier") or {}).get("baseline_segment_accuracy", 1.0) < 1.0]
+    disc = [r for r in rows if (r.get(tier_field) or {}).get("baseline_segment_accuracy", 1.0) < 1.0]
     if disc:
         d_correct = d_target = d_base_correct = d_base_target = 0
         for r in disc:
             c, t_len, _ = segment_counts(r.get("predicted", ""), r.get("target", ""))
+            if tier_field == "tier_phonetic":
+                phonetic_target = strip_parenthetical_for_scoring(r.get("target_phonetic", "")) or r.get(
+                    "target_phonetic", ""
+                )
+                c, t_len, _ = segment_counts(r.get("predicted", ""), phonetic_target)
+            elif tier_field == "tier_pronunciation":
+                c, t_len, _ = segment_counts(
+                    norm_pronunciation(r.get("predicted", "")),
+                    norm_pronunciation(r.get("target_pronunciation", "")),
+                )
+            elif tier_field == "tier_attested":
+                c, t_len, _ = segment_counts(
+                    r.get("predicted_display") or r.get("predicted", ""),
+                    r.get("attested_form", ""),
+                )
             d_correct += c
             d_target += t_len
-            bc, bt_len, _ = segment_counts(
-                r.get("baseline_prediction", r.get("catawba_form", "")), r.get("target", "")
-            )
+            baseline = r.get("baseline_prediction", r.get("catawba_form", ""))
+            if tier_field == "tier_pronunciation":
+                baseline = norm_pronunciation(baseline)
+            bc, bt_len, _ = segment_counts(baseline, r.get("target", ""))
+            if tier_field == "tier_phonetic":
+                target = strip_parenthetical_for_scoring(r.get("target_phonetic", "")) or r.get(
+                    "target_phonetic", ""
+                )
+                bc, bt_len, _ = segment_counts(baseline, target)
+            elif tier_field == "tier_pronunciation":
+                bc, bt_len, _ = segment_counts(
+                    norm_pronunciation(baseline),
+                    norm_pronunciation(r.get("target_pronunciation", "")),
+                )
+            elif tier_field == "tier_attested":
+                bc, bt_len, _ = segment_counts(
+                    _attested_display_surface(None, baseline),
+                    r.get("attested_form", ""),
+                )
             d_base_correct += bc
             d_base_target += bt_len
         d_seg = d_correct / d_target if d_target else 0.0
@@ -246,6 +313,145 @@ def aggregate_metrics(
         out["headline_blocked"] = True
 
     return out
+
+
+def aggregate_metrics_by_band(
+    results: List[Dict[str, Any]],
+    *,
+    eval_size: int,
+    tier_field: str = "tier_phonetic",
+    band_field: str = "confidence_band",
+) -> Dict[str, Dict[str, Any]]:
+    """Aggregate phonetic metrics per confidence band with coverage."""
+    bands = sorted({r.get(band_field) for r in results if r.get(band_field)})
+    out: Dict[str, Dict[str, Any]] = {}
+    for band in bands:
+        band_rows = [r for r in results if r.get(band_field) == band]
+        metrics = aggregate_metrics(band_rows, tier_field=tier_field)
+        count = metrics.get("count", 0)
+        coverage = round(count / eval_size, 4) if eval_size else 0.0
+        out[band] = {
+            **metrics,
+            "coverage": coverage,
+            "precision_exact": metrics.get("accuracy_exact", 0.0),
+            "precision_exact_partial": metrics.get("accuracy_exact_partial", 0.0),
+        }
+    return out
+
+
+def _lawson_display_tokens(s: str) -> List[str]:
+    """Split Lawson/display surfaces on spaces and hyphens for compound scoring."""
+    return [normalize_for_scoring(t) for t in re.split(r"[\s\-]+", s or "") if t.strip()]
+
+
+def tiered_score_lawson_display(predicted: str, target: str) -> Dict[str, Any]:
+    """Score teaching/display forms; compounds match word-by-word when aligned."""
+    pt, tt = _lawson_display_tokens(predicted), _lawson_display_tokens(target)
+    if len(pt) > 1 or len(tt) > 1:
+        if len(pt) == len(tt) and pt:
+            word_tiers = [tiered_score(p, t) for p, t in zip(pt, tt)]
+            labels = [w["label"] for w in word_tiers]
+            if all(lbl == "exact" for lbl in labels):
+                label = "exact"
+            elif any(lbl in ("exact", "partial") for lbl in labels):
+                label = "partial"
+            else:
+                label = "miss"
+            sims = [w["similarity"] for w in word_tiers]
+            return {
+                "label": label,
+                "exact_normalized": label == "exact",
+                "exact_strict": all(w["exact_strict"] for w in word_tiers),
+                "partial_prefix": label == "partial",
+                "similarity": round(sum(sims) / len(sims), 4),
+                "edit_distance": sum(w["edit_distance"] for w in word_tiers),
+            }
+    return tiered_score(predicted, target)
+
+
+def score_attested_row_with_baseline(
+    predicted_display: str,
+    attested_form: str,
+    *,
+    copy_source: Optional[str] = None,
+) -> Dict[str, Any]:
+    tier = tiered_score_lawson_display(predicted_display, attested_form)
+    baseline_display = (
+        _attested_display_surface(None, copy_source) if copy_source is not None else None
+    )
+    seg_sys = segment_accuracy(predicted_display, attested_form)
+    seg_base = (
+        segment_accuracy(baseline_display, attested_form)
+        if baseline_display is not None
+        else seg_sys
+    )
+    prec, rec = segment_precision_recall(predicted_display, attested_form)
+    whole_base = (
+        tiered_score_lawson_display(baseline_display, attested_form)["exact_normalized"]
+        if baseline_display is not None
+        else tier["exact_normalized"]
+    )
+    return {
+        **tier,
+        "segment_accuracy": round(seg_sys, 4),
+        "segment_precision": prec,
+        "segment_recall": rec,
+        "baseline_segment_accuracy": round(seg_base, 4),
+        "value_added_segment": round(seg_sys - seg_base, 4),
+        "baseline_whole_exact": whole_base,
+        "value_added_whole_exact": int(tier["exact_normalized"]) - int(whole_base),
+    }
+
+
+def _attested_display_surface(display: Optional[str], predicted: str) -> str:
+    """Lawson teaching/display string used for attested-tier compare."""
+    if display and display.strip():
+        return display.strip()
+    return format_for_display(predicted).get("display") or predicted
+
+
+def score_attested_row(
+    predicted: str,
+    attested_form: Optional[str],
+    *,
+    copy_source: Optional[str] = None,
+    display: Optional[str] = None,
+) -> Dict[str, Any]:
+    """Score Lawson display (not phonemic prediction) against attested spelling."""
+    if not attested_form:
+        return {
+            "attested_form": None,
+            "attested_available": False,
+            "attested_tier_label": "no_attested",
+            "tier_attested": None,
+            "tier_attested_phonemic": None,
+        }
+    display_form = _attested_display_surface(display, predicted)
+    baseline_display = (
+        _attested_display_surface(None, copy_source) if copy_source is not None else None
+    )
+    tier = score_attested_row_with_baseline(
+        display_form, attested_form, copy_source=copy_source
+    )
+    tier_phonemic = score_row_with_baseline(predicted, attested_form, copy_source=copy_source)
+    return {
+        "attested_form": attested_form,
+        "attested_available": True,
+        "attested_tier_label": tier["label"],
+        "tier_attested": tier,
+        "tier_attested_phonemic": tier_phonemic,
+    }
+
+
+def attested_tier_summary(results: List[Dict[str, Any]]) -> Dict[str, int]:
+    """Count attested-tier labels across holdout rows."""
+    return {
+        "available": sum(1 for r in results if r.get("attested_available")),
+        "exact": sum(1 for r in results if r.get("attested_tier_label") == "exact"),
+        "partial": sum(1 for r in results if r.get("attested_tier_label") == "partial"),
+        "miss": sum(1 for r in results if r.get("attested_tier_label") == "miss"),
+        "no_attested": sum(1 for r in results if r.get("attested_tier_label") == "no_attested"),
+    }
 
 
 def rule_generality_audit(

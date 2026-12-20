@@ -1,0 +1,1983 @@
+{
+  "source_path": "Articles/Carter-WocconLanguageNorth-1980",
+  "source_url": "https://drive.google.com/file/d/10Sg53_D1mTjwBt-ZLkL9wb3mgbIShcVUmtfqdlvsjTA/view",
+  "content_language": "woccon",
+  "lexicon_entries": [
+    {
+      "woccon": "Yicau",
+      "english": "old woman",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 172,
+      "source_excerpt": "The actual form given by Lawson is Yicau, with the initial [y] corresponding to Catawba [y] in the equivalent word.",
+      "source_chunk_index": 3,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Tsaure",
+      "english": "Cockles",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 171,
+      "source_excerpt": "except one, which is Tsaure, Cockles,",
+      "source_chunk_index": 1,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "wawawa",
+      "english": "Schnee",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 1,
+      "source_excerpt": "Woccons: Katahba: Schnee wawawa wauh",
+      "source_chunk_index": 2,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "tauntsee",
+      "english": "Hund",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 1,
+      "source_excerpt": "Hund tauntsee tauhhe",
+      "source_chunk_index": 2,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Num-perre",
+      "english": "two",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 1,
+      "source_excerpt": "(1) W Num-perre two; C nqpre, n,pore two.",
+      "source_chunk_index": 4,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Nam-mee",
+      "english": "three",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 1,
+      "source_excerpt": "(2) W Nam-mee three; C namone three.",
+      "source_chunk_index": 4,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Punnum-punne",
+      "english": "four",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 1,
+      "source_excerpt": "(3) W Punnum-punne four; C parpore four.",
+      "source_chunk_index": 4,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Soone noponne",
+      "english": "ten",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 1,
+      "source_excerpt": "(4) W Soone noponne ten; C nape, dope one.",
+      "source_chunk_index": 4,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Tonne",
+      "english": "one",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 1,
+      "source_excerpt": "Both Gallatin and Schoolcraft regarded the form Tonne, which Lawson glosses as one...",
+      "source_chunk_index": 4,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Yup-se",
+      "english": "gourd",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 174,
+      "source_excerpt": "(20) W Yup-se rum, Yawowa rain; C gourd, wutepi bottle.",
+      "source_chunk_index": 6,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Yawowa",
+      "english": "rain",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 174,
+      "source_excerpt": "(20) W Yup-se rum, Yawowa rain; C gourd, wutepi bottle.",
+      "source_chunk_index": 6,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Yauh-he",
+      "english": "Indians",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 174,
+      "source_excerpt": "(15) W Yauh-he Indians; C yq man, person, yqye Indians.",
+      "source_chunk_index": 6,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Ejau",
+      "english": "water",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 174,
+      "source_excerpt": "ya, yqhe, ye, yehiyq water. The Woccon form Yawowa rain parallels the form Wawawa snow and again contains the modal suffix. The form Ejau, which Lawson glosses as water...",
+      "source_chunk_index": 6,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Yicauau",
+      "english": "wife",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 174,
+      "source_excerpt": "(16) W Yicau old woman, Yicauau wife, C ya woman, yamusi old woman.",
+      "source_chunk_index": 6,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Yonne",
+      "english": "wood",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 174,
+      "source_excerpt": "(17) W Yonne wood; C yanapis tree bark. This also appears to be a relic form in Catawba, a compound of [yana] tree and [pis] skin.",
+      "source_chunk_index": 6,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Intom",
+      "english": "pipe",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 174,
+      "source_excerpt": "(21) W Intom pipe; C ito?, jtu? clay. One of Speck's texts describes the manufacture of clay pipes by the Catawba.",
+      "source_chunk_index": 6,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Yuncor",
+      "english": "wind",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 174,
+      "source_excerpt": "(22) W Yuncor wind; C ye, yeho wind.",
+      "source_chunk_index": 6,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Wee-kau",
+      "english": "belt",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 174,
+      "source_excerpt": "(23) W Wee-kau belt; C wiya string, rope. The Woccon word again suggests semantic narrowing.",
+      "source_chunk_index": 6,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Roo-iune",
+      "english": "blankets",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 174,
+      "source_excerpt": "(24) W Roo-iune blankets; C nunisiwa blanket. That the Woccon form contains a root meaning cloth, hide is suggested by Rummissau coat...",
+      "source_chunk_index": 6,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Rummissau",
+      "english": "coat",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 174,
+      "source_excerpt": "...root meaning cloth, hide is suggested by Rummissau coat, Rummaer ronoak, Rhooeyau aflap, Rookau buckskin, Rooey-",
+      "source_chunk_index": 6,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Rummaer",
+      "english": "ronoak",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 174,
+      "source_excerpt": "...root meaning cloth, hide is suggested by Rummissau coat, Rummaer ronoak, Rhooeyau aflap, Rookau buckskin, Rooey-",
+      "source_chunk_index": 6,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Rhooeyau",
+      "english": "aflap",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 174,
+      "source_excerpt": "...root meaning cloth, hide is suggested by Rummissau coat, Rummaer ronoak, Rhooeyau aflap, Rookau buckskin, Rooey-",
+      "source_chunk_index": 6,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Rookau",
+      "english": "buckskin",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 174,
+      "source_excerpt": "...root meaning cloth, hide is suggested by Rummissau coat, Rummaer ronoak, Rhooeyau aflap, Rookau buckskin, Rooey-",
+      "source_chunk_index": 6,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Toc-koor",
+      "english": "Tobacco-Tongues",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "TABLE 1 ... Toc-koor Toc-koop Tobacco-Tongues",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Yossoo",
+      "english": "A Mortar",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "TABLE 1 ... Yossoo Yosso A Mortar",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Wittau",
+      "english": "A Rat",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "TABLE 1 ... Wittau Wittan A Rat",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Monwittetau",
+      "english": "Allegator",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "TABLE 1 ... Monwittetau Monwittetan Allegator",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Yauh",
+      "english": "A Path",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "TABLE 1 ... Yauh Yaub A Path",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Cose",
+      "english": "Corn",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "TABLE 1 ... Cose Cese Corn",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Rooesoo",
+      "english": "Stockings",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "TABLE 1 ... Rooesoo possoo?* Rooesoo posson Stockings",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Reheshiwau",
+      "english": "Afraid",
+      "pos": "adjective",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "TABLE 1 ... Reheshiwau Reheshiwan Afraid",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Aucummato",
+      "english": "I remember it",
+      "pos": "verb",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "TABLE 1 ... Aucummato Aucummate I remember it",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Auhaun",
+      "english": "goose",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "(5) W Auhaun goose; C aha goose.",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Yau-hauk",
+      "english": "snake",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "(6) W Yau-hauk snake; C ya snake.",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Yacunne",
+      "english": "fish",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "(7) W Yacunne fish; C yip fish.",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Yopoonitsa",
+      "english": "box",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "(18) W Yopoonitsa box, Ynpyupseunne rundlet",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Ynpyupseunne",
+      "english": "rundlet",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "(18) W Yopoonitsa box, Ynpyupseunne rundlet",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Tauh-he",
+      "english": "dog",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "(8) W Tauh-he dog; C tasi dog.",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Coosauk",
+      "english": "pease",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "(9) W Cose corn, Coosauk pease; C kus, kusi maize.",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Tooseawau",
+      "english": "kettle",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "(10) W Tooseawau kettle; C tus, itus kettle, pot",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Yauh",
+      "english": "path",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "(11) W Yauh path; C yq road, path, trail.",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Wattapi untakeer",
+      "english": "star",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "(12) W Wattapi untakeer star; C wapi-tnu star.",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Yau",
+      "english": "fire",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "(13) W Yau fire; C yamu in the fire.",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Wawawa",
+      "english": "snow",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "(19) W Wawawa snow, C wa?, wa?wo snow",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Wattape",
+      "english": "gourd, bottle",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "(14) W Wattape gourd, bottle; C wade",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "aukitte",
+      "english": "breeches",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 175,
+      "source_excerpt": "aukitte breeches, and Rooesoo possoo stockings.",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Rooesoo possoo",
+      "english": "stockings",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 175,
+      "source_excerpt": "aukitte breeches, and Rooesoo possoo stockings.",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Too-she",
+      "english": "smoke",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 175,
+      "source_excerpt": "(25) W Too-she smoke; C itisi soot.",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Yenrauhe",
+      "english": "brother",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 175,
+      "source_excerpt": "(26) W Yenrauhe brother; C bara- bro- ther.",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Weekwonne",
+      "english": "reed",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 175,
+      "source_excerpt": "(27) W Weekwonne reed; C wasa reed, cane.",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Waurepa",
+      "english": "I am sick",
+      "pos": "phrase",
+      "pronunciation": null,
+      "source_page": 175,
+      "source_excerpt": "(28) W Waurepa I am sick; C waresa be sick, warap pain.",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Roamore",
+      "english": "king",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 175,
+      "source_excerpt": "(29) W Roamore king; C yq mira2 chief, big man...",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Caure",
+      "english": "dead",
+      "pos": "adjective",
+      "pronunciation": null,
+      "source_page": 175,
+      "source_excerpt": "(30) W Caure dead; C wari dead, koware to kill.",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Yendare",
+      "english": "fat",
+      "pos": "adjective",
+      "pronunciation": null,
+      "source_page": 175,
+      "source_excerpt": "(32) W Yendare fat; C yak, nuyak grease.",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Wonsh-shee",
+      "english": "awl or needle",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 175,
+      "source_excerpt": "(33) W Wonsh-shee awl or needle; C wa arrow.",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Yah-testea",
+      "english": "black or blue",
+      "pos": "adjective",
+      "pronunciation": null,
+      "source_page": 175,
+      "source_excerpt": "(34) W Yah-testea black or blue; C yaci ashes.",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Yauh",
+      "english": "Road",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 177,
+      "source_excerpt": "(5) Road: W Yauh; C ya; L chaku.",
+      "source_chunk_index": 10,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Ya-",
+      "english": "Water",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 177,
+      "source_excerpt": "(6) Water: W Ya-; C ya, ye; B ayohi lake.",
+      "source_chunk_index": 10,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Watt",
+      "english": "Boat, canoe",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 177,
+      "source_excerpt": "(8) Boat, canoe: W Watt; 0 iyati; B nahati; L wata; Cr wa'ce; PS *wati.",
+      "source_chunk_index": 10,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Wittapare",
+      "english": "Sun",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": null,
+      "source_excerpt": "(10) Sun: W Wittapare; 0 ila; B ina; T min; L wi; Cr wiri; PS *wi.",
+      "source_chunk_index": 11,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Yauta",
+      "english": "Red",
+      "pos": "adjective",
+      "pronunciation": null,
+      "source_page": null,
+      "source_excerpt": "(11) Red: W Yauta; O achuti; B acuti; T acuti; L luta.",
+      "source_chunk_index": 11,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Noccoo Eraute",
+      "english": "Have you got anything to eat",
+      "pos": "phrase",
+      "pronunciation": null,
+      "source_page": null,
+      "source_excerpt": "(12) Eat: W Noccoo Eraute Have you got anything to eat; 0 atuti; B duti; T luti; L yuta; Cr ru-ci; PS *ruti.",
+      "source_chunk_index": 11,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Wee",
+      "english": "Knife",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": null,
+      "source_excerpt": "(13) Knife: W Wee; L mi, mila.",
+      "source_chunk_index": 11,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Hooheh",
+      "english": "pine tree",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": null,
+      "source_excerpt": "(14) Tree, trunk, stalk: W Hooheh pine tree; B udi; T -hui; L -hu; PS *hu.",
+      "source_chunk_index": 11,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Hannatockore",
+      "english": "fox-skin",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": null,
+      "source_excerpt": "(15) Fox: W Hannatockorefox-skin;O athoska skunk; B toxka; T tohkai; L thokhala.",
+      "source_chunk_index": 11,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Yah-testea",
+      "english": "blue or black",
+      "pos": "adjective",
+      "pronunciation": null,
+      "source_page": null,
+      "source_excerpt": "(17) Ashes: W Yah-testea blue or black; C yaci; O acufi; B ayusi; L chaxota.",
+      "source_chunk_index": 11,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Roosomme",
+      "english": "Acorns",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 176,
+      "source_excerpt": "(1) Acorns: W Roosomme; C tumQ.",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Wonsh-shee",
+      "english": "Awl",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 176,
+      "source_excerpt": "(2) Awl: W Wonsh-shee; C dopawi-tetra.",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Tau-unta winnik",
+      "english": "Ax",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 176,
+      "source_excerpt": "(3) Ax: W Tau-unta winnik; C pose.",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Ekoocromon",
+      "english": "Bag",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 176,
+      "source_excerpt": "(4) Bag: W Ekoocromon; C unti.",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Rookeppa",
+      "english": "Basket",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 176,
+      "source_excerpt": "(5) Basket: W Rookeppa; C wasap.",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Watt",
+      "english": "Boat",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 176,
+      "source_excerpt": "(6) Boat: W Watt; C yomayi.",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Ikettau",
+      "english": "Bread",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 176,
+      "source_excerpt": "(7) Bread: W Ikettau; C kusta.",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Waukhaway",
+      "english": "Day",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 176,
+      "source_excerpt": "(8) Day: W Waukhaway; C yab.",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Soppe",
+      "english": "Feathers",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 176,
+      "source_excerpt": "(9) Feathers: W Soppe; C wat?kotu.",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Webtau",
+      "english": "Five",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 176,
+      "source_excerpt": "(10) Five: W Webtau; C paktore.",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Tumme",
+      "english": "Hair",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 176,
+      "source_excerpt": "(11) Hair: W Tumme; C si.",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Poppe",
+      "english": "Head",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 176,
+      "source_excerpt": "(12) Head: W Poppe; C -ska,.",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Wee-kessoo",
+      "english": "Moccasins",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 176,
+      "source_excerpt": "(14) Moccasins: W Wee-kessoo; C wote.",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Yantoha",
+      "english": "Night",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 176,
+      "source_excerpt": "(15) Night: W Yantoha; C hicawo.",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Is-sto",
+      "english": "Six",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 176,
+      "source_excerpt": "(17) Six: W Is-sto; C dipkore.",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Cotsau",
+      "english": "Spoon",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 176,
+      "source_excerpt": "(18) Spoon: W Cotsau; C yukse.",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Uu-coone",
+      "english": "Tobacco",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 176,
+      "source_excerpt": "(20) Tobacco. W Uu-coone; C jpa.",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Numperre",
+      "english": "Two",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 176,
+      "source_excerpt": "(1) Two: W Numperre; C napre, na-pore; O ntpha; B nQpa; T nQpa; L ntpa; Cr ru'pa; PS *nlpa.",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Yonne",
+      "english": "Tree, wood",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 176,
+      "source_excerpt": "(4) Tree, wood: W Yonne; C yana-; O ic4; B aya; T miyq; L cha; Cr ware; PS *wy4.",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "hauk",
+      "english": "plus",
+      "pos": "particle",
+      "pronunciation": null,
+      "source_page": 179,
+      "source_excerpt": "Woccon form thus looks like Tonne one, hauk plus, and pea ten...",
+      "source_chunk_index": 13,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "pea",
+      "english": "ten",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 179,
+      "source_excerpt": "Woccon form thus looks like Tonne one, hauk plus, and pea ten...",
+      "source_chunk_index": 13,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Winnop",
+      "english": "twenty",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 179,
+      "source_excerpt": "Support for this latter possibility is seen in the Woccon form Winnop twenty...",
+      "source_chunk_index": 13,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Soone nomme",
+      "english": "twelve",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 179,
+      "source_excerpt": "The form Soone nomme twelve clearly contains the root for three...",
+      "source_chunk_index": 13,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Nupsau",
+      "english": "eight",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 178,
+      "source_excerpt": "Num-perre two, Nupsau eight, Nam-mee three, Nommis-sau seven.",
+      "source_chunk_index": 12,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Nommis-sau",
+      "english": "seven",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 178,
+      "source_excerpt": "Num-perre two, Nupsau eight, Nam-mee three, Nommis-sau seven.",
+      "source_chunk_index": 12,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "noponne",
+      "english": "one",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 178,
+      "source_excerpt": "Second, Woccon had two roots for one, Tonne and noponne.",
+      "source_chunk_index": 12,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Tonne hauk pea",
+      "english": "eleven",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 178,
+      "source_excerpt": "Lawson recorded two different forms for eleven: Tonne hauk pea...",
+      "source_chunk_index": 12,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Sonne noponne",
+      "english": "eleven",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 178,
+      "source_excerpt": "...and Sonne noponne, where Sonne is possibly cognate with Lakhota [sapa].",
+      "source_chunk_index": 12,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Sonne nomme",
+      "english": "thirteen",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 178,
+      "source_excerpt": "...the form Sonne nomme meaning thirteen.",
+      "source_chunk_index": 12,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "pi",
+      "english": "ten",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 178,
+      "source_excerpt": "First, the root for ten is [pi ~ wi]...",
+      "source_chunk_index": 12,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "wi",
+      "english": "ten",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": 178,
+      "source_excerpt": "First, the root for ten is [pi ~ wi]...",
+      "source_chunk_index": 12,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Soone",
+      "english": "more than",
+      "pos": "particle",
+      "pronunciation": null,
+      "source_page": 178,
+      "source_excerpt": "More than: W Soone; L sqpa.",
+      "source_chunk_index": 12,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Nam-mee",
+      "english": "two",
+      "pos": "numeral",
+      "pronunciation": "[nami]",
+      "source_page": null,
+      "source_excerpt": "Thus, Tutelo has [nani], while Woccon has Nam-mee, phonetically [nami].",
+      "source_chunk_index": 14,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Wonsh-shee",
+      "english": "Arrow, awl",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 182,
+      "source_excerpt": "Arrow, awl: W Wonsh-shee; C wa; PS *ma; B aksapi; L wa; S -iwq(q)- wire, pin, needle, nail, awl; Ca ba? arrow.",
+      "source_chunk_index": 18,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Intom",
+      "english": "Clay",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 182,
+      "source_excerpt": "Clay: W Intom; C ito7, itu?; S -qhtoh- kw(a)-.",
+      "source_chunk_index": 18,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Ouke",
+      "english": "House",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 182,
+      "source_excerpt": "House: W Ouke; PNC *aka-.",
+      "source_chunk_index": 18,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Wittapare",
+      "english": "Sun, moon",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 182,
+      "source_excerpt": "Sun, moon: W Wittapare; PS *wi; B ina; L wi; S -(C)oehkw(a)- sun, moon; PNC *pa' moon.",
+      "source_chunk_index": 18,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Ourka",
+      "english": "Bear",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 182,
+      "source_excerpt": "Bear: W Ourka; C nome?; S nyakwai?; PP *ku-nuks; Ca naw?ci?.",
+      "source_chunk_index": 18,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Yonne",
+      "english": "firewood",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 181,
+      "source_excerpt": "Tree: W Yonne; C yana-; PS *wya; L ch4; B ay4; Y ya; S -yqt(a)- firewood; K yaku stick; PNC *la'kk wood.",
+      "source_chunk_index": 17,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Yah-testea",
+      "english": "black, blue",
+      "pos": "adjective",
+      "pronunciation": null,
+      "source_page": 181,
+      "source_excerpt": "Ashes: W Yah-testea black, blue; C yaci; L chaxota; B ayusi; Y yase; S -jqst(a)- charcoal, black.",
+      "source_chunk_index": 17,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Yau-huk",
+      "english": "Snake",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 181,
+      "source_excerpt": "Snake: W Yau-huk; C ya; Y sa.",
+      "source_chunk_index": 17,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    }
+  ],
+  "grammar_notes": [
+    {
+      "text": "Woccon initial [y] corresponds to Catawba [y] in cognate forms. This is attested in the word for 'old woman', where Lawson's Woccon form is 'Yicau' and the comparative Catawba form is 'Ticau' (noting that earlier reproductions like Adelung/Vater or Schoolcraft may have reversed columns or misrecorded the initial consonant as Z or T). The correspondence supports the genetic relationship between Woccon and Catawba within the Siouan family.",
+      "source_page": 172,
+      "source_page_end": 172,
+      "source_excerpt": "The actual form given by Lawson is Yicau, with the initial [y] corresponding to Catawba [y] in the equivalent word. ... In the forms glossed as Hund and Wasser, the authors have reversed the Woccon and Catawba words...",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 3,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon and Catawba are related languages but are distinct, not dialects of the same language. This distinction is evident from comparative vocabularies. The relationship is supported by lexical resemblances, with approximately 19 probable cognates and 11 possible cognates identified in the Woccon-Catawba comparison.",
+      "source_page": 1,
+      "source_page_end": 1,
+      "source_excerpt": "It is true that it is evident from mere inspection of comparative vocabularies that Woccon and Catawba are related. However, it is also evident that they are far from being dialects of the same language. ... My own estimate is that about 19 are probable cognates and about 11 possible cognates.",
+      "grammar_lineage": "proto_siouan_catawban",
+      "source_chunk_index": 4,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Lawson's Woccon vocabulary list is extensive enough to serve as the basis for a more precise classification of Woccon within the Siouan family, particularly now that more satisfactory Catawba data are available and knowledge of Proto-Siouan has increased.",
+      "source_page": 1,
+      "source_page_end": 1,
+      "source_excerpt": "Lawson's word list is extensive enough to serve as the basis for a more precise classification of Woccon, now that more satisfactory Catawba data are available and we know something of Proto-Siouan.",
+      "grammar_lineage": "proto_siouan",
+      "source_chunk_index": 4,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Caution is advised regarding the higher numerals in Lawson's Woccon vocabulary. It is suggested that Lawson may have confused these forms. Specifically, the form 'Soone noponne' glossed as 'ten' likely means 'eleven'. The form 'Tonne' glossed as 'one' is regarded by Gallatin and Schoolcraft as cognate with the Catawba form for one, though the resemblance appears weak.",
+      "source_page": 1,
+      "source_page_end": 1,
+      "source_excerpt": "I suggest later that Lawson may have confused the higher numerals in the Woccon vocabulary, and that the form given here probably means eleven. Both Gallatin and Schoolcraft regarded the form Tonne, which Lawson glosses as one, as being cognate with the Catawba form, but the resemblance between them appears...",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 4,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon form Yawowa (rain) parallels the form Wawawa (snow). Both forms contain a 'modal suffix'. This suggests a morphological pattern where weather phenomena or similar concepts may share a specific suffixal structure in Woccon.",
+      "source_page": 174,
+      "source_page_end": null,
+      "source_excerpt": "The Woccon form Yawowa rain parallels the form Wawawa snow and again contains the modal suffix.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 6,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon term Intom (pipe) is cognate with Catawba ito?/jtu? (clay). The Woccon term represents a semantic narrowing, where the word for the material (clay) is used to refer to the object made from it (pipe). This pattern of semantic narrowing from material to artifact is attested in Woccon.",
+      "source_page": 174,
+      "source_page_end": null,
+      "source_excerpt": "(21) W Intom pipe; C ito?, jtu? clay. One of Speck's texts describes the manufacture of clay pipes by the Catawba. The Woccon term seems to represent a semantic narrowing.",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 6,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon word Wee-kau (belt) is cognate with Catawba wiya (string, rope). The Woccon form suggests semantic narrowing, where a general term for cordage/string is specialized to mean a belt. This indicates a derivational or lexicalization process where material/shape terms narrow to specific functional items.",
+      "source_page": 174,
+      "source_page_end": null,
+      "source_excerpt": "(23) W Wee-kau belt; C wiya string, rope. The Woccon word again suggests semantic narrowing.",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 6,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon form Roo-iune (blankets) contains a root meaning 'cloth' or 'hide'. This is supported by related forms: Rummissau (coat), Rummaer (ronoak), Rhooeyau (aflap), Rookau (buckskin). These forms suggest a lexical family or root related to covering materials (cloth/hide) used for clothing and blankets.",
+      "source_page": 174,
+      "source_page_end": null,
+      "source_excerpt": "(24) W Roo-iune blankets; C nunisiwa blanket. That the Woccon form contains a root meaning cloth, hide is suggested by Rummissau coat, Rummaer ronoak, Rhooeyau aflap, Rookau buckskin, Rooey-",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 6,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon word Yonne (wood) appears to be a relic form in Catawba, analyzed as a compound of [yana] (tree) and [pis] (skin). This suggests that Woccon may preserve older compound structures or lexical items that have shifted or disappeared in modern Catawba, where the usual root for wood is different.",
+      "source_page": 174,
+      "source_page_end": null,
+      "source_excerpt": "(17) W Yonne wood; C yanapis tree bark. This also appears to be a relic form in Catawba, a compound of [yana] tree and [pis] skin. The usual root for wood...",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 6,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon word for snow, 'Wawawa', contains a suffix cognate to the Catawba modal suffix [-we], which marks potential states. This is evidenced by the Catawba form 'wa?wowe' meaning 'it may snow'. The root for snow in Catawba is 'wa?' or 'wa?wo'.",
+      "source_page": 173,
+      "source_page_end": 173,
+      "source_excerpt": "(19) W Wawawa snow, C wa?, wa?wo snow, wa?wowe it may snow. The Woccon word apparently contains a suffix cognate to the Catawba [-we], a modal suffix marking potential states.",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon word for fire, 'Yau', appears to be a relic form. The usual Catawba root for fire is '[ipi?]'. The locative suffix '[-mu]' appears in Catawba texts with other roots, as seen in 'yamu' (in the fire). The initial [ya-] in Woccon forms like 'Yau-hauk' (snake) and 'Yauh' (path) might be the root for 'water', suggesting these items are not cognate with the Catawba forms for snake and path, or that 'Yau' (fire) is distinct from the 'water' root.",
+      "source_page": 173,
+      "source_page_end": 173,
+      "source_excerpt": "(13) W Yau fire; C yamu in the fire. This appears to be a relic form in Catawba, the usual root for fire being [ipi?]. The locative suffix [-mu] appears in the texts with other roots. ... (6) W Yau-hauk snake; C ya snake. ... (11) W Yauh path; C yq road, path, trail.",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon word for rundlet (a small cask), 'Ynpyupseunne', contains the root '[yup-]' for wood/tree, which is cognate with Catawba 'yap'. The sequence '[-yupse-]' following the root is identified as the form for 'rum', recorded by Lawson elsewhere. The first 'n' in the transcription is likely an inverted 'u', making the root '[yup-]'. The root for wood may also occur in the village name 'Yupwauremau'.",
+      "source_page": 173,
+      "source_page_end": 173,
+      "source_excerpt": "(18) W Yopoonitsa box, Ynpyupseunne rundlet; C yap wood, tree. The form for rundlet... apparently contains a misprint. The first n is almost certainly an inverted u, and the first sequence [yup-] thus appears to be the root for wood. The sequence [-yupse-] which immediately follows is the form for rum... The root for wood might also occur in Yupwauremau...",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The historical relationship between Woccon and Catawba is genetic rather than due to borrowing. This is supported by sound correspondences in core vocabulary (e.g., body parts, basic verbs). The text notes that Catawba influence on the coastal plain would have been felt in South Carolina, not the Woccon region, arguing against recent borrowing.",
+      "source_page": 175,
+      "source_page_end": 175,
+      "source_excerpt": "That the historical relationship between the two languages is genetic, rather than being due to borrowing, is strongly supported by three additional types of evidence. First, it is clear that a large proportion of the observed similarities lie in core vocabulary... Sets (1), (2), (3), (6), (7), (8), (10), (11), (12), (13), (16), (17), (18), (19), (20), (22), (30), and (32) all fall into this category.",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Recurrent sound correspondences between Woccon and Catawba include: Woccon 'p' corresponds to Catawba 'p'; Woccon 't' corresponds to Catawba 't'; Woccon 'k' corresponds to Catawba 'k'; Woccon 's' corresponds to Catawba 's' or 'S'; Woccon 'h' corresponds to Catawba 's'; Woccon 'm' corresponds to Catawba 'm'; Woccon 'n' corresponds to Catawba 'n' or 'r'; Woccon 'r' corresponds to Catawba 'r' or 'n'; Woccon 'w' corresponds to Catawba 'w'; Woccon 'y' corresponds to Catawba 'y'.",
+      "source_page": 175,
+      "source_page_end": 175,
+      "source_excerpt": "TABLE 2 RECURRENT SOUND CORRESPONDENCES... Woccon Catawba Lexical Sets p p 1,4, 12, 14, 18, 28... t t 8, 10, 12, 14, 21, 25... k k 9, 30... s s 9, 10... S S 31... S s 25... h s 8 h h 5... m m 29... n n 1, 2, 4, 17 n r 3... r n 24, 31 r r 1, 26, 28, 29, 30 w w 12, 14, 19, 23, 27, 28, 33 y y 6, 7, 11, 13, 15, 16, 17, 18, 20, 22, 32, 34",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Lawson's recording of vowels was apparently less consistent than his recording of consonants. Therefore, vowel correspondences in the data should be treated with caution.",
+      "source_page": 175,
+      "source_page_end": 175,
+      "source_excerpt": "15 The data are restricted here to consonants, as Lawson was apparently less consistent in his recording of vowels.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon exhibits lexical conservatism, possessing a number of old Siouan roots for which there are no apparent Catawba cognates. This divergence is attributed either to Catawba reflexes being replaced through lexical innovation or to semantic shifts in Woccon. This pattern supports the genetic relationship between Woccon and other Siouan languages, distinct from recent borrowing.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Woccon also exhibits an appropriate amount of lexical conservatism; that is, it possesses a number of old Siouan roots for which there are no apparent Catawba cognates, owing either to the Catawba reflexes having been replaced through lexical innovation or to semantic shifts.",
+      "grammar_lineage": "proto_siouan",
+      "source_chunk_index": 8,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "There is a case against recent borrowing in Woccon from Tuscarora. Evidence includes Lawson's emphasis on the lack of similarities between Woccon and Tuscarora, observed semantic shifts within lexical sets, the presence of relic forms, and the fact that the majority of forms are only partially similar. This suggests that any borrowing would have had to antedate lexical innovations or semantic changes.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Second, it is possible to build a case against any recent borrowing in Woccon. As noted above, Lawson took considerable pains to emphasize the lack of similarities between Woccon and Tuscarora, while from the observed semantic shifts within some of the lexical sets... the presence of relic forms... and the fact that the majority of the forms presented are only partially similar.",
+      "grammar_lineage": "other_comparative",
+      "source_chunk_index": 8,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon and Catawba are significantly divergent, likely more so than any two Western Siouan languages (e.g., Dakota and Crow). This divergence is based on available lexical data, though the author notes this may be an artifact of small sample size. The comparison highlights that Woccon is not mutually intelligible with Catawba despite being closely related historically.",
+      "source_page": 177,
+      "source_page_end": 177,
+      "source_excerpt": "On the basis of the available data, then, Woccon and Catawba appear to be more strongly divergent than any two Germanic or Romance languages and are probably more divergent than any two western Siouan languages, for example, Dakota and Crow. An important proviso here, however, is that the 'available data' comprise an adequate sample of the lexicon of the two languages; that is, it could be the case that the apparent diversity of Woccon and Catawba is an artifact of the small size and poor quality of our lexical samples.",
+      "grammar_lineage": "siouan_comparative",
+      "source_chunk_index": 10,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon and Tutelo have distinct phonological histories. This is evidenced by comparative forms such as 'boat/canoe' (Woccon Watt vs. Tutelo wata) and 'road' (Woccon Yauh vs. Tutelo chaku). The distinctness suggests separate evolutionary paths within the Siouan family.",
+      "source_page": 177,
+      "source_page_end": 177,
+      "source_excerpt": "That Woccon and Tutelo had quite distinct phonological histories is apparent from a number of these forms, as is discussed in 3.",
+      "grammar_lineage": "siouan_comparative",
+      "source_chunk_index": 10,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon exhibits considerable lexical conservatism, retaining Siouan roots that have either been replaced or semantically shifted in Catawba. This conservatism is evident in roots for 'sun', 'red', 'eat', 'tree', 'fox', 'arrow', and 'ashes'. With the exception of the root for 'knife', these roots are widespread in western Siouan languages, indicating considerable antiquity. For example, Woccon 'Wittapare' (Sun) corresponds to Proto-Siouan *wi, and 'Yauta' (Red) shows unique sound correspondence in its first consonant compared to other Siouan languages.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "relatively early stage in their development from Proto-Siouan... Woccon exhibits considerable lexical conservatism. Such conservatism is apparent in sets (8) through (15)... Woccon retains Siouan roots that have either been replaced or semantically shifted in Catawba.",
+      "grammar_lineage": "proto_siouan",
+      "source_chunk_index": 11,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon number system shows a pattern of deriving numbers for seven and eight from the roots for two and three, similar to other southeastern Siouan languages. However, Woccon displays an 'apparent reversal' of this expected pattern. This 'confusion' is visible in the numbers Lawson glossed as seven, eight, ten, eleven, and twelve. It is unclear whether this represents historical restructuring of the system or misunderstanding by Lawson.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Close examination of the Woccon number system suggests that Woccon ma preserve other Siouan roots... Woccon also shows this pattern, but with an apparent reversal... This 'confusion' can be seen in the numbers which Lawson glossed as seven, eight, ten, eleven, and twelve.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 11,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon exhibits phonological divergence from Catawba and other Siouan languages, evidenced by the simplification of the nasal cluster [mn] to [m] in Woccon. Additionally, there is a correspondence where some Woccon [r] sounds correspond to Catawba [n]. These shifts, along with the fact that most lexical sets are only partially cognate, argue for a period of independent divergence between Woccon and the other Siouan languages.",
+      "source_page": 176,
+      "source_page_end": 176,
+      "source_excerpt": "Certain of the phonological innovations represented in table 2 (e.g., the simplification of the [mn] cluster to [m] in Woccon and the correspondence of some Woccon [r] to Catawba [n]) also argue for a period of divergence, as does the observation that the great majority of the lexical sets presented are only partially cognate.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon is genetically related to Siouan languages other than Catawba, showing deeper genetic relationships. The text provides a list of probable cognates comparing Woccon forms with Ofo, Biloxi, Tutelo, Lakhota, and Crow, alongside Proto-Siouan (PS) reconstructions. This comparison supports the classification of Woccon within the Siouan family, distinct from Catawba in specific lexical items.",
+      "source_page": 176,
+      "source_page_end": 176,
+      "source_excerpt": "Comparison of Woccon with Siouan languages other than Catawba reveals evidence of deeper genetic relationships. In the following list of seventeen probable cognates, Woccon forms are compared with their equivalents in Ofo (O), Biloxi (B), Tutelo (T), Lakhota(L), and Crow (Cr). Reconstructions of Proto-Siouan (PS), based on all of the Siouan languages except Woccon and Catawba, are cited when available.",
+      "grammar_lineage": "proto_siouan",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon numeral 'twenty' (Winnop) is analyzed as a compound of the root for 'ten' ([pi ~ wi]) and the root for 'two' ([nlp]). This suggests a multiplicative or additive compounding strategy for higher numerals, distinct from the 'plus' particle seen in lower numbers.",
+      "source_page": 179,
+      "source_page_end": 179,
+      "source_excerpt": "Support for this latter possibility is seen in the Woccon form Winnop twenty, which can now be analyzed as a compound of [pi ~ wi] ten and [nlp] two.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 13,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon form for 'ten' (Soone noponne) appears to contain a root cognate with Catawba [nopq] 'one', rather than the root found in 'twenty'. This indicates potential variation or error in Lawson's recording of higher numerals, or distinct morphological roots for 'ten' in different contexts.",
+      "source_page": 179,
+      "source_page_end": 179,
+      "source_excerpt": "The Woccon Soone noponne ten shows no relationship to this form, though, and seems to contain a root cognate with Catawba [nopq] one.",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 13,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon form for 'twelve' (Soone nomme) contains the root for 'three', not 'two'. This parallels Lakhota patterns where 'twelve' is formed using 'more than ten' plus 'two' (sam ntpa), but here the root corresponds to three, suggesting a specific morphological rule or recording error regarding the additive component of twelve.",
+      "source_page": 179,
+      "source_page_end": 179,
+      "source_excerpt": "The form Soone nomme twelve clearly contains the root for three, rather than that for two. Examination of another Lakhota pattern for the formulation of higher numerals may help to resolve these problems...",
+      "grammar_lineage": "siouan_comparative",
+      "source_chunk_index": 13,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Eastern Siouan languages, including Woccon and Catawba, are not a distinct subgroup of the Siouan family. Despite geographical continuity, they are distantly related to other Siouan languages and do not form a unique branch separate from trans-Mississippi Siouans.",
+      "source_page": 179,
+      "source_page_end": 179,
+      "source_excerpt": "It has long been recognized that Catawba is but distantly related to the other Siouan languages... do not in any way comprise a distinct subgroup of the family.",
+      "grammar_lineage": "siouan_comparative",
+      "source_chunk_index": 13,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon numerals for 11 and 12 follow a 'ten plus one/two' structure similar to other Siouan languages (e.g., Lakhota). The root for ten is [pi ~ wi]. The form for eleven is 'Tonne hauk pea' (one plus ten) or 'Sonne noponne'. The form for twelve is reconstructed as 'Soone nomme' (ten plus two), though Lawson did not record it directly, inferring it from 'Sonne nomme' (thirteen). The root 'hauk' means 'plus'.",
+      "source_page": 178,
+      "source_page_end": 178,
+      "source_excerpt": "In nearly all Siouan languages the numbers eleven and twelve mean ten plus one and ten plus two, respectively... Lawson recorded two different forms for eleven: Tonne hauk pea... and Sonne noponne... Lawson recorded no word for twelve, the form Sonne nomme meaning thirteen.",
+      "grammar_lineage": "siouan_comparative",
+      "source_chunk_index": 12,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon exhibits two distinct roots for the numeral 'one': 'Tonne' and 'noponne'. 'Tonne' appears in 'Tonne hauk pea' (eleven). 'noponne' appears in 'Sonne noponne' (eleven) and 'Soone noponne' (ten). This suggests potential dialectal variation or semantic distinction, though the text notes Lawson's potential transcription errors regarding seven/eight and twelve.",
+      "source_page": 178,
+      "source_page_end": 178,
+      "source_excerpt": "Second, Woccon had two roots for one, Tonne and noponne. Third, Lawson recorded two different forms for eleven: Tonne hauk pea... and Sonne noponne...",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 12,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon root for 'ten' is [pi ~ wi]. This root appears in the compound for eleven 'Tonne hauk pea' (where 'pea' is likely the ten root) and is compared to Catawba 'picano', Tutelo 'pucka', and Lakhota 'wikcemna'. The text suggests the Woccon [wi-] variant might not be cognate due to unusual sound correspondence, but [pi] is the primary reconstruction.",
+      "source_page": 178,
+      "source_page_end": 178,
+      "source_excerpt": "First, the root for ten is [pi ~ wi] and appears in Tonne hauk pea eleven... Ten: W pi - wi; C picano; T pucka; L wikcemna; Cr pireka. The Lakhota [wi-] is perhaps not cognate...",
+      "grammar_lineage": "proto_siouan_catawban",
+      "source_chunk_index": 12,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon simplifies the Proto-Siouan [*mn] cluster by losing the second element (nasal), resulting in a plain nasal or nasal+vowel sequence. This contrasts with Tutelo, which loses the first element. Evidence: Woccon 'Nam-mee' [nami] for 'two' vs. Catawba [namone], Lakhota [yamni], Omaha [dabdi]. Woccon aligns with Hidatsa and Crow in this simplification pattern.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "[*mn] cluster is clearly shown by such forms as Catawba [namone], Lakhota [yamni], and Omaha [dabdi]. Woccon and Tutelo have both simplified this cluster, but they have done so in different ways: Tutelo... has lost the first element, while Woccon, like Hidatsa and Crow, has lost the second. Thus, Tutelo has [nani], while Woccon has Nam-mee, phonetically [nami].",
+      "grammar_lineage": "proto_siouan",
+      "source_chunk_index": 14,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon is genetically closer to Catawba than to other Siouan languages, sharing 35 probable cognates with Catawba versus only 19 with other Siouan languages. They share common lexical and morphological innovations. This supports grouping Woccon and Catawba together, distinct from the Tutelo-Dakota-Hidatsa cluster.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "The available evidence thus suggests that Woccon is considerably closer to Catawba than it is to any other Siouan language. Most relevant here is the difference in cognate densities: Woccon shares thirty-five probable cognates with Catawba, but only nineteen probable cognates with the other Siouan languages... Woccon and Catawba share a number of common innovations, both lexical and morphological.",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 14,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The reflex of Proto-Siouan [*y] in Catawba has been extended to other Macro-Siouan languages. This suggests a comparative phonological rule where the Proto-Siouan consonant *y corresponds to a specific sound in Catawba, and this correspondence is used to identify cognates or reconstruct forms in other languages within the Macro-Siouan hypothesis.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Catawba sound correspondence, the reflex of Proto-Siouan [*y], has been extended to other Macro-Siouan languages.",
+      "grammar_lineage": "proto_siouan",
+      "source_chunk_index": 16,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Macro-Siouan hypothesis seeks to establish wider genetic relationships among Siouan, Iroquoian, and Caddoan languages. Examination of the Woccon word list with an eye toward these wider genetic relationships can prove productive, implying that Woccon data should be analyzed in the context of Macro-Siouan comparative linguistics.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "The Macro-Siouan hypothesis, which seeks to establish wider genetic relationships... Examination of the Woccon word list with an eye toward wider genetic relationships can also prove productive.",
+      "grammar_lineage": "other_comparative",
+      "source_chunk_index": 16,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon and Catawba are classified as the two divergent members of the Eastern Siouan Subfamily, distinct from the Western Siouan Subfamily. The text notes that Woccon and Catawba are quite divergent from each other, possibly as much as any two Western Siouan languages, yet they form a unique group separate from the rest of the Siouan family.",
+      "source_page": 180,
+      "source_page_end": null,
+      "source_excerpt": "This suggests that the Siouan family should appropriately be divided into only two subfamilies, one containing only Catawba and Woccon as divergent members, the other containing the rest... Woccon and Catawba are quite divergent, probably as much so as any two western Siouan languages.",
+      "grammar_lineage": "proto_siouan_catawban",
+      "source_chunk_index": 15,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon shows no special similarities with Tutelo. Cognate sets reveal that Tutelo and Woccon had quite distinct phonological histories. This lack of similarity supports the separation of Woccon/Catawba from other Siouan branches like Tutelo.",
+      "source_page": 180,
+      "source_page_end": null,
+      "source_excerpt": "As noted above, Woccon also shows no special similarities with Tutelo, and a number of the cognate sets presented in the list in 2 reveal that Tutelo and Woccon had quite distinct phonological histories.",
+      "grammar_lineage": "siouan_comparative",
+      "source_chunk_index": 15,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Eastern Siouan (including Woccon) has preserved old Macro-Siouan roots that were either replaced or semantically shifted in Western Siouan. Uniquely shared lexical items between Woccon and Catawba are apparent in sets for four, goose, dog, corn, wind, smoke, and dead.",
+      "source_page": 180,
+      "source_page_end": null,
+      "source_excerpt": "Eastern Siouan has preserved old Macro-Siouan roots that were either replaced or semantically shifted in Western Siouan... Uniquely shared lexical items are apparent in such sets as those for four, goose, dog, corn, wind, smoke, and dead.",
+      "grammar_lineage": "proto_siouan",
+      "source_chunk_index": 15,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon [r] corresponds with Catawba [n] in cognate forms. This is evidenced by the comparison of Woccon 'Num-perre' (Two) with Catawba 'nqpre/n4pore' and Proto-Siouan '*nwpa'. The text notes this correspondence is consistent with other forms.",
+      "source_page": 182,
+      "source_page_end": 182,
+      "source_excerpt": "Woccon [r] corresponds with Catawba [n] in other forms, as noted above. Two: W Num-perre; C nqpre, n4pore; PS *nwpa...",
+      "grammar_lineage": "proto_siouan_catawban",
+      "source_chunk_index": 18,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon [k] may correspond with Catawba [m] if both are reflexes of an earlier labiovelar stop. This is suggested by the comparison of Woccon 'Ourka' (Bear) with Catawba 'nome?' and Proto-Siouan '*nyakwai?'.",
+      "source_page": 182,
+      "source_page_end": 182,
+      "source_excerpt": "The correspondence of Woccon [k] with Catawba [m] would not be unusual if both were reflexes of an earlier labiovelar stop. Bear: W Ourka; C nome?; S nyakwai?...",
+      "grammar_lineage": "proto_siouan_catawban",
+      "source_chunk_index": 18,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The root for 'arrow' or 'awl' involves the Proto-Siouan root *-iwq(q)- (wire, pin, needle, nail, awl). Woccon 'Wonsh-shee' is compared to Catawba 'wa' and Proto-Siouan '*ma' (likely a typo in source for *iwq or related root, but source lists PS *ma separately). The text links Woccon 'Wonsh-shee' to the concept of arrow/awl.",
+      "source_page": 182,
+      "source_page_end": 182,
+      "source_excerpt": "Arrow, awl: W Wonsh-shee; C wa; PS *ma; B aksapi; L wa; S -iwq(q)- wire, pin, needle, nail, awl; Ca ba? arrow.",
+      "grammar_lineage": "proto_siouan",
+      "source_chunk_index": 18,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon preserves the Proto-Macro-Siouan reflex of *y as [y]. This is attested in forms such as Yonne (firewood), Yau (fire), and Yacunne (fish). This contrasts with Lakhota [ch] and Yuchi [s] or [y], but aligns with Catawba [y] and Biloxi [y].",
+      "source_page": 181,
+      "source_page_end": 181,
+      "source_excerpt": "TABLE 4 SOME REFLEXES OF PROTO-MACRO-SIOUAN [*Y] Siouan. Woccon [y] Examples: 7 Catawba [y] Examples: 8 Biloxi [y] Examples: 6 Lakhota [ch] Examples: 10",
+      "grammar_lineage": "proto_siouan",
+      "source_chunk_index": 17,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "There is a correspondence between initial [wa-] or [ma-] in Woccon and Catawba and initial [hu-] in Proto-North-Caddoan. Examples include Woccon Wawawa (Snow) vs PNC *huna'u?, and Woccon Wattapi untakeer (Star) vs PNC *hu-piri. The text notes that the initial [wa-] is preserved in Caddo and that Proto-North-Caddoan [hu-] is an innovation.",
+      "source_page": 181,
+      "source_page_end": 181,
+      "source_excerpt": "In these three sets we see a correspondence between initial [wa-] or [ma-] in Woccon and Catawba and initial [hu-] in Proto-North-Caddoan; the last set reveals that the initial [wa-] is preserved in Caddo and that Proto-North-Caddoan [hu-] is an innovation.",
+      "grammar_lineage": "other_comparative",
+      "source_chunk_index": 17,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon preserves Macro-Siouan roots for body parts. The root for 'body/flesh' is attested as -yo in Catawba and *yo in Proto-Siouan. While the specific Woccon form is not explicitly listed in the fragment, the context implies Woccon participation in this Macro-Siouan lexical set.",
+      "source_page": 181,
+      "source_page_end": 181,
+      "source_excerpt": "Woccon also preserves Macro-Siouan roots in the following lexical sets: Body: C -yo flesh, meat; PS *yo body, flesh; L cho core, kernel; B yo body, meat;",
+      "grammar_lineage": "proto_siouan",
+      "source_chunk_index": 17,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "pronunciation_notes": [
+    {
+      "text": "The typeface used in the 1709 edition of Lawson's work occasionally allowed letters to 'fill' with ink, causing confusion in transcription. Specifically, 'e' could be confused with 'o', 'h' with 'b', and 'u' with 'n'. However, this filling was usually partial, allowing for correct identification through careful examination.",
+      "source_page": 1,
+      "source_page_end": 1,
+      "source_excerpt": "typeface used in the production of the 1709 edition occasionally allowed letters to 'fill' with ink, making it easy for later editors to confuse e with o, h with b, and u with n. In most cases, howeve",
+      "source_chunk_index": 4,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The phonetic value of Lawson's 'j' in Woccon is an open question. Lawson uses 'y' frequently, while 'j' appears only twice in his Woccon vocabulary. Both letters are infrequent in Tuscarora and Pamlico lists. It is possible that Lawson's 'j' represents [y], as assumed by Adelung, Vater, Gallatin, and Schoolcraft, but this is not definitively proven.",
+      "source_page": 174,
+      "source_page_end": null,
+      "source_excerpt": "The fact that thirty-four of the 143 items... Lawson's orthography uses y a great deal, while j appears only twice. Both letters are very infrequent in the Tuscarora and Pamlico lists. Hence, the phon",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 6,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon simplifies the nasal cluster [mn] to [m]. Some Woccon [r] sounds correspond to Catawba [n].",
+      "source_page": 176,
+      "source_page_end": 176,
+      "source_excerpt": "the simplification of the [mn] cluster to [m] in Woccon and the correspondence of some Woccon [r] to Catawba [n]",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 9,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon word for 'two' is written as 'Nam-mee' but pronounced phonetically as [nami]. This reflects the loss of the second element of the Proto-Siouan [*mn] cluster.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Thus, Tutelo has [nani], while Woccon has Nam-mee, phonetically [nami].",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 14,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "cultural_notes": [
+    {
+      "text": "Following the defeat of the Tuscarora and their allies in 1711-1713, there is no further historical record of the Woccon. It is likely that surviving remnants of the small coastal plain tribes were absorbed by the more populous Tuscarora.",
+      "source_page": 170,
+      "source_page_end": null,
+      "source_excerpt": "Suffice it to say that following the crushing 1711-1713, derives from John Lawson's defeat of the Tuscarora and their allies in 1713, there is no further historical record of the Woccon, and it seems ",
+      "source_chunk_index": 1,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "John Lawson noted a lack of similarity among Woccon, Tuscarora, and Pamlico languages. He observed that the speech of the Tuscarora and Woccon differed in every word except one, despite the tribes living within two leagues of each other.",
+      "source_page": 170,
+      "source_page_end": null,
+      "source_excerpt": "Lawson noted the lack of similarity among the three languages... the differences between Woccon and Tuscarora having struck him with particular... 'It is wonderful, what has occasion'd s many differen",
+      "source_chunk_index": 1,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon is recognized as related to Catawba, a Siouan language of the Carolina Piedmont. Tuscarora and Pamlico are Iroquoian and Algonquian respectively, distinct from the Woccon family.",
+      "source_page": 1,
+      "source_page_end": null,
+      "source_excerpt": "Tuscarora and Pamlico the Woccons have accordingly been designated as belonging to the same family of languages... while Woccon was early recognized to be related to Catawba, a Siouan language of the ",
+      "source_chunk_index": 2,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Adelung and Vater (1816) attempted to relate Woccon with Catawba, noting similarities in words for 'water' and others, though later analysis suggests their evidence was weak (3 similarities out of 8 comparisons) and contained transcription errors.",
+      "source_page": 1,
+      "source_page_end": null,
+      "source_excerpt": "The first attempt to relate Woccon with Catawba was that of Adelung and Vater in 1816... Adelung and Vater based their suggestion of relationship on three similarities out of eight possible comparison",
+      "source_chunk_index": 2,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Schoolcraft (1855) reproduced Lawson's vocabularies but introduced significant transcription errors. He also presented a list of comparisons between Woccon and Catawba, marking ten pairs as 'Coincidences', though the basis for this selection is unclear.",
+      "source_page": 1,
+      "source_page_end": null,
+      "source_excerpt": "Lawson's vocabularies... were reproduced by Schoolcraft in 1855, but with a number of significant errors in transcription... Schoolcraft also presented a list of comparisons between Woccon and Catawba",
+      "source_chunk_index": 2,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The name 'Tooptatmeer' refers to the second of the two Woccon villages. The meaning of the complete name is not apparent from the available data.",
+      "source_page": 175,
+      "source_page_end": 175,
+      "source_excerpt": "This root may also appear in the name Tooptatmeer, the second of the two Woccon villages. As before, the meaning of the complete name is not apparent.",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Tuscarora were linguistically dominant on the coastal plain. They were the most numerous nation in North Carolina, and their tongue served as the lingua franca of the country. Other nations, being fewer in number and less powerful, were scorned by the Tuscarora if they attempted to trade or treat in any other tongue but the Tuscarora language.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "He also made the point that the Tuscarora were linguistically dominant on the coastal plain... the most powerful Nation of these Savages scorns to treat or trade with any others (of fewer Numbers and ",
+      "source_chunk_index": 8,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "audit": {
+    "raw_lexicon_count": 136,
+    "kept_lexicon_count": 107,
+    "dropped_missing_fields": [],
+    "dropped_duplicates": [
+      {
+        "woccon": "Yicau",
+        "english": "old woman",
+        "reason": "duplicate_woccon_and_english"
+      },
+      {
+        "woccon": "Punnum-punne",
+        "english": "Four",
+        "reason": "duplicate_woccon_and_english"
+      },
+      {
+        "woccon": "Cose",
+        "english": "corn",
+        "reason": "duplicate_woccon_and_english"
+      },
+      {
+        "woccon": "Reheshiwau",
+        "english": "afraid",
+        "reason": "duplicate_woccon_and_english"
+      },
+      {
+        "woccon": "Yau",
+        "english": "Fire",
+        "reason": "duplicate_woccon_and_english"
+      },
+      {
+        "woccon": "Wonsh-shee",
+        "english": "awl or needle",
+        "reason": "duplicate_woccon_and_english"
+      },
+      {
+        "woccon": "Wee",
+        "english": "Knife",
+        "reason": "duplicate_woccon_and_english"
+      },
+      {
+        "woccon": "Yauta",
+        "english": "Red",
+        "reason": "duplicate_woccon_and_english"
+      },
+      {
+        "woccon": "Wittapare",
+        "english": "Sun",
+        "reason": "duplicate_woccon_and_english"
+      },
+      {
+        "woccon": "Nam-mee",
+        "english": "Three",
+        "reason": "duplicate_woccon_and_english"
+      },
+      {
+        "woccon": "Wawawa",
+        "english": "Snow",
+        "reason": "duplicate_woccon_and_english"
+      },
+      {
+        "woccon": "Tonne",
+        "english": "one",
+        "reason": "duplicate_woccon_and_english"
+      },
+      {
+        "woccon": "Soone noponne",
+        "english": "ten",
+        "reason": "duplicate_woccon_and_english"
+      },
+      {
+        "woccon": "Num-perre",
+        "english": "two",
+        "reason": "duplicate_woccon_and_english"
+      },
+      {
+        "woccon": "Nam-mee",
+        "english": "three",
+        "reason": "duplicate_woccon_and_english"
+      },
+      {
+        "woccon": "Tonne",
+        "english": "one",
+        "reason": "duplicate_woccon_and_english"
+      },
+      {
+        "woccon": "Winnop",
+        "english": "twenty",
+        "reason": "duplicate_woccon_and_english"
+      },
+      {
+        "woccon": "hauk",
+        "english": "plus",
+        "reason": "duplicate_woccon_and_english"
+      },
+      {
+        "woccon": "Soone noponne",
+        "english": "ten",
+        "reason": "duplicate_woccon_and_english"
+      },
+      {
+        "woccon": "Soone nomme",
+        "english": "twelve",
+        "reason": "duplicate_woccon_and_english"
+      },
+      {
+        "woccon": "Poppe",
+        "english": "Head",
+        "reason": "duplicate_woccon_and_english"
+      },
+      {
+        "woccon": "Num-perre",
+        "english": "Two",
+        "reason": "duplicate_woccon_and_english"
+      },
+      {
+        "woccon": "Nam-mee",
+        "english": "Three",
+        "reason": "duplicate_woccon_and_english"
+      },
+      {
+        "woccon": "Yau",
+        "english": "Fire",
+        "reason": "duplicate_woccon_and_english"
+      },
+      {
+        "woccon": "Wawawa",
+        "english": "Snow",
+        "reason": "duplicate_woccon_and_english"
+      },
+      {
+        "woccon": "Wattapi untakeer",
+        "english": "Star",
+        "reason": "duplicate_woccon_and_english"
+      },
+      {
+        "woccon": "Yacunne",
+        "english": "Fish",
+        "reason": "duplicate_woccon_and_english"
+      },
+      {
+        "woccon": "ya-",
+        "english": "Water",
+        "reason": "duplicate_woccon_and_english"
+      },
+      {
+        "woccon": "Yauh",
+        "english": "Road",
+        "reason": "duplicate_woccon_and_english"
+      }
+    ],
+    "dropped_non_dict": 0,
+    "kept_catawba_count": 0
+  }
+}

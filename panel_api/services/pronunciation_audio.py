@@ -170,6 +170,59 @@ def manifest_entry_for_pronunciation(
     return entry if isinstance(entry, dict) else None
 
 
+def _manifest_clip_is_usable(
+    entry: dict[str, Any],
+    audio_dir: Path | None = None,
+) -> bool:
+    filename = entry.get("filename")
+    if not filename or not (entry.get("pronunciation") or "").strip():
+        return False
+    return audio_file_path(str(filename), audio_dir).is_file()
+
+
+def manifest_guides_for_labels(
+    *,
+    woccon: str | None = None,
+    english: str | None = None,
+    audio_dir: Path | None = None,
+) -> list[str]:
+    """
+    Pronunciation guides from pre-generated clips matching english and/or woccon.
+
+    English gloss matches are listed first so near-homophones (roosome/acorns vs
+    roosomme/soft) resolve to the clip for the requested meaning.
+    """
+    eng_l = (english or "").strip().lower()
+    woc_l = (woccon or "").strip().lower()
+    if not eng_l and not woc_l:
+        return []
+
+    manifest = load_manifest(audio_dir)
+    eng_guides: list[str] = []
+    woc_guides: list[str] = []
+    seen: set[str] = set()
+
+    def add(bucket: list[str], guide: str) -> None:
+        key = guide.casefold()
+        if key in seen:
+            return
+        seen.add(key)
+        bucket.append(guide)
+
+    for entry in manifest.get("entries", {}).values():
+        if not isinstance(entry, dict) or not _manifest_clip_is_usable(entry, audio_dir):
+            continue
+        guide = str(entry.get("pronunciation") or "").strip()
+        e = (entry.get("english") or "").strip().lower()
+        w = (entry.get("woccon") or "").strip().lower()
+        if eng_l and e == eng_l:
+            add(eng_guides, guide)
+        elif woc_l and w == woc_l:
+            add(woc_guides, guide)
+
+    return eng_guides + woc_guides
+
+
 def pronunciation_audio_url(pronunciation: str | None) -> str | None:
     """Relative API path when a pre-generated clip exists for this guide."""
     resolved = resolve_pronunciation_with_audio(pronunciation)

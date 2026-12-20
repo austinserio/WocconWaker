@@ -1,12 +1,36 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { api, getToken, LexiconEntry, LexiconListResponse, MergedSource, RulesCaptureAudit, SourceDocument } from "../api";
+import { api, getToken, LexiconEntry, LexiconListResponse, MergedSource, RulesCaptureAudit, SourceDocument, StagingSyncResponse } from "../api";
 import { ExtractionFocusPicker, ExtractionFocusValue } from "../components/ExtractionFocusPicker";
 import { ExtractionBadges } from "../components/ExtractionBadges";
 import { LexiconEntryCard } from "../components/LexiconEntryCard";
 import { EmptyState, PageHeader, Spinner } from "../components/ui";
 import { Taxonomy } from "../taxonomy";
 import { useAuth } from "../context/AuthContext";
+
+function SourceTypeBadge({ sourceType }: { sourceType: string }) {
+  const labels: Record<string, string> = {
+    catawba_staging: "Catawba staging",
+    woccon_staging: "Woccon staging",
+    context_staging: "Context staging",
+    drive_link: "Drive",
+    upload: "Upload",
+    seed: "Seed",
+    vocab_base: "Vocab base",
+    pronunciation_guide: "Pronunciation",
+  };
+  const label = labels[sourceType] || sourceType;
+  const styles: Record<string, string> = {
+    catawba_staging: "border-amber-500/30 text-amber-200",
+    woccon_staging: "border-sky-500/30 text-sky-200",
+    context_staging: "border-slate-500/30 text-slate-300",
+  };
+  return (
+    <span className={`badge border text-xs ${styles[sourceType] ?? "border-render-border text-render-subtle"}`}>
+      {label}
+    </span>
+  );
+}
 
 function StatusPill({ status }: { status: string }) {
   const styles: Record<string, string> = {
@@ -347,6 +371,78 @@ function isNoTextFailure(doc: SourceDocument): boolean {
   return doc.status === "failed" && /no text extracted/i.test(doc.error_message ?? "");
 }
 
+async function openAuthenticatedDocumentUrl(path: string, fallbackFilename: string): Promise<void> {
+  const token = getToken();
+  const res = await fetch(path, {
+    headers: token ? { Authorization: `Bearer ${token}` } : {},
+  });
+  if (!res.ok) {
+    let detail = `Could not open file (${res.status})`;
+    try {
+      const body = await res.json();
+      if (body?.detail) detail = typeof body.detail === "string" ? body.detail : detail;
+    } catch {
+      /* ignore */
+    }
+    window.alert(detail);
+    return;
+  }
+  if (res.redirected) {
+    window.open(res.url, "_blank");
+    return;
+  }
+  const blob = await res.blob();
+  const url = URL.createObjectURL(blob);
+  window.open(url, "_blank");
+}
+
+function DocumentActions({ doc }: { doc: SourceDocument }) {
+  const isCatawbaStaging = doc.source_type === "catawba_staging";
+  const showPdf = doc.has_pdf || Boolean(doc.source_url);
+  const showStaging = doc.has_staging || Boolean(doc.staging_path);
+
+  return (
+    <div className="flex flex-wrap gap-2 shrink-0">
+      {doc.source_url && (
+        <a
+          href={doc.source_url}
+          target="_blank"
+          rel="noreferrer"
+          className="btn-secondary text-xs py-1.5 px-3"
+        >
+          Drive
+        </a>
+      )}
+      {showStaging && (
+        <button
+          type="button"
+          className="btn-secondary text-xs py-1.5 px-3"
+          onClick={() => openAuthenticatedDocumentUrl(`/api/documents/${doc.id}/staging`, `${doc.title}.json`)}
+        >
+          Staging
+        </button>
+      )}
+      {isCatawbaStaging && (
+        <Link
+          to={`/dictionary?lang=catawba&doc=${doc.id}`}
+          className="btn-secondary text-xs py-1.5 px-3"
+        >
+          Lexicon
+        </Link>
+      )}
+      {showPdf && (
+        <button
+          type="button"
+          className="btn-secondary text-xs py-1.5 px-3"
+          onClick={() => openAuthenticatedDocumentUrl(`/api/documents/${doc.id}/file`, doc.title)}
+        >
+          PDF
+        </button>
+      )}
+    </div>
+  );
+}
+
 function MergedSourceRow({
   source,
   onDeleted,
@@ -540,7 +636,7 @@ function RegularDocCard({
           <div className="flex flex-wrap items-center gap-2 mt-2">
             <StatusPill status={doc.status} />
             <ExtractionMethodBadge method={doc.text_extraction_method} />
-            <span className="text-xs text-render-subtle">{doc.source_type}</span>
+            <SourceTypeBadge sourceType={doc.source_type} />
             <span className="text-xs text-render-subtle">
               {new Date(doc.created_at).toLocaleString()}
             </span>
@@ -563,37 +659,7 @@ function RegularDocCard({
             </div>
           )}
         </div>
-        <div className="flex gap-2 shrink-0">
-          {doc.source_url && (
-            <a
-              href={doc.source_url}
-              target="_blank"
-              rel="noreferrer"
-              className="btn-secondary text-xs py-1.5 px-3"
-            >
-              Drive
-            </a>
-          )}
-          <button
-            type="button"
-            className="btn-secondary text-xs py-1.5 px-3"
-            onClick={async () => {
-              const token = getToken();
-              const res = await fetch(`/api/documents/${doc.id}/file`, {
-                headers: token ? { Authorization: `Bearer ${token}` } : {},
-              });
-              if (res.redirected) {
-                window.open(res.url, "_blank");
-                return;
-              }
-              const blob = await res.blob();
-              const url = URL.createObjectURL(blob);
-              window.open(url, "_blank");
-            }}
-          >
-            File
-          </button>
-        </div>
+        <DocumentActions doc={doc} />
       </div>
       {alternates.length > 0 && (
         <div>
@@ -623,10 +689,22 @@ function RegularDocCard({
 export default function Library() {
   const [docs, setDocs] = useState<SourceDocument[]>([]);
   const [audit, setAudit] = useState<RulesCaptureAudit | null>(null);
+  const [syncing, setSyncing] = useState(false);
+  const { isAdmin } = useAuth();
 
   const load = () => {
     api<SourceDocument[]>("/documents").then(setDocs);
     api<RulesCaptureAudit>("/admin/rules-capture-audit").then(setAudit).catch(() => setAudit(null));
+  };
+
+  const syncStaging = async () => {
+    setSyncing(true);
+    try {
+      await api<StagingSyncResponse>("/admin/staging/sync", { method: "POST" });
+      load();
+    } finally {
+      setSyncing(false);
+    }
   };
 
   useEffect(() => {
@@ -652,15 +730,31 @@ export default function Library() {
   const pronunciationGuides = wocconDocs.filter(
     (d) => d.source_type === "pronunciation_guide" && !d.is_vocab_base
   );
+  const wocconStagingDocs = wocconDocs.filter((d) => d.source_type === "woccon_staging");
   const otherDocs = wocconDocs.filter(
-    (d) => !d.is_vocab_base && d.source_type !== "pronunciation_guide"
+    (d) =>
+      !d.is_vocab_base &&
+      d.source_type !== "pronunciation_guide" &&
+      d.source_type !== "woccon_staging"
   );
 
   return (
     <div>
       <PageHeader
         title="Source library"
-        subtitle="Uploaded and ingested scholarship documents. The definitive vocabulary list is pinned at the top."
+        subtitle="Uploaded and ingested scholarship documents. Staging JSON files from Drive ingest appear here automatically."
+        action={
+          isAdmin ? (
+            <button
+              type="button"
+              onClick={syncStaging}
+              disabled={syncing}
+              className="btn-secondary text-xs py-1.5 px-3"
+            >
+              {syncing ? "Syncing staging…" : "Sync staging files"}
+            </button>
+          ) : undefined
+        }
       />
 
       {docs.length === 0 ? (
@@ -679,12 +773,30 @@ export default function Library() {
             ))}
           </ul>
 
+          {wocconStagingDocs.length > 0 && (
+            <section className="mt-10">
+              <h2 className="text-lg font-semibold text-render-text">Woccon staging sources</h2>
+              <p className="mt-1 mb-3 text-sm text-render-muted">
+                One library card per Woccon ingest staging JSON (local Drive extract output).
+              </p>
+              <ul className="space-y-3">
+                {wocconStagingDocs.map((d) => (
+                  <RegularDocCard key={d.id} doc={d} onSaved={load} onDeleted={load} audit={audit} />
+                ))}
+              </ul>
+            </section>
+          )}
+
           {comparativeDocs.length > 0 && (
             <section className="mt-10">
-              <h2 className="text-lg font-semibold text-slate-800">Catawba comparative sources</h2>
-              <p className="mt-1 mb-3 text-sm text-slate-600">
-                Catawba-language material. Used as comparative evidence for reconstruction only —
-                these never contribute entries to the Woccon lexicon.
+              <h2 className="text-lg font-semibold text-render-text">Catawba comparative sources</h2>
+              <p className="mt-1 mb-3 text-sm text-render-muted">
+                Catawba-language material from <code className="text-xs">catawba_staging/</code>. Used as
+                comparative evidence for reconstruction only — review entries under{" "}
+                <Link to="/pending" className="text-amber-200 hover:underline">
+                  Pending → Catawba lexicon
+                </Link>
+                .
               </p>
               <ul className="space-y-3">
                 {comparativeDocs.map((d) => (
@@ -696,8 +808,8 @@ export default function Library() {
 
           {contextDocs.length > 0 && (
             <section className="mt-10">
-              <h2 className="text-lg font-semibold text-slate-800">Non-linguistic context</h2>
-              <p className="mt-1 mb-3 text-sm text-slate-600">
+              <h2 className="text-lg font-semibold text-render-text">Non-linguistic context</h2>
+              <p className="mt-1 mb-3 text-sm text-render-muted">
                 Tribal history, governance, and community material. No vocabulary is extracted
                 from these documents.
               </p>

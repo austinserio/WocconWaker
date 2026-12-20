@@ -1,0 +1,61 @@
+{
+  "source_path": "Catawba Language/Catawba Language_Barton-NewViewsOfTheOriginOfTheTribesAndNationsOfAmerica-1798.pdf",
+  "source_url": null,
+  "content_language": "catawba",
+  "lexicon_entries": [],
+  "grammar_notes": [],
+  "pronunciation_notes": [],
+  "cultural_notes": [
+    {
+      "text": "The Katahba (Catawba) were once a considerable nation. Their country was bounded on the north and northeast by North-Carolina; on the east and south by South-Carolina; and about southwest by the nation of the Cheerake. About twenty-five years ago, their chief settlement was about one hundred and forty miles from the Cheerake, and about two hundred miles distant from Charleston. In the infancy of the settlement of South-Carolina, the Katahba could muster fifteen hundred fighting men. About the year 1743, this nation consisted of almost four hundred warriors, of above twenty different dialects.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "The Katahba (Catawba) were once a considerable nation. Their country was bounded on the north and northeast by North-Car",
+      "source_chunk_index": 41,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Katahba have an anniversary meeting intended to commemorate their former greatness.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "I am informed,* that the Katahba have an an- niverfary meeting, intended to commemorate their former greatnefs.",
+      "source_chunk_index": 42,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Katahba practiced artificial head shaping by strong compression on their children, though this practice had fallen into disuse by the late 18th century.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "The Katahba are among the number of thofe American tribes who gave an artificial fhape, by means of a ftrong compreffion, to the heads of their children. This pra&ice among the Katahba has, I believe,",
+      "source_chunk_index": 42,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The author states: 'I have not been able to procure any words in the language of the Katahba; nor can I fay with confidence to which of the American languages, the language of this nation is moft nearly allied.' The author conjectures that the Katahba speak a dialect of the Chikkafah or Choktah language, citing Adair's description of their language as 'mixed'.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "I have not been able to procure any words in the language of the Katahba; nor can I fay with confidence to which of the American languages, the language of this nation is moft nearly allied. I have fo",
+      "source_chunk_index": 53,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "catawba_entries": [],
+  "audit": {
+    "raw_lexicon_count": 0,
+    "kept_lexicon_count": 0,
+    "dropped_missing_fields": [],
+    "dropped_duplicates": [],
+    "dropped_non_dict": 0,
+    "kept_catawba_count": 0,
+    "quarantined_catawba": {
+      "reason": "Barton 1798 comparative tables: Katawba column empty; extracted forms are Muscogee/Woccon/other, not Catawba",
+      "count": 17,
+      "quarantine_path": "data/quarantine/Catawba Language_Catawba Language_Barton-NewViewsOfTheOriginOfTheTribesAndNationsOfAmerica-1798.pdf_catawba_entries.json",
+      "fix": "Re-extract only if a genuine Katawba wordlist source is identified; do not treat Barton table glosses as catawba"
+    }
+  }
+}

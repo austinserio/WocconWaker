@@ -1,365 +1,318 @@
 {
   "source_path": "Documentation of Woccon Words",
   "source_url": "https://drive.google.com/file/d/1GeBNwmjOCONZprzcrxg1IMlx9i2ILJWqfuPmKC5hIzg/view",
+  "content_language": "woccon",
   "lexicon_entries": [
     {
       "woccon": "tonne",
       "english": "One",
-      "pos": "num",
+      "pos": "numeral",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "One: tonne",
+      "extraction_method": "merged",
+      "source_section": "lawson",
+      "source_chunk_index": 4,
       "source": "community_drive"
     },
     {
       "woccon": "num-perre",
       "english": "Two",
-      "pos": "num",
+      "pos": "numeral",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Two: num-perre",
+      "extraction_method": "merged",
+      "source_section": "lawson",
+      "source_chunk_index": 3,
       "source": "community_drive"
     },
     {
       "woccon": "nam-mee",
       "english": "Three",
-      "pos": "num",
+      "pos": "numeral",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Three: nam-mee",
+      "extraction_method": "merged",
+      "source_section": "lawson",
+      "source_chunk_index": 3,
       "source": "community_drive"
     },
     {
       "woccon": "punnum-punne",
       "english": "Four",
-      "pos": "num",
+      "pos": "numeral",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Four: punnum-punne",
+      "extraction_method": "merged",
+      "source_section": "lawson",
+      "source_page": 173,
+      "source_chunk_index": 3,
       "source": "community_drive"
     },
     {
       "woccon": "webtau",
       "english": "Five",
-      "pos": "num",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Five: webtau",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "is-sto",
       "english": "Six",
-      "pos": "num",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Six: is-sto",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "nommis-sau",
       "english": "Seven",
-      "pos": "num",
+      "pos": "numeral",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Seven: nommis-sau",
+      "extraction_method": "merged",
+      "source_section": "lawson",
+      "source_chunk_index": 3,
       "source": "community_drive"
     },
     {
       "woccon": "nupsau",
       "english": "Eight",
-      "pos": "num",
+      "pos": "numeral",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Eight: nupsau",
+      "extraction_method": "merged",
+      "source_section": "lawson",
+      "source_chunk_index": 3,
       "source": "community_drive"
     },
     {
       "woccon": "weihere",
       "english": "Nine",
-      "pos": "num",
+      "pos": "numeral",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Nine: weihere",
+      "extraction_method": "merged",
+      "source_section": "lawson",
+      "source_chunk_index": 4,
       "source": "community_drive"
     },
     {
       "woccon": "soone noponne",
       "english": "Ten",
-      "pos": "num",
+      "pos": "numeral",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Ten: soone noponne",
+      "extraction_method": "merged",
+      "source_section": "lawson",
+      "source_chunk_index": 4,
       "source": "community_drive"
     },
     {
       "woccon": "Tonne hauk pea",
       "english": "Eleven",
-      "pos": "num",
+      "pos": "numeral",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Eleven: Tonne hauk pea",
+      "extraction_method": "merged",
+      "source_section": "lawson",
+      "source_chunk_index": 4,
       "source": "community_drive"
     },
     {
       "woccon": "soone nomme",
       "english": "Twelve",
-      "pos": "num",
+      "pos": "numeral",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Twelve: soone nomme",
+      "extraction_method": "merged",
+      "source_section": "lawson",
+      "source_chunk_index": 4,
       "source": "community_drive"
     },
     {
       "woccon": "winnop",
       "english": "Twenty",
-      "pos": "num",
+      "pos": "numeral",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Twenty: winnop",
+      "extraction_method": "merged",
+      "source_section": "lawson",
+      "source_chunk_index": 4,
       "source": "community_drive"
     },
     {
       "woccon": "yup-se",
       "english": "Rum",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Rum: yup-se",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "roo-iune",
       "english": "Blankets",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Blankets: roo-iune",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "waurraupa",
       "english": "White",
-      "pos": "adj",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "White: waurraupa",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "Yauta",
       "english": "Red",
-      "pos": "adj",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Red: Yauta",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "yah-testea",
       "english": "Black/Blue",
-      "pos": "adj",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Black/Blue: yah-testea",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "rooeyam",
       "english": "Gunpowder",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Gunpowder: rooeyam",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "week",
       "english": "Shot",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Shot: week",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "tau-unta winnik",
       "english": "Axe",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Axe: tau-unta winnik",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "wee",
       "english": "Knife",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Knife: wee",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "uu-coone",
       "english": "Tobacco",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Tobacco: uu-coone",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "Tacca pitteneer",
       "english": "Shirt",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Shirt: Tacca pitteneer",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "wee-kessoo",
       "english": "Shoes",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Shoes: wee-kessoo",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "intome-posswa",
       "english": "Hat",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Hat: intome-posswa",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "yau",
       "english": "Fire",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Fire: yau",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "ejau",
       "english": "Water",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Water: ejau",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "rummissau",
       "english": "Coat",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Coat: rummissau",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "wonsh-shee",
       "english": "Awl/Needle",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Awl/Needle: wonsh-shee",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -367,23 +320,19 @@
       "english": "A Hoe",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A Hoe: rooe-pau",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "whooyeonne",
       "english": "Paint",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Paint: whooyeonne",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -391,59 +340,50 @@
       "english": "Roanoak",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Roanoak: rummaer",
+      "extraction_method": "merged",
+      "source_section": "lawson",
+      "source_chunk_index": 4,
       "source": "community_drive"
     },
     {
       "woccon": "erroco",
       "english": "Peak",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Peak: erroco",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "wittape",
       "english": "Gun",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Gun: wittape",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "noonkosso",
       "english": "Gunlock",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Gunlock: noonkosso",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "matt-teer",
       "english": "Flints",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Flints: matt-teer",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -451,35 +391,29 @@
       "english": "A flap",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A flap: rhooeyau",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "Wee-kau",
       "english": "Belt",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Belt: Wee-kau",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "toc-koor",
       "english": "Scissors/Tobacco tongues",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Scissors/Tobacco tongues: toc-koor",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -487,59 +421,50 @@
       "english": "Kettle",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Kettle: tooseawau",
+      "extraction_method": "merged",
+      "source_section": "lawson",
+      "source_chunk_index": 7,
       "source": "community_drive"
     },
     {
       "woccon": "roosomme",
       "english": "Acorns",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Acorns: roosomme",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "Hooheh",
       "english": "Pine Tree",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Pine Tree: Hooheh",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "winsohore",
       "english": "Englishman",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Englishman: winsohore",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "yauh-he",
       "english": "Indians",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Indians: yauh-he",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -547,143 +472,119 @@
       "english": "A horse",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A horse: yenwetoa",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "nommewarraupau",
       "english": "Swine",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Swine: nommewarraupau",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "itto",
       "english": "Moss",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Moss: itto",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "teep",
       "english": "Raw undressed skin",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Raw undressed skin: teep",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "rookau",
       "english": "Buckskin",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Buckskin: rookau",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "wisto",
       "english": "Fawn-skin",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Fawn-skin: wisto",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "eureka",
       "english": "Bear-skin",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Bear-skin: eureka",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "hannatockore",
       "english": "Fox-skin",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Fox-skin: hannatockore",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "author",
       "english": "Raccoon-skin",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Raccoon-skin: author",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "yahoo",
       "english": "Squirrel-skin",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Squirrel-skin: yahoo",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "wattau",
       "english": "Panther-skin",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Panther-skin: wattau",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "tire kiro",
       "english": "Wolf",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Wolf: tire kiro",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -691,23 +592,20 @@
       "english": "Mink",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Mink: soccon",
+      "extraction_method": "merged",
+      "source_section": "lawson",
+      "source_chunk_index": 7,
       "source": "community_drive"
     },
     {
       "woccon": "wetkes",
       "english": "Otter",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Otter: wetkes",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -715,47 +613,41 @@
       "english": "A mat",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A mat: soppepepor",
+      "extraction_method": "merged",
+      "source_section": "lawson",
+      "source_page": 233,
+      "source_chunk_index": 5,
       "source": "community_drive"
     },
     {
       "woccon": "rookeppa",
       "english": "Basket",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Basket: rookeppa",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "soppe",
       "english": "Feathers",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Feathers: soppe",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "rauhau",
       "english": "Dressed Skin",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Dressed Skin: rauhau",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -763,11 +655,9 @@
       "english": "A Turkey",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A Turkey: yauta",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -775,11 +665,9 @@
       "english": "A duck",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A duck: welka",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -787,47 +675,39 @@
       "english": "A king",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A king: roamore",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "yendare",
       "english": "Fat",
-      "pos": "adj",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Fat: yendare",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "roosomme",
       "english": "Soft",
-      "pos": "adj",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Soft: roosomme",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "itte teraugh",
       "english": "Hard/Heavy",
-      "pos": "adj",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Hard/Heavy: itte teraugh",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -835,11 +715,9 @@
       "english": "A rope",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A rope: trauhe",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -847,11 +725,9 @@
       "english": "A pestle",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A pestle: Miyau",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -859,11 +735,9 @@
       "english": "A mortar",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A mortar: yossoe",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -871,35 +745,30 @@
       "english": "Old Woman",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Old Woman: yicau",
+      "extraction_method": "merged",
+      "source_section": "lawson",
+      "source_chunk_index": 7,
       "source": "community_drive"
     },
     {
       "woccon": "Yecauau",
       "english": "Wife",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Wife: Yecauau",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "weetipsa",
       "english": "Fishgig",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Fishgig: weetipsa",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -907,11 +776,9 @@
       "english": "A comb",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A comb: sacketoome posswa",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -919,83 +786,69 @@
       "english": "A head",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A head: poppe",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "tumme",
       "english": "Hair",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Hair: tumme",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "yenrauhe",
       "english": "Brother",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Brother: yenrauhe",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "roocauwa",
       "english": "Homine",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Homine: roocauwa",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "ikettau",
       "english": "Bread",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Bread: ikettau",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "cose",
       "english": "Corn",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Corn: cose",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "coosauk",
       "english": "Peas",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Peas: coosauk",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -1003,23 +856,19 @@
       "english": "A bag",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A bag: ekoocromon",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "yacunne",
       "english": "Fish",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Fish: yacunne",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -1027,47 +876,39 @@
       "english": "A louse",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A louse: eppesyau",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "wauk",
       "english": "Potatoes",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Potatoes: wauk",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "yonne",
       "english": "Wood",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Wood: yonne",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "ouke",
       "english": "House",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "House: ouke",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -1075,11 +916,9 @@
       "english": "A cow",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A cow: noppinjure",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -1087,11 +926,9 @@
       "english": "A snake",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A snake: yau-hauk",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -1099,11 +936,9 @@
       "english": "A rat",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A rat: wittau",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -1111,11 +946,9 @@
       "english": "A goose",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A goose: auhaun",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -1123,23 +956,19 @@
       "english": "A swan",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A swan: after",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "monwittetau",
       "english": "Alligator",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Alligator: monwittetau",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -1147,11 +976,9 @@
       "english": "A crab",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A crab: wunneau",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -1159,11 +986,9 @@
       "english": "A canoe",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A canoe: watt",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -1171,11 +996,9 @@
       "english": "A box",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A box: yopoonitsa",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -1183,11 +1006,9 @@
       "english": "A bowl",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A bowl: cotsoo",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -1195,11 +1016,9 @@
       "english": "A spoon",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A spoon: cotsau",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -1207,35 +1026,29 @@
       "english": "A path",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A path: yauh",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "wittapare",
       "english": "Sun/Moon",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Sun/Moon: wittapare",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "Yuncor",
       "english": "Wind",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Wind: Yuncor",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -1243,35 +1056,29 @@
       "english": "A star",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A star: wattapi untakeer",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "yawowa",
       "english": "Rain",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Rain: yawowa",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "yantoha",
       "english": "Night",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Night: yantoha",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -1279,11 +1086,9 @@
       "english": "A rundlet",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A rundlet: ynpyupseunne",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -1291,11 +1096,9 @@
       "english": "A turd",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A turd: pulawa",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -1303,23 +1106,19 @@
       "english": "A fart",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A fart: pautyau",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "Rummissauwoune",
-      "english": "Button",
+      "english": "A button",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A button: Rummissauwoune",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -1327,11 +1126,10 @@
       "english": "Breeches",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Breeches: rooeyaukitte",
+      "extraction_method": "merged",
+      "source_section": "lawson",
+      "source_chunk_index": 4,
       "source": "community_drive"
     },
     {
@@ -1339,71 +1137,61 @@
       "english": "Stockings",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Stockings: rooesoo possoo",
+      "extraction_method": "merged",
+      "source_section": "lawson",
+      "source_page": 234,
+      "source_chunk_index": 5,
       "source": "community_drive"
     },
     {
       "woccon": "waukhaway",
       "english": "Day",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Day: waukhaway",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "rockcumne",
       "english": "Mad",
-      "pos": "adj",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Mad: rockcumne",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "roocheha",
       "english": "Angry",
-      "pos": "adj",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Angry: roocheha",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "Reheshiwau",
       "english": "Afraid",
-      "pos": "adj",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Afraid: Reheshiwau",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "too-she",
       "english": "Smoak",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Smoak: too-she",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -1411,11 +1199,9 @@
       "english": "A dog",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A dog: tauhhe",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
@@ -1423,107 +1209,95 @@
       "english": "A reed",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "A reed: weekwonne",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "sek",
       "english": "Lightwood",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Lightwood: sek",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "kittape",
       "english": "Tomorrow",
-      "pos": "noun",
+      "pos": "unknown",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 1,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
+      "source_excerpt": "Tomorrow: kittape",
+      "extraction_method": "parser",
+      "source_section": "lawson",
       "source": "community_drive"
     },
     {
       "woccon": "yauka",
       "english": "A little while ago",
-      "pos": "phrase",
+      "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "A little while ago: yauka",
+      "extraction_method": "merged",
+      "source_section": "lawson",
       "source_chunk_index": 2,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
       "source": "community_drive"
     },
     {
       "woccon": "yottoha",
       "english": "Yesterday",
-      "pos": "adverb",
+      "pos": "adv",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "Yesterday: yottoha",
+      "extraction_method": "merged",
+      "source_section": "lawson",
       "source_chunk_index": 2,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
       "source": "community_drive"
     },
     {
       "woccon": "Tontarinte",
       "english": "How many",
-      "pos": "interrogative",
+      "pos": "pron",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "How many: Tontarinte",
+      "extraction_method": "merged",
+      "source_section": "lawson",
       "source_chunk_index": 2,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
       "source": "community_drive"
     },
     {
       "woccon": "quauke",
       "english": "Will you go along with me",
-      "pos": "phrase",
+      "pos": "verb",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "Will you go along with me: quauke",
+      "extraction_method": "merged",
+      "source_section": "lawson",
       "source_chunk_index": 2,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
       "source": "community_drive"
     },
     {
       "woccon": "yuppa me",
       "english": "Go you",
-      "pos": "imperative phrase",
+      "pos": "verb",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "Go you: yuppa me",
+      "extraction_method": "merged",
+      "source_section": "lawson",
       "source_chunk_index": 2,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
       "source": "community_drive"
     },
     {
       "woccon": "mothei",
       "english": "Give it to me",
-      "pos": "imperative phrase",
+      "pos": "verb",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "Give it to me: mothei",
+      "extraction_method": "merged",
+      "source_section": "lawson",
       "source_chunk_index": 2,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
       "source": "community_drive"
     },
     {
@@ -1531,11 +1305,10 @@
       "english": "That’s all",
       "pos": "phrase",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "That’s all: cuttaune",
+      "extraction_method": "merged",
+      "source_section": "lawson",
       "source_chunk_index": 2,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
       "source": "community_drive"
     },
     {
@@ -1543,23 +1316,21 @@
       "english": "A cubit length",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "A cubit length: ishewounaup",
+      "extraction_method": "merged",
+      "source_section": "lawson",
       "source_chunk_index": 2,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
       "source": "community_drive"
     },
     {
       "woccon": "caure",
       "english": "Dead",
-      "pos": "adjective",
+      "pos": "adj",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "Dead: caure",
+      "extraction_method": "merged",
+      "source_section": "lawson",
       "source_chunk_index": 2,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
       "source": "community_drive"
     },
     {
@@ -1567,11 +1338,10 @@
       "english": "A gourd/A bottle",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "A gourd/A bottle: wattape",
+      "extraction_method": "merged",
+      "source_section": "lawson",
       "source_chunk_index": 2,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
       "source": "community_drive"
     },
     {
@@ -1579,11 +1349,10 @@
       "english": "A lazy fellow",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "A lazy fellow: tontaunete",
+      "extraction_method": "merged",
+      "source_section": "lawson",
       "source_chunk_index": 2,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
       "source": "community_drive"
     },
     {
@@ -1591,35 +1360,32 @@
       "english": "I will sell you goods very cheap",
       "pos": "phrase",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "I will sell you goods very cheap: nau hau hoore-ene",
+      "extraction_method": "merged",
+      "source_section": "lawson",
       "source_chunk_index": 2,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
       "source": "community_drive"
     },
     {
       "woccon": "nonnupper",
       "english": "All the indians are drunk",
-      "pos": "phrase",
+      "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "All the indians are drunk: nonnupper",
+      "extraction_method": "merged",
+      "source_section": "lawson",
       "source_chunk_index": 2,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
       "source": "community_drive"
     },
     {
       "woccon": "Noccoo eraute",
       "english": "Have you got anything to eat",
-      "pos": "question",
+      "pos": "phrase",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "Have you got anything to eat: Noccoo eraute",
+      "extraction_method": "merged",
+      "source_section": "lawson",
       "source_chunk_index": 2,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
       "source": "community_drive"
     },
     {
@@ -1627,11 +1393,10 @@
       "english": "I am sick",
       "pos": "phrase",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "I am sick: waurepa",
+      "extraction_method": "merged",
+      "source_section": "lawson",
       "source_chunk_index": 2,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
       "source": "community_drive"
     },
     {
@@ -1639,35 +1404,32 @@
       "english": "A tobacco pipe",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "A tobacco pipe: intom",
+      "extraction_method": "merged",
+      "source_section": "lawson",
       "source_chunk_index": 2,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
       "source": "community_drive"
     },
     {
       "woccon": "aucummato",
       "english": "I remember it",
-      "pos": "phrase",
+      "pos": "verb",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "I remember it: aucummato",
+      "extraction_method": "merged",
+      "source_section": "lawson",
       "source_chunk_index": 2,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
       "source": "community_drive"
     },
     {
       "woccon": "sauhau",
       "english": "Let it alone",
-      "pos": "imperative phrase",
+      "pos": "verb",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "Let it alone: sauhau",
+      "extraction_method": "merged",
+      "source_section": "lawson",
       "source_chunk_index": 2,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
       "source": "community_drive"
     },
     {
@@ -1675,11 +1437,10 @@
       "english": "Peaches",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "Peaches: yonne",
+      "extraction_method": "merged",
+      "source_section": "lawson",
       "source_chunk_index": 2,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
       "source": "community_drive"
     },
     {
@@ -1687,11 +1448,10 @@
       "english": "Hickory Nuts",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "Hickory Nuts: nimmia",
+      "extraction_method": "merged",
+      "source_section": "lawson",
       "source_chunk_index": 2,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
       "source": "community_drive"
     },
     {
@@ -1699,11 +1459,10 @@
       "english": "Mouth Harp",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "Mouth Harp: Wottiyau",
+      "extraction_method": "merged",
+      "source_section": "lawson",
       "source_chunk_index": 2,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
       "source": "community_drive"
     },
     {
@@ -1711,11 +1470,10 @@
       "english": "Snow",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "Snow: wawawa",
+      "extraction_method": "merged",
+      "source_section": "lawson",
       "source_chunk_index": 2,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
       "source": "community_drive"
     },
     {
@@ -1723,28 +1481,26 @@
       "english": "Cockles",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "Cockles: Tsaure",
+      "extraction_method": "merged",
+      "source_section": "lawson",
       "source_chunk_index": 2,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
       "source": "community_drive"
     },
     {
       "woccon": "Yupwauremau and Tooptatmeer",
       "english": "Waccon towns",
-      "pos": "proper noun",
+      "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "Waccon towns: Yupwauremau and Tooptatmeer",
+      "extraction_method": "merged",
+      "source_section": "lawson",
       "source_chunk_index": 2,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
       "source": "community_drive"
     },
     {
       "woccon": "eau",
-      "english": "water",
+      "english": "Water",
       "pos": "noun",
       "pronunciation": null,
       "source_page": 303,
@@ -1752,11 +1508,12 @@
       "source_chunk_index": 3,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
       "woccon": "witapare",
-      "english": "sun and moon",
+      "english": "Sun and Moon",
       "pos": "noun",
       "pronunciation": null,
       "source_page": 303,
@@ -1764,11 +1521,12 @@
       "source_chunk_index": 3,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
       "woccon": "yecauau",
-      "english": "old woman",
+      "english": "Old woman",
       "pos": "noun",
       "pronunciation": null,
       "source_page": 303,
@@ -1776,11 +1534,12 @@
       "source_chunk_index": 3,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
       "woccon": "yentauhe",
-      "english": "brother",
+      "english": "Brother",
       "pos": "noun",
       "pronunciation": null,
       "source_page": 303,
@@ -1788,11 +1547,12 @@
       "source_chunk_index": 3,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
       "woccon": "neetooh",
-      "english": "eye",
+      "english": "Eye",
       "pos": "noun",
       "pronunciation": null,
       "source_page": 303,
@@ -1800,11 +1560,12 @@
       "source_chunk_index": 3,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
       "woccon": "tauntsee",
-      "english": "dog",
+      "english": "Dog",
       "pos": "noun",
       "pronunciation": null,
       "source_page": 172,
@@ -1812,55 +1573,216 @@
       "source_chunk_index": 3,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
-      "woccon": "Soone noponne",
-      "english": "eleven",
-      "pos": "num",
+      "woccon": "toc-koop",
+      "english": "scissors/tongues",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "2. Toc-koor toc-koop scissors/tongues",
+      "source_chunk_index": 3,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive",
+      "extraction_method": "llm"
+    },
+    {
+      "woccon": "yosso",
+      "english": "a mortar",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "3. Yossoo yosso a mortar",
+      "source_chunk_index": 3,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive",
+      "extraction_method": "llm"
+    },
+    {
+      "woccon": "witan",
+      "english": "a rat",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "4. Wittau witan a rat",
+      "source_chunk_index": 3,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive",
+      "extraction_method": "llm"
+    },
+    {
+      "woccon": "Monwittetan",
+      "english": "Alligator",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "5. Monwittetau Monwittetan Alligator",
+      "source_chunk_index": 3,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive",
+      "extraction_method": "llm"
+    },
+    {
+      "woccon": "Yaub",
+      "english": "A path",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "6. Yauh Yaub A path",
+      "source_chunk_index": 3,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive",
+      "extraction_method": "llm"
+    },
+    {
+      "woccon": "cese",
+      "english": "corn",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "7. Cose cese corn",
+      "source_chunk_index": 3,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive",
+      "extraction_method": "llm"
+    },
+    {
+      "woccon": "Pooesoo posson",
+      "english": "stockings",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "8. Rooesoo possoo? Pooesoo posson stockings",
+      "source_chunk_index": 3,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive",
+      "extraction_method": "llm"
+    },
+    {
+      "woccon": "reheshiwan",
+      "english": "afraid",
+      "pos": "adjective",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "9. Reheshiwau reheshiwan afraid",
+      "source_chunk_index": 3,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive",
+      "extraction_method": "llm"
+    },
+    {
+      "woccon": "aucummate",
+      "english": "I remember it",
+      "pos": "verb",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "10. Aucummato aucummate I remember it",
+      "source_chunk_index": 3,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive",
+      "extraction_method": "llm"
+    },
+    {
+      "woccon": "ynpyupseunne",
+      "english": "wood (root)",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 173,
+      "source_excerpt": "the first n in ynpyupseunne is “almost certainly an inverted u, and the first sequence [yup-] thus appears to be the root for wood.”",
+      "source_chunk_index": 3,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive",
+      "extraction_method": "llm"
+    },
+    {
+      "woccon": "Soone",
+      "english": "more than",
+      "pos": "adverb",
       "pronunciation": null,
       "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "more than: Soone",
       "source_chunk_index": 4,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
       "woccon": "Wonsh-shee",
-      "english": "arrow, awl, chert, flint",
+      "english": "Arrow, awl",
       "pos": "noun",
       "pronunciation": null,
       "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "Arrow, awl: Wonsh-shee",
       "source_chunk_index": 4,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
-      "woccon": "Wee-kau belt",
-      "english": "string",
+      "woccon": "Wee-kau",
+      "english": "String",
       "pos": "noun",
       "pronunciation": null,
       "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "String: Wee-kau belt",
       "source_chunk_index": 4,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
       "woccon": "Ourka",
-      "english": "bear",
+      "english": "Bear",
       "pos": "noun",
       "pronunciation": null,
       "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "Bear: Ourka",
       "source_chunk_index": 4,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
+    },
+    {
+      "woccon": "wonsh-shee",
+      "english": "chert",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": null,
+      "source_excerpt": "* chert= wonsh-shee",
+      "source_chunk_index": 4,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive",
+      "extraction_method": "llm"
+    },
+    {
+      "woccon": "wonsh-shee",
+      "english": "flint",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": null,
+      "source_excerpt": "* flint=wonsh-shee",
+      "source_chunk_index": 4,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
       "woccon": "eraute",
@@ -1868,11 +1790,12 @@
       "pos": "verb",
       "pronunciation": null,
       "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "* eat=eraute",
       "source_chunk_index": 4,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
       "woccon": "tauh-he",
@@ -1880,287 +1803,64 @@
       "pos": "noun",
       "pronunciation": null,
       "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "* fox=tauh-he",
       "source_chunk_index": 4,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
       "woccon": "tooshe",
       "english": "gray",
-      "pos": "adj",
+      "pos": "adjective",
       "pronunciation": null,
       "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "* gray=tooshe",
       "source_chunk_index": 4,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
-      "woccon": "chaunoc",
-      "english": "otter",
+      "woccon": "Otter-chaunoc",
+      "english": "Otter",
       "pos": "noun",
       "pronunciation": null,
       "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "* Otter-chaunoc",
       "source_chunk_index": 4,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
       "woccon": "se",
       "english": "bitter",
-      "pos": "adj",
+      "pos": "adjective",
       "pronunciation": null,
       "source_page": null,
-      "source_excerpt": null,
+      "source_excerpt": "* bitter=se (as in rum=yup se)",
       "source_chunk_index": 4,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
-      "woccon": "Yun-cor",
-      "english": "wind",
-      "pos": "noun",
-      "pronunciation": "Yuh-hor",
-      "source_page": 232,
-      "source_excerpt": "P. 232 Yun-cor= wind, but should be spelled Yuh-hor",
-      "source_chunk_index": 5,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
-      "source": "community_drive"
-    },
-    {
-      "woccon": "Itte teraugh",
-      "english": "hard or heavy",
-      "pos": "adjective",
-      "pronunciation": null,
-      "source_page": 232,
-      "source_excerpt": "P. 232 Itte teraugh= hard or heavy, but also bears striking resemblance to įti tirú which is big stone or bolder.",
-      "source_chunk_index": 5,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
-      "source": "community_drive"
-    },
-    {
-      "woccon": "yupyupseunne",
-      "english": "a rundlet",
-      "pos": "noun",
-      "pronunciation": null,
-      "source_page": 233,
-      "source_excerpt": "P. 233 yup=tree, and seunne= river",
-      "source_chunk_index": 5,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
-      "source": "community_drive"
-    },
-    {
-      "woccon": "Roo or Ru",
-      "english": "thing or nothing",
-      "pos": "noun",
-      "pronunciation": null,
-      "source_page": 233,
-      "source_excerpt": "P. 233 proposes that Roo or Ru is for “thing or nothing”",
-      "source_chunk_index": 5,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
-      "source": "community_drive"
-    },
-    {
-      "woccon": "Wittapare",
-      "english": "sun or moon (literally it is sky)",
-      "pos": "noun",
-      "pronunciation": null,
-      "source_page": 234,
-      "source_excerpt": "P. 234 Catawba witá-pare “sun,moon’ and Woccon Wittapare= sun or moon",
-      "source_chunk_index": 5,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
-      "source": "community_drive"
-    },
-    {
-      "woccon": "Ikkettau",
-      "english": "bread",
-      "pos": "noun",
-      "pronunciation": null,
-      "source_page": 234,
-      "source_excerpt": "P. 234 Woccon examples illustrating the participial mode are Ikkettau=bread",
-      "source_chunk_index": 5,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
-      "source": "community_drive"
-    },
-    {
-      "woccon": "Waurepa",
-      "english": "I am sick [literally one’s fever]",
-      "pos": "verb",
-      "pronunciation": null,
-      "source_page": 234,
-      "source_excerpt": "P. 234 Woccon examples illustrating the participial mode are Waurepa=I am sick",
-      "source_chunk_index": 5,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
-      "source": "community_drive"
-    },
-    {
-      "woccon": "Rooeyaukitte",
-      "english": "Breeches [literally split dress]",
-      "pos": "noun",
-      "pronunciation": null,
-      "source_page": 234,
-      "source_excerpt": "P. 234 Woccon examples illustrating the participial mode are Rooeyaukitte=Breeches",
-      "source_chunk_index": 5,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
-      "source": "community_drive"
-    },
-    {
-      "woccon": "Quauke",
-      "english": "Will you come along with me?",
-      "pos": "question",
-      "pronunciation": null,
-      "source_page": 234,
-      "source_excerpt": "P. 234 Quauke= Will you come along with me? Is an error and should be Quaute.",
-      "source_chunk_index": 5,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
-      "source": "community_drive"
-    },
-    {
-      "woccon": "Quaute",
-      "english": "come along/Will you go along with me?",
-      "pos": "verb",
-      "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 6,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
-      "source": "community_drive"
-    },
-    {
-      "woccon": "Taus-se",
-      "english": "dog",
+      "woccon": "yup se",
+      "english": "rum",
       "pos": "noun",
       "pronunciation": null,
       "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 6,
+      "source_excerpt": "* bitter=se (as in rum=yup se)",
+      "source_chunk_index": 4,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
-    },
-    {
-      "woccon": "Tonne hauk sea",
-      "english": "eleven",
-      "pos": "numeral",
-      "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 6,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
-      "source": "community_drive"
-    },
-    {
-      "woccon": "Witso",
-      "english": "fawn (meat)",
-      "pos": "noun",
-      "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 6,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
-      "source": "community_drive"
-    },
-    {
-      "woccon": "Rhiieyau",
-      "english": "a flap/dress",
-      "pos": "noun",
-      "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 6,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
-      "source": "community_drive"
-    },
-    {
-      "woccon": "Rooeyaw",
-      "english": "gunpowder",
-      "pos": "noun",
-      "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 6,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
-      "source": "community_drive"
-    },
-    {
-      "woccon": "rooe-pu",
-      "english": "hoe",
-      "pos": "noun",
-      "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 6,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
-      "source": "community_drive"
-    },
-    {
-      "woccon": "suke",
-      "english": "house",
-      "pos": "noun",
-      "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 6,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
-      "source": "community_drive"
-    },
-    {
-      "woccon": "Ya-",
-      "english": "person-genuine",
-      "pos": "prefix",
-      "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 6,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
-      "source": "community_drive"
-    },
-    {
-      "woccon": "Yupwaureamau",
-      "english": "Loblolly Pine Place",
-      "pos": "noun",
-      "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 6,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
-      "source": "community_drive"
-    },
-    {
-      "woccon": "Wossoo",
-      "english": "mortar",
-      "pos": "noun",
-      "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 6,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
       "woccon": "Wechere",
@@ -2168,287 +1868,389 @@
       "pos": "numeral",
       "pronunciation": null,
       "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 6,
+      "source_excerpt": "the Woccon word: Weihere= nine… It should be spelled Wechere.",
+      "source_chunk_index": 4,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
-      "woccon": "Ettoco",
-      "english": "Wampum",
-      "pos": "noun",
+      "woccon": "Soone Noponne",
+      "english": "10",
+      "pos": "numeral",
       "pronunciation": null,
       "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 6,
+      "source_excerpt": "the Woccon word Soone Noponne= 10 but it should be 11",
+      "source_chunk_index": 4,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
-    },
-    {
-      "woccon": "Coosauk",
-      "english": "Pease",
-      "pos": "noun",
-      "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 6,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
-      "source": "community_drive"
-    },
-    {
-      "woccon": "intom",
-      "english": "Tobacco pipe",
-      "pos": "noun",
-      "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 6,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
-      "source": "community_drive"
-    },
-    {
-      "woccon": "Wauti",
-      "english": "Potato",
-      "pos": "noun",
-      "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 6,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
       "woccon": "Rummaen",
-      "english": "Ronoak/Bead",
+      "english": "roanoak",
       "pos": "noun",
       "pronunciation": null,
       "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 6,
+      "source_excerpt": "the Woccon word Rummaer=roanoak but should be Rummaen",
+      "source_chunk_index": 4,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
-      "woccon": "Yupyupseunne",
-      "english": "Rundlet",
+      "woccon": "Yun-cor",
+      "english": "wind",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 6,
+      "source_page": 232,
+      "source_excerpt": "Yun-cor= wind, but should be spelled Yuh-hor",
+      "source_chunk_index": 5,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
-    },
-    {
-      "woccon": "too-she",
-      "english": "Smoak/Soot",
-      "pos": "noun",
-      "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 6,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
-      "source": "community_drive"
-    },
-    {
-      "woccon": "Yau-hauk",
-      "english": "Snake",
-      "pos": "noun",
-      "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 6,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
-      "source": "community_drive"
-    },
-    {
-      "woccon": "Wittapare",
-      "english": "Sun",
-      "pos": "noun",
-      "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 6,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
-      "source": "community_drive"
-    },
-    {
-      "woccon": "Cuttaune",
-      "english": "That's all",
-      "pos": "phrase",
-      "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 6,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
       "woccon": "Yuh-hor",
-      "english": "Wind/Wind is blowing",
-      "pos": "noun/verb",
+      "english": "wind",
+      "pos": "noun",
       "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": null,
-      "source_chunk_index": 6,
+      "source_page": 232,
+      "source_excerpt": "Yun-cor= wind, but should be spelled Yuh-hor",
+      "source_chunk_index": 5,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
+    },
+    {
+      "woccon": "Itte teraugh",
+      "english": "hard or heavy",
+      "pos": "adjective",
+      "pronunciation": null,
+      "source_page": 232,
+      "source_excerpt": "Itte teraugh= hard or heavy, but also bears striking resemblance to įti tirú which is big stone or bolder.",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive",
+      "extraction_method": "llm"
+    },
+    {
+      "woccon": "yupyupseunne",
+      "english": "a rundlet",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 233,
+      "source_excerpt": "and yupyupseunne; a rundlet: yup=tree, and seunne= river",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive",
+      "extraction_method": "llm"
+    },
+    {
+      "woccon": "Roo",
+      "english": "thing or nothing",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 233,
+      "source_excerpt": "proposes that Roo or Ru is for “thing or nothing”",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive",
+      "extraction_method": "llm"
+    },
+    {
+      "woccon": "Ru",
+      "english": "thing or nothing",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 233,
+      "source_excerpt": "proposes that Roo or Ru is for “thing or nothing”",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive",
+      "extraction_method": "llm"
+    },
+    {
+      "woccon": "Wittapare",
+      "english": "sun or moon",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 233,
+      "source_excerpt": "Woccon Wittapare= sun or moon (literally it is sky)",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive",
+      "extraction_method": "llm"
+    },
+    {
+      "woccon": "Ikkettau",
+      "english": "bread",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 234,
+      "source_excerpt": "Woccon examples illustrating the participial mode are Ikkettau=bread",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive",
+      "extraction_method": "llm"
+    },
+    {
+      "woccon": "Quaute",
+      "english": "Will you come along with me?",
+      "pos": "phrase",
+      "pronunciation": null,
+      "source_page": 234,
+      "source_excerpt": "Quauke= Will you come along with me? Is an error and should be Quaute.",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive",
+      "extraction_method": "llm"
+    },
+    {
+      "woccon": "Cuttau",
+      "english": "goodbye",
+      "pos": "interjection",
+      "pronunciation": null,
+      "source_page": 234,
+      "source_excerpt": "proposes “Cuttau” is goodbye!",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive",
+      "extraction_method": "llm"
+    },
+    {
+      "woccon": "pos",
+      "english": "skin",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 234,
+      "source_excerpt": "pos=skin Rooesoo possoo= stockings",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
       "woccon": "Rummissauwwonne",
       "english": "Button",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": 241,
-      "source_excerpt": "Rummissau-coat, wonne= knot, burl, or fist",
+      "source_page": null,
+      "source_excerpt": "Button= Rummissauwwonne (Rummissau-coat, wonne= knot, burl, or fist)",
       "source_chunk_index": 7,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
       "woccon": "sacketoome posswa",
       "english": "Comb",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": 241,
-      "source_excerpt": "on top of=sacke, toome= hair, poss=skin, wa=third person possessive",
+      "source_page": null,
+      "source_excerpt": "Comb= sacketoome posswa (on top of=sacke, toome= hair, poss=skin, wa=third person possessive”",
       "source_chunk_index": 7,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
+    },
+    {
+      "woccon": "nam-mee",
+      "english": "Seven",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": null,
+      "source_excerpt": "Seven- nam-mee Which is three plus the ending seen in Eight=Nupsau",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
       "woccon": "Soone nomme",
       "english": "Thirteen",
-      "pos": "number",
+      "pos": "numeral",
       "pronunciation": null,
-      "source_page": 241,
-      "source_excerpt": "often put as 12 in error",
+      "source_page": null,
+      "source_excerpt": "Thirteen= Soone nomme (often put as 12 in error)",
       "source_chunk_index": 7,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
       "woccon": "Sonne noponne",
       "english": "Eleven",
-      "pos": "number",
+      "pos": "numeral",
       "pronunciation": null,
-      "source_page": 241,
-      "source_excerpt": "often put as 10 in error, Sonne=ten, Nam-me (no-ponne)= three",
+      "source_page": null,
+      "source_excerpt": "Eleven= Sonne noponne (often put as 10 in error)",
       "source_chunk_index": 7,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
+    },
+    {
+      "woccon": "Sonne",
+      "english": "ten",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": null,
+      "source_excerpt": "Sonne=ten, Nam-me (no-ponne)= three",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive",
+      "extraction_method": "llm"
+    },
+    {
+      "woccon": "Nam-me",
+      "english": "three",
+      "pos": "numeral",
+      "pronunciation": null,
+      "source_page": null,
+      "source_excerpt": "Sonne=ten, Nam-me (no-ponne)= three",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
       "woccon": "Ounka",
       "english": "Bear",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": 242,
-      "source_excerpt": "misspelled as Ourka",
+      "source_page": null,
+      "source_excerpt": "Bear= Ounka (misspelled as Ourka)",
       "source_chunk_index": 7,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
       "woccon": "wintoshore",
       "english": "Englishman",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": 242,
-      "source_excerpt": "Woccon word is from the surname Windsor… with the addition of the third person singular affix |-h-| and the independent mode marker |-re|",
+      "source_page": null,
+      "source_excerpt": "Englishman= wintoshore- “Ralf Thiede” suggested that the “Woccon word is from the surname Windsor… with the addition of the third person singular affix |-h-| and the independent mode marker |-re|",
       "source_chunk_index": 7,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
       "woccon": "Nonnupper",
       "english": "Drunk",
       "pos": "adjective",
       "pronunciation": null,
-      "source_page": 243,
-      "source_excerpt": "All the Indians are drunk.",
+      "source_page": null,
+      "source_excerpt": "Drunk= Nonnupper “All the Indians are drunk.”",
       "source_chunk_index": 7,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
       "woccon": "yenwetoa",
       "english": "Horse",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": 243,
-      "source_excerpt": null,
+      "source_page": null,
+      "source_excerpt": "Horse=yenwetoa",
       "source_chunk_index": 7,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
       "woccon": "Tontaunete",
-      "english": "Lazy fellow",
-      "pos": "noun",
+      "english": "Lazy",
+      "pos": "adjective",
       "pronunciation": null,
-      "source_page": 243,
-      "source_excerpt": null,
+      "source_page": null,
+      "source_excerpt": "Lazy= Tontaunete= A lazy fellow",
       "source_chunk_index": 7,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
       "woccon": "Aucummato",
-      "english": "I remember it.",
-      "pos": "verb phrase",
+      "english": "Remember",
+      "pos": "verb",
       "pronunciation": null,
-      "source_page": 243,
-      "source_excerpt": null,
+      "source_page": null,
+      "source_excerpt": "Remember= Aucummato= I remember it.",
       "source_chunk_index": 7,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
       "woccon": "yau-huk",
       "english": "Leg",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": 21,
-      "source_excerpt": null,
+      "source_page": null,
+      "source_excerpt": "Leg= yau-huk",
       "source_chunk_index": 7,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
       "woccon": "palawa",
       "english": "Turd",
       "pos": "noun",
       "pronunciation": null,
-      "source_page": 6,
-      "source_excerpt": null,
+      "source_page": null,
+      "source_excerpt": "Turd=palawa",
       "source_chunk_index": 7,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
+    },
+    {
+      "woccon": "Wunnea",
+      "english": "Crab",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 403,
+      "source_excerpt": "Taukchiray(in 2002) says that Wunnea(Crab) is spelled “A wydna”",
+      "source_chunk_index": 8,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
       "woccon": "A wydna",
@@ -2460,7 +2262,21 @@
       "source_chunk_index": 8,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
+    },
+    {
+      "woccon": "Whooyeone",
+      "english": "Paint",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": 403,
+      "source_excerpt": "Taukchiray(in 2002) says Whooyeone (Paint) is spelled “Awvyo”",
+      "source_chunk_index": 8,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
       "woccon": "Awvyo",
@@ -2472,7 +2288,8 @@
       "source_chunk_index": 8,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
       "woccon": "Wúnya",
@@ -2484,7 +2301,8 @@
       "source_chunk_index": 8,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
     },
     {
       "woccon": "Wíy",
@@ -2496,24 +2314,15 @@
       "source_chunk_index": 8,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
-      "source": "community_drive"
+      "source": "community_drive",
+      "extraction_method": "llm"
     }
   ],
   "grammar_notes": [
     {
-      "text": "The form 'Wawawa' contains a suffix cognate, which is a modal suffix marking potential states.",
+      "text": "The form 'ynpyupseunne' contains the root 'yup-' meaning 'wood'. The initial 'n' is interpreted as an inverted 'u' (likely a transcription artifact or specific phonological feature), isolating 'yup-' as the lexical stem for wood.",
       "source_page": 173,
-      "source_page_end": null,
-      "source_excerpt": "P. 173 “Wawawa snow;...contains a suffix cognate, a modal suffix marking potential states.”",
-      "grammar_lineage": "woccon_attested",
-      "source_chunk_index": 3,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "The root 'yup-' appears to be the root for wood in Woccon.",
-      "source_page": 173,
-      "source_page_end": null,
+      "source_page_end": 173,
       "source_excerpt": "P. 173 the first n in ynpyupseunne is “almost certainly an inverted u, and the first sequence [yup-] thus appears to be the root for wood.”",
       "grammar_lineage": "woccon_attested",
       "source_chunk_index": 3,
@@ -2521,18 +2330,38 @@
       "_chunk_page_end": null
     },
     {
-      "text": "In Woccon, numbers eleven and twelve are formed by adding 'ten plus one' or 'ten plus two'. The form for eleven is Tonne hauk pea (Tonne: one, hauk: plus, pea: ten) and Soone noponne (Soone: ten, noponne: one). Twelve is Soone nomme (Soone: ten, nomme: three).",
-      "source_page": 178,
+      "text": "The word for snow, 'Wawawa', contains a suffix that is cognate with a modal suffix marking potential states. This suggests that Woccon uses specific suffixes to indicate modality or potentiality on nominal or verbal bases.",
+      "source_page": 173,
+      "source_page_end": 173,
+      "source_excerpt": "P. 173 “Wawawa snow;...contains a suffix cognate, a modal suffix marking potential states.”",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 3,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon numerals for seven and eight appear to be derived from the roots for two and three, respectively, but with an apparent reversal compared to normal Siouan patterns. Specifically, 'Num-perre' is two, 'Nam-mee' is three, 'Nommis-sau' is seven, and 'Nupsau' is eight. Carter argues this represents a transcription error by Lawson, who likely transposed the numbers for seven and eight, as well as ten, eleven, and twelve. Users should treat these higher numerals with caution as they may not reflect the actual Woccon counting system.",
+      "source_page": 177,
+      "source_page_end": 178,
+      "source_excerpt": "P. 177-178 “Lawson glossed.. Seven, eight, ten, eleven, and twelve.. confusion/misunderstanding…” “Normally the case… the the numbers for seven and eight are derived from the roots for two and three, respectively. Woccon also shows this pattern, but with an apparent reversal: Num-perre two, Nupsau eight, Nam-mee three, Nommis-sau seven… this situation represents an error by Lawson, who could easily have transposed the numbers for seven and eight…” also “similar type of error in the recordings of ten, eleven and twelve.”",
+      "grammar_lineage": "siouan_comparative",
+      "source_chunk_index": 3,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon numbers eleven and twelve are formed additively, meaning 'ten plus one' and 'ten plus two'. The form for eleven is 'Tonne hauk pea', where 'Tonne' is one, 'hauk' is plus, and 'pea' is ten. The form for twelve is 'Soone nomme', which contains the root for three ('nomme') rather than two, suggesting a potential irregularity or specific lexicalization for twelve involving the root for three.",
+      "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "In nearly all Siouan languages the numbers eleven and twelve mean ten plus one and ten plus two… Lawson’s Woccon forms are as follows: Tonne one, Num-perre two, Nam-mee three, Soone noponne ten, Tonne hauk pea eleven, Soone nomme twelve…",
+      "source_excerpt": "In nearly all Siouan languages the numbers eleven and twelve mean ten plus one and ten plus two… Lawson’s Woccon forms are as follows: Tonne one, Num-perre two, Nam-mee three, Soone noponne ten, Tonne hauk pea eleven, Soone nomme twelve… Woccon Tonne one, hauk plus, and pea ten… the form Soone nomme twelve clearly contains the root for three, rather than for two…",
       "grammar_lineage": "woccon_attested",
       "source_chunk_index": 4,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "The number twenty in Woccon is Winnop, a compound of pi * wi (ten) and nup (two).",
-      "source_page": 178,
+      "text": "The Woccon word for twenty, 'Winnop', is a compound of the roots for ten ('pi' or 'wi') and two ('nup'). This demonstrates a multiplicative or compound structure for higher numerals.",
+      "source_page": null,
       "source_page_end": null,
       "source_excerpt": "The Woccon form Winnop twenty… a compound of pi * wi ten and nup two.",
       "grammar_lineage": "woccon_attested",
@@ -2541,130 +2370,160 @@
       "_chunk_page_end": null
     },
     {
-      "text": "The comparative Siouan analysis suggests that the number twelve in Woccon contains the root for three, rather than for two.",
-      "source_page": 178,
+      "text": "Lawson recorded two different forms for eleven: 'Tonne hauk pea' and 'Soone noponne'. The latter form 'Soone noponne' is also listed as ten in other contexts, creating ambiguity. Additionally, 'Soone nomme' is listed as twelve, but the text notes it contains the root for three. Rudes suggests these number errors might represent subtractive formations, originally meaning 'ten lacking two' or 'two away from ten', though the additive interpretation is primary in the initial listing.",
+      "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "the form Soone nomme twelve clearly contains the root for three, rather than for two…",
-      "grammar_lineage": "siouan_comparative",
+      "source_excerpt": "Lawson recorded two different forms for eleven: Tonne hauk pea… and Soone noponne.. No word for twelve… forum sonne nomme meaning thirteen. ... most logical explanation… of the number errors mentioned by Carter… would be that they represent subtractive formations, and originally meant something like ‘ten lacking two’ or ‘two away from ten.”",
+      "grammar_lineage": "woccon_attested",
       "source_chunk_index": 4,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "The comparative analysis suggests that Woccon number words may have subtractive formations, meaning something like 'ten lacking two' or 'two away from ten'.",
-      "source_page": 568,
+      "text": "The word 'Soone' functions as an adverb meaning 'more than'.",
+      "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "most logical explanation… of the number errors mentioned by Carter… would be that they represent subtractive formations, and originally meant something like ‘ten lacking two’ or ‘two away from ten.’",
-      "grammar_lineage": "siouan_comparative",
+      "source_excerpt": "more than: Soone",
+      "grammar_lineage": "woccon_attested",
       "source_chunk_index": 4,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "Reduplication is used in Woccon to signal frequency or intensity, and it takes the form of repeating the entire root.",
+      "text": "The adjective 'se' means 'bitter'. It is used in the compound 'yup se' to mean 'rum', indicating that 'se' can modify a noun to describe its quality (bitter rum).",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "* bitter=se (as in rum=yup se)",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 4,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon exhibits Object-Verb (OV) syntax. This is a fundamental word order constraint for constructing sentences.",
       "source_page": 232,
       "source_page_end": null,
-      "source_excerpt": "P. 232 use of reduplication to signal frequency or intensity. It is used both with verb roots and noun roots, and takes the form of repeating the entire root.",
+      "source_excerpt": "“Object-verb syntax”",
       "grammar_lineage": "woccon_attested",
       "source_chunk_index": 5,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "The independent modal suffix in Woccon appears as -re, seen in examples such as Caure ‘Dead’, Catawba kuwá-re= he kills it., Wa?cá-re= there are nine in Catawba and Wechere= nine (literally ‘there are nine’), and Catawba witá-pare “sun,moon’ and Woccon Wittapare= sun or moon.",
+      "text": "Reduplication is used to signal frequency or intensity. It applies to both verb roots and noun roots. The form involves repeating the entire root. Attested examples include 'soppepepor' (mat) from 'soppe' (on top) + 'pe' (step), and 'yupyupseunne' (rundlet) from 'yup' (tree) + 'seunne' (river).",
+      "source_page": 233,
+      "source_page_end": null,
+      "source_excerpt": "“use of reduplication to signal frequency or intensity. It is used both with verb roots and noun roots, and takes the form of repeating the entire root.” “There are two examples that show that reduplication was also used in Woccon: soppepepor ‘A Mat’” -soppe= on top, pe= step and yupyupseunne; a rundlet: yup=tree, and seunne= river”",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The independent modal suffix appears to be '-re' (or similar variants like '-ere', '-are'). This suffix marks independent mode. Attested in Woccon: 'Caure' (Dead), 'Wechere' (nine, lit. 'there are nine'), 'Wittapare' (sun/moon, lit. 'it is sky'). Comparative Catawba: 'kuwá-re' (he kills it), 'Wa?cá-re' (there are nine), 'witá-pare' (sun, moon).",
+      "source_page": 233,
+      "source_page_end": null,
+      "source_excerpt": "“Examples that appear to show the independent modal suffix in Woccon are Caure ‘Dead’ and in Catawba kuwá-re= he kills it., Wa?cá-re= there are nine in Catawba and Wechere= nine (literally ‘there are nine’), and Catawba witá-pare “sun,moon’ and Woccon Wittapare= sun or moon (literally it is sky) and Catawba Wá-pit=sky.”",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 5,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The participial mode is illustrated by forms such as 'Ikkettau' (bread, lit. 'their baking'), 'Waurepa' (I am sick, lit. 'one's fever'), and 'Rooeyaukitte' (Breeches, lit. 'split dress'). Comparative Catawba: 'iktáre' (they bake it).",
       "source_page": 234,
       "source_page_end": null,
-      "source_excerpt": "P. 234 Examples that appear to show the independent modal suffix in Woccon are Caure ‘Dead’ and in Catawba kuwá-re= he kills it., Wa?cá-re= there are nine in Catawba and Wechere= nine (literally ‘there are nine’), and Catawba witá-pare “sun,moon’ and Woccon Wittapare= sun or moon",
-      "grammar_lineage": "woccon_attested",
+      "source_excerpt": "Woccon examples illustrating the participial mode are Ikkettau=bread and Catawba iktáre= they bake it… Waurepa=I am sick [literally one’s fever], Rooeyaukitte=Breeches [literally split dress], Noccoo Eraute= Have you got anything to eat.",
+      "grammar_lineage": "proto_catawban",
       "source_chunk_index": 5,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "The participial mode is marked by suffixes such as -au in Ikkettau=bread and Catawba iktáre= they bake it… Waurepa=I am sick [literally one’s fever], Rooeyaukitte=Breeches [literally split dress], Noccoo Eraute= Have you got anything to eat.",
-      "source_page": 234,
-      "source_page_end": null,
-      "source_excerpt": "P. 234 Woccon examples illustrating the participial mode are Ikkettau=bread and Catawba iktáre= they bake it… Waurepa=I am sick [literally one’s fever], Rooeyaukitte=Breeches [literally split dress], Noccoo Eraute= Have you got anything to eat.",
-      "grammar_lineage": "woccon_attested",
-      "source_chunk_index": 5,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "Third person singular subject were unmarked in Woccon, e.g. Caure, Dead, Waurepa=one’s fever/I am sick… one example that appears to show a third person plural prefix |i-| in Woccon, as in Catawba *itta?’bread’ (W<ikettau> ‘Bread’ [lit. ‘their baking’]: C iktare’Tthey bake it’ ‘third plural subject bake independent mode.",
+      "text": "Third person singular subjects are unmarked in Woccon. Examples: 'Caure' (Dead), 'Waurepa' (I am sick/one's fever). Third person plural subjects appear to be marked by the prefix 'i-'. Example: 'Ikkettau' (Bread, lit. 'their baking') compared to Catawba 'iktare' (they bake it) and Proto-Catawban '*itta?' (bread).",
       "source_page": 235,
       "source_page_end": null,
-      "source_excerpt": "P. 235 Third person singular subject were unmarked in Woccon, e.g. Caure, Dead, Waurepa=one’s fever/I am sick… one example that appears to show a third person plural prefix |i-| in Woccon",
-      "grammar_lineage": "woccon_attested",
+      "source_excerpt": "“Third person singular subject were unmarked in Woccon, e.g. Caure, Dead, Waurepa=one’s fever/I am sick… one example that appears to show a third person plural prefix |i-| in Woccon, as in Catawba *itta?’bread’ (W<ikettau> ‘Bread’ [lit. ‘their baking’]: C iktare’Tthey bake it’ ‘third plural subject bake independent mode.”",
+      "grammar_lineage": "proto_catawban",
       "source_chunk_index": 5,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "Pronominal objects are marked by proclitics, with the exception of third person singular objects which are unmarked. There is at least one example from the Woccon data that indicates that pronominal objects were marked in the same way…specifically Noccoo Eraute ‘Have you got anything to eat’... ‘first singular object +give-participial-eat-imperative.’",
+      "text": "Pronominal objects are marked by proclitics, with the exception of third person singular objects which are unmarked. Example: 'Noccoo Eraute' (Have you got anything to eat) is analyzed as 'first singular object + give-participial-eat-imperative'.",
       "source_page": 235,
       "source_page_end": null,
-      "source_excerpt": "P. 235 pronominal objects are marked by proclitics, with the exception of third person singular objects which are unmarked. There is at least one example from the Woccon data that indicates that pronominal objects were marked in the same way…specifically Noccoo Eraute ‘Have you got anything to eat’... ‘first singular object +give-participial-eat-imperative.’",
+      "source_excerpt": "“pronominal objects are marked by proclitics, with the exception of third person singular objects which are unmarked. There is at least one example from the Woccon data that indicates that pronominal objects were marked in the same way…specifically Noccoo Eraute ‘Have you got anything to eat’... ‘first singular object +give-participial-eat-imperative.”",
       "grammar_lineage": "woccon_attested",
       "source_chunk_index": 5,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "Woccon words show nasalization of the r’s to n’s due to the medial nasal vowel.",
-      "source_page": 238,
+      "text": "The Woccon numeral system appears to use a base-10 structure with specific morphemes for units. 'Seven' is attested as 'nommis-sau' or 'nam-mee'. The form 'nam-mee' is analyzed as 'three' (nam-me/no-ponne) plus an ending seen in 'Eight' (Nupsau). 'Eleven' is 'Sonne noponne' (ten + three), and 'Thirteen' is 'Soone nomme' (ten + three/seven variant). Note that historical records often mislabel Eleven as 10 and Thirteen as 12.",
+      "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "Woccon words show nasalization of the r's to n's due to the medial nasal vowel.",
-      "grammar_lineage": "woccon_attested",
-      "source_chunk_index": 6,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "The independent modal suffix |-re| is used in Woccon, as seen in 'Wechere' (nine) and 'Wittapare' (sun).",
-      "source_page": 240,
-      "source_page_end": null,
-      "source_excerpt": "'Wechere' means nine and contains the independent modal suffix. In Woccon, sun is Wittapare.",
-      "grammar_lineage": "woccon_attested",
-      "source_chunk_index": 6,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "The interrogative mode marker |-ne| can be added to phrases like 'Cuttaune' (That's all) to form questions.",
-      "source_page": 240,
-      "source_page_end": null,
-      "source_excerpt": "'Cuttaune' may be ended by the interrogative mode marker |-ne| and means “That’s all?”",
-      "grammar_lineage": "woccon_attested",
-      "source_chunk_index": 6,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "The third person singular affix is represented by |-h-| and the independent mode marker by |-re|. This can be seen in 'wintoshore' (Englishman), which combines the surname Windsor with these markers.",
-      "source_page": 242,
-      "source_page_end": null,
-      "source_excerpt": "Woccon word is from the surname Windsor… with the addition of the third person singular affix |-h-| and the independent mode marker |-re|",
+      "source_excerpt": "Seven= nommis-sau; Seven- nam-mee Which is three plus the ending seen in Eight=Nupsau; Thirteen= Soone nomme (often put as 12 in error); Eleven= Sonne noponne (often put as 10 in error); Sonne=ten, Nam-me (no-ponne)= three",
       "grammar_lineage": "woccon_attested",
       "source_chunk_index": 7,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "The Catawba postposition 'ma' meaning 'there', corresponds to Woccon 'mau'. This can be seen in Rudes' hypothesis about the name Waccamaw, derived from waką́n ma 'place of power, sacred place'.",
-      "source_page": 389,
+      "text": "Woccon nouns can take possessive prefixes. The form 'Yicau' (Old Woman) is identified as a possessed form meaning 'your old woman'. It contains the second person singular prefix |ya-|. This suggests a pattern where the root 'icau' (or similar) takes person-specific prefixes for possession.",
+      "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "the name Waccamaw could be derived from the phrase waką́n ma 'place of power, sacred place', ma being a Catawba postposition that literally means 'there'. (for Woccon it is “mau”)",
+      "source_excerpt": "Old Woman- Yicau (appears to be the possessed form ‘your old woman with the second person singular prefix |ya-|",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon word for 'Englishman', 'wintoshore', is derived from the surname 'Windsor'. It demonstrates the addition of the third person singular affix |-h-| and the independent mode marker |-re|. The structure implies: Root (Windsor) + 3rd person singular affix (-h-) + independent mode marker (-re) = 'he is (a) Windsor, he is English.'",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Englishman= wintoshore- “Ralf Thiede” suggested that the “Woccon word is from the surname Windsor… with the addition of the third person singular affix |-h-| and the independent mode marker |-re|, giving the meaning ‘he is (a) Windsor, he is English.)”",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "There is a correspondence between Woccon/Catawba and Proto-North-Caddoan regarding certain morphemes. Specifically, 'wa' or 'ma-' in Woccon and Catawba corresponds to 'hu-' in Proto-North-Caddoan.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "“correspondence of wa or ma- in Woccon and Catawba with hu- in Proto-North-Caddoan.”",
+      "grammar_lineage": "other_comparative",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The ethnonym 'Waccamaw' is hypothesized to derive from the phrase 'waką́n ma', meaning 'place of power, sacred place'. In this construction, 'ma' is a Catawba postposition meaning 'there'. The corresponding Woccon form for this postposition is 'mau'.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Rudes hypothesizes that “ the name Waccamaw could be derived from the phrase ce the name Waccamaw could be derived from the phrase waką́n ma 'place of power, sacred place', ma being a Catawba postposition that literally means 'there'. (for Woccon it is “mau”)",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon is classified as an Eastern Siouan language, forming the Catawban branch alongside Catawba. It is distinct from Western Siouan languages such as Dakota, Ofo, Tutelo, and Biloxi. This classification establishes the primary comparative framework for reconstructing Woccon morphology and phonology using Catawba as the closest relative.",
+      "source_page": 1,
+      "source_page_end": null,
+      "source_excerpt": "Woccon was most closely related to Catawba…within the Siouan linguistic family. More appropriately it is part of the Siouan Linguistic family which has two branches: 1. Eastern Siouan= Catawba and Woccon 2. Western Siouan= Dakota, Ofo, Tutelo, Biloxi, etc.",
       "grammar_lineage": "proto_siouan_catawban",
-      "source_chunk_index": 7,
+      "source_chunk_index": 9,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "Catawba and Woccon were structured more similarly to each other, supporting the hypothesis that they were in use early in Carolina prehistory.",
+      "text": "Woccon and Catawba exhibit strong structural similarity, supporting the hypothesis that they were in use early in Carolina prehistory. This affinity suggests that grammatical patterns attested in Catawba are highly relevant for reconstructing Woccon syntax and morphology.",
       "source_page": 38,
       "source_page_end": null,
-      "source_excerpt": "affinity between Catawba and Woccon supports the hypothesis that they were in use early in…Carolina prehistory.",
+      "source_excerpt": "Catawba and Woccon were structured more similarly to each other… affinity between Catawba and Woccon supports the hypothesis that they were in use early in…Carolina prehistory.",
       "grammar_lineage": "proto_catawban",
       "source_chunk_index": 9,
       "_chunk_page_start": null,
@@ -2673,133 +2532,82 @@
   ],
   "pronunciation_notes": [
     {
-      "text": "Woccon shares the same inventory of vowels as Catawba: four short oral vowels (i,e,a,u), four long oral vowels (i-, e-,a-,u-_ and four nasal vowels (į, ę, ą, ų). In most cases Woccon shows a long oral vowel.",
-      "source_page": 230,
+      "text": "Woccon shared the same inventory of vowels as the Catawba language. This includes four short oral vowels (i, e, a, u), four long oral vowels (ī, ē, ā, ū), and four nasal vowels (į, ę, ą, ų). In most cases, Woccon shows a long oral vowel where Catawba might show a short one or vice versa, requiring careful cognate analysis.",
+      "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "shared the same inventory of vowels as the Catawba language… four short oral vowels (i,e,a,u), four long oral vowels (i-, e-,a-,u-_ and four nasal vowels (į, ę, ą, ų).",
+      "source_excerpt": "shared the same inventory of vowels as the Catawba language… four short oral vowels (i,e,a,u), four long oral vowels (i-, e-,a-,u-_ and four nasal vowels (į ę, ą ų). ... in most cases Woccon shows a l",
+      "grammar_lineage": "proto_catawban",
       "source_chunk_index": 4,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "Woccon words show nasalization of the r's to n's due to the medial nasal vowel.",
-      "source_page": 238,
+      "text": "The Woccon word for nine is recorded as 'Weihere' but should be spelled 'Wechere' based on phonological reconstruction.",
+      "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "Woccon words show nasalization of the r’s to n’s due to the medial nasal vowel.",
-      "source_chunk_index": 6,
+      "source_excerpt": "the Woccon word: Weihere= nine… It should be spelled Wechere.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 4,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Woccon word for roanoak is recorded as 'Rummaer' but should be spelled 'Rummaen' based on phonological reconstruction.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "the Woccon word Rummaer=roanoak but should be Rummaen",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 4,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The word for wind is 'Yun-cor' but the author notes it should be spelled 'Yuh-hor'.",
+      "source_page": 232,
+      "source_page_end": null,
+      "source_excerpt": "Yun-cor= wind, but should be spelled Yuh-hor",
+      "source_chunk_index": 5,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     }
   ],
   "cultural_notes": [
     {
-      "text": "Higher numerals are confused in the Woccon vocabulary.",
-      "source_page": 172,
-      "source_page_end": null,
-      "source_excerpt": "Believes that higher numerals are confused in the Woccon vocabulary.",
-      "source_chunk_index": 3,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "The numbers for seven and eight are derived from the roots for two and three, respectively. However, there is an apparent reversal: Num-perre (two), Nupsau (eight), Nam-mee (three), Nommis-sau (seven). This situation represents an error by Lawson.",
+      "text": "The term 'Waccamaw' is culturally significant, potentially meaning 'place of power' or 'sacred place' (waką́n ma/mau). This reflects the spiritual or geographical importance of the location to the Waccamaw people.",
       "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "P. 177-178 “Lawson glossed.. Seven, eight, ten, eleven, and twelve.. confusion/misunderstanding…”",
-      "source_chunk_index": 3,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "The Woccon word 'Soone' means more than.",
-      "source_page": 178,
-      "source_page_end": null,
-      "source_excerpt": "more than: Soone",
-      "source_chunk_index": 4,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "Woccon words for arrow and awl are the same, as well as chert and flint (Wonsh-shee).",
-      "source_page": 181,
-      "source_page_end": null,
-      "source_excerpt": "Arrow, awl: Wonsh-shee… chert= wonsh-shee… flint=wonsh-shee",
-      "source_chunk_index": 4,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "'Yupwaureamau' means Loblolly Pine Place, where 'Yupwaure' means spear-tree and 'Mau' means there.",
-      "source_page": 239,
-      "source_page_end": null,
-      "source_excerpt": "Loblolly Pine Place= Yupwaureamau. Yupwaure= spear-tree. Mau=there.",
-      "source_chunk_index": 6,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "'Yupyupseunne' indicates a river heavily overgrown with trees.",
-      "source_page": 240,
-      "source_page_end": null,
-      "source_excerpt": "Indicates a river heavily overgrown with trees",
-      "source_chunk_index": 6,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "The phrase 'All the Indians are drunk' translates to 'Nonnupper', indicating a cultural context where intoxication was observed among Indian communities.",
-      "source_page": 243,
-      "source_page_end": null,
-      "source_excerpt": "All the Indians are drunk.",
+      "source_excerpt": "Rudes hypothesizes that “ the name Waccamaw could be derived from the phrase ce the name Waccamaw could be derived from the phrase waką́n ma 'place of power, sacred place', ma being a Catawba postposi",
       "source_chunk_index": 7,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "Waccamaw territory was from Winyah Bay up Waccamaw River to the Cape Fear, and somewhat to the NEuse River.",
-      "source_page": null,
+      "text": "The Waccamaw territory historically extended from Winyah Bay up the Waccamaw River to the Cape Fear River, and somewhat to the NEuse River. Waccon is identified as a subdivision of the Waccamaw people.",
+      "source_page": 1,
       "source_page_end": null,
-      "source_excerpt": "In Waccamaw Legacy by Patricia Barker Lerch: Waccamaw territory was from Winyah Bay up Waccamaw River to the Cape Fear, and somewhat to the NEuse River",
+      "source_excerpt": "Waccamaw territory was from Winyah Bay up Waccamaw River to the Cape Fear, and somewhat to the NEuse River... Waccon was a subdivision of the Waccamaw",
       "source_chunk_index": 9,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "Woccon is a dormant Eastern Siouan language.",
-      "source_page": null,
+      "text": "Woccon is currently classified as a dormant Eastern Siouan language, indicating it is no longer natively spoken but is the subject of revitalization efforts.",
+      "source_page": 1,
       "source_page_end": null,
-      "source_excerpt": "https://livingdictionaries.app/woccon/about: Woccon is a dormant Eastern Siouan language",
-      "source_chunk_index": 9,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "The Woccon language closely resembled Catawba, and was considered one of two Catawban languages, which are part of the Siouan language family.",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "https://livingdictionaries.app/woccon/about: The Woccon language closely resembled Catawba, and was considered one of two Catawban languages, which are part of the Siouan language family.",
-      "source_chunk_index": 9,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "Waccon was a subdivision of the Waccamaw.",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "https://stemstudio.waccamaw-siouan.org/resources/language-revitalization: Waccon was a subdivision of the Waccamaw",
+      "source_excerpt": "Woccon is a dormant Eastern Siouan language",
       "source_chunk_index": 9,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     }
   ],
   "audit": {
-    "raw_lexicon_count": 229,
+    "raw_lexicon_count": 116,
     "kept_lexicon_count": 208,
     "dropped_missing_fields": [],
     "dropped_duplicates": [
       {
-        "woccon": "Tonne",
-        "english": "one",
+        "woccon": "Wawawa",
+        "english": "snow",
         "reason": "duplicate_woccon_and_english"
       },
       {
@@ -2813,28 +2621,23 @@
         "reason": "duplicate_woccon_and_english"
       },
       {
-        "woccon": "Tonne hauk pea",
-        "english": "eleven",
+        "woccon": "Caure",
+        "english": "Dead",
         "reason": "duplicate_woccon_and_english"
       },
       {
-        "woccon": "Winnop",
-        "english": "twenty",
-        "reason": "duplicate_woccon_and_english"
-      },
-      {
-        "woccon": "Weihere",
+        "woccon": "Wechere",
         "english": "nine",
         "reason": "duplicate_woccon_and_english"
       },
       {
-        "woccon": "soppepepor",
-        "english": "A Mat",
+        "woccon": "Waurepa",
+        "english": "I am sick",
         "reason": "duplicate_woccon_and_english"
       },
       {
-        "woccon": "Caure",
-        "english": "Dead",
+        "woccon": "Rooeyaukitte",
+        "english": "Breeches",
         "reason": "duplicate_woccon_and_english"
       },
       {
@@ -2844,42 +2647,7 @@
       },
       {
         "woccon": "Cuttaune",
-        "english": "that’s all",
-        "reason": "duplicate_woccon_and_english"
-      },
-      {
-        "woccon": "Rooesoo possoo",
-        "english": "stockings",
-        "reason": "duplicate_woccon_and_english"
-      },
-      {
-        "woccon": "ikettau",
-        "english": "bread",
-        "reason": "duplicate_woccon_and_english"
-      },
-      {
-        "woccon": "Tonne",
-        "english": "one",
-        "reason": "duplicate_woccon_and_english"
-      },
-      {
-        "woccon": "roosomme",
-        "english": "Soft",
-        "reason": "duplicate_woccon_and_english"
-      },
-      {
-        "woccon": "uu-coone",
-        "english": "Tobacco",
-        "reason": "duplicate_woccon_and_english"
-      },
-      {
-        "woccon": "waurraupa",
-        "english": "White",
-        "reason": "duplicate_woccon_and_english"
-      },
-      {
-        "woccon": "tooseawau",
-        "english": "Kettle",
+        "english": "that's all",
         "reason": "duplicate_woccon_and_english"
       },
       {
@@ -2888,21 +2656,852 @@
         "reason": "duplicate_woccon_and_english"
       },
       {
-        "woccon": "Yicau",
-        "english": "Old Woman",
-        "reason": "duplicate_woccon_and_english"
-      },
-      {
         "woccon": "Yuppa me",
         "english": "Go you",
         "reason": "duplicate_woccon_and_english"
-      },
-      {
-        "woccon": "Soccon",
-        "english": "Mink",
-        "reason": "duplicate_woccon_and_english"
       }
     ],
-    "dropped_non_dict": 0
+    "dropped_non_dict": 0,
+    "completeness": {
+      "candidate_count": 231,
+      "staging_count": 208,
+      "matched_count": 161,
+      "missing_count": 70,
+      "completeness_pct": 69.7,
+      "missing": [
+        {
+          "english": "Water",
+          "woccon": "eau in Woccon",
+          "source_line": "Water= eau in Woccon",
+          "section": "main"
+        },
+        {
+          "english": "Carter, Richard T. 1980. “The Woccon Language of North Carolina",
+          "woccon": "Its Genetic Affiliations and Historical Significance.” International Journal of American Linguistics 46",
+          "source_line": "Carter, Richard T. 1980. “The Woccon Language of North Carolina: Its Genetic Affiliations and Historical Significance.” International Journal of American Linguistics 46 (3): 170–82. https://doi.org/10.1086/465652.",
+          "section": "main"
+        },
+        {
+          "english": "Dog: in Woccon",
+          "woccon": "tauntsee",
+          "source_line": "Dog: in Woccon=tauntsee",
+          "section": "main"
+        },
+        {
+          "english": "Punnum",
+          "woccon": "punne? Punnum-punne four",
+          "source_line": "1. Punnum-punne?        Punnum-punne        four",
+          "section": "main"
+        },
+        {
+          "english": "Toc",
+          "woccon": "koor toc-koop scissors/tongues",
+          "source_line": "2. Toc-koor                toc-koop                scissors/tongues",
+          "section": "main"
+        },
+        {
+          "english": "“String",
+          "woccon": "Wee-kau belt”",
+          "source_line": "“String: Wee-kau belt”",
+          "section": "main"
+        },
+        {
+          "english": "* chert",
+          "woccon": "wonsh-shee",
+          "source_line": "* chert= wonsh-shee",
+          "section": "main"
+        },
+        {
+          "english": "* flint",
+          "woccon": "wonsh-shee",
+          "source_line": "* flint=wonsh-shee",
+          "section": "main"
+        },
+        {
+          "english": "* eat",
+          "woccon": "eraute",
+          "source_line": "* eat=eraute",
+          "section": "main"
+        },
+        {
+          "english": "* fox",
+          "woccon": "tauh-he",
+          "source_line": "* fox=tauh-he",
+          "section": "main"
+        },
+        {
+          "english": "* gray",
+          "woccon": "tooshe",
+          "source_line": "* gray=tooshe",
+          "section": "main"
+        },
+        {
+          "english": "* Otter",
+          "woccon": "chaunoc",
+          "source_line": "* Otter-chaunoc",
+          "section": "main"
+        },
+        {
+          "english": "* bitter",
+          "woccon": "se",
+          "source_line": "* bitter=se (as in rum=yup se)",
+          "section": "main"
+        },
+        {
+          "english": "Number Words Blair A. Rudes Source",
+          "woccon": "International Journal of American Linguistics,",
+          "source_line": "Number Words Blair A. Rudes Source: International Journal of American Linguistics,",
+          "section": "main"
+        },
+        {
+          "english": "Vol. 51, No. 4 (Oct., 1985), pp. 566-568, Published by",
+          "woccon": "The University of Chicago Press.",
+          "source_line": "Vol. 51, No. 4 (Oct., 1985), pp. 566-568, Published by: The University of Chicago Press.",
+          "section": "main"
+        },
+        {
+          "english": "Rudes, B.A., 2000. Resurrecting coastal Catawban",
+          "woccon": "The reconstituted phonology and",
+          "source_line": "Rudes, B.A., 2000. Resurrecting coastal Catawban: The reconstituted phonology and",
+          "section": "main"
+        },
+        {
+          "english": "morphology of the Woccon language. Southern Journal of Linguistics 24",
+          "woccon": "228-244.",
+          "source_line": "morphology of the Woccon language. Southern Journal of Linguistics 24: 228-244.",
+          "section": "main"
+        },
+        {
+          "english": "Cuttaune",
+          "woccon": "that's all , proposes “Cuttau” is goodbye!",
+          "source_line": "Cuttaune= that’s all , proposes “Cuttau” is goodbye!",
+          "section": "main"
+        },
+        {
+          "english": "Bread",
+          "woccon": "ikettau “Woccon form is apparently a participle.”",
+          "source_line": "Bread= ikettau “Woccon form is apparently a participle.”",
+          "section": "main"
+        },
+        {
+          "english": "Come along/Will you go along with me",
+          "woccon": "Quaute",
+          "source_line": "Come along/Will you go along with me= Quaute (misspelled as Quauke)",
+          "section": "main"
+        },
+        {
+          "english": "Dog",
+          "woccon": "Taus-se",
+          "source_line": "Dog= Taus-se (misspelled as Tauh-he)",
+          "section": "main"
+        },
+        {
+          "english": "Eleven",
+          "woccon": "Tonne hauk sea",
+          "source_line": "Eleven= Tonne hauk sea (misspelled as Tonne hauk pea)",
+          "section": "main"
+        },
+        {
+          "english": "Fawn (meat)",
+          "woccon": "Witso",
+          "source_line": "Fawn (meat)= Witso (misspelled as Wisto)",
+          "section": "main"
+        },
+        {
+          "english": "A Flap/Dress",
+          "woccon": "Rhiieyau",
+          "source_line": "A Flap/Dress= Rhiieyau",
+          "section": "main"
+        },
+        {
+          "english": "Gunpowder",
+          "woccon": "Rooeyaw",
+          "source_line": "Gunpowder= Rooeyaw (misspelled as Rooeyam) [shows how in Catawba (buhi hiyu= gunpowder and buhi is gun, hiyu means powder]",
+          "section": "main"
+        },
+        {
+          "english": "Hoe",
+          "woccon": "rooe-pu",
+          "source_line": "Hoe=rooe-pu  (in Catawba is is rui-pa with ipa meaning foot.)",
+          "section": "main"
+        },
+        {
+          "english": "House",
+          "woccon": "suke",
+          "source_line": "House= suke (misspelled as ouke)",
+          "section": "main"
+        },
+        {
+          "english": "Ya-",
+          "woccon": "person-genuine",
+          "source_line": "Ya-= person-genuine",
+          "section": "main"
+        },
+        {
+          "english": "Loblolly Pine Place",
+          "woccon": "Yupwaureamau",
+          "source_line": "Loblolly Pine Place= Yupwaureamau",
+          "section": "main"
+        },
+        {
+          "english": "Yupwaure",
+          "woccon": "spear-tree",
+          "source_line": "Yupwaure= spear-tree",
+          "section": "main"
+        },
+        {
+          "english": "Mau",
+          "woccon": "there",
+          "source_line": "Mau=there",
+          "section": "main"
+        },
+        {
+          "english": "Mortar",
+          "woccon": "Wossoo",
+          "source_line": "Mortar= Wossoo (misspelled as Yossoo)",
+          "section": "main"
+        },
+        {
+          "english": "One",
+          "woccon": "Tonne (tu is one in Catawba and literally means little_",
+          "source_line": "One= Tonne (tu is one in Catawba and literally means little_",
+          "section": "main"
+        },
+        {
+          "english": "Sonne Noponne",
+          "woccon": "11",
+          "source_line": "Sonne Noponne=11 (miswritten as 10, and the noponne portion means one)",
+          "section": "main"
+        },
+        {
+          "english": "Wampum",
+          "woccon": "Ettoco",
+          "source_line": "Wampum= Ettoco (misspelled as Erroco)",
+          "section": "main"
+        },
+        {
+          "english": "Pease",
+          "woccon": "Coosauk",
+          "source_line": "Pease= Coosauk (Coosauk=wheat in Catawban… probably means literally “Corn-Weed”)",
+          "section": "main"
+        },
+        {
+          "english": "Tobacco pipe",
+          "woccon": "intom",
+          "source_line": "Tobacco pipe= intom (into probably literally means clay)",
+          "section": "main"
+        },
+        {
+          "english": "Potato",
+          "woccon": "Wauti",
+          "source_line": "Potato= Wauti (misspelled as Wauk)",
+          "section": "main"
+        },
+        {
+          "english": "Ronoak/Bead",
+          "woccon": "Rummaen",
+          "source_line": "Ronoak/Bead= Rummaen (misspelled as Rummaer)",
+          "section": "main"
+        },
+        {
+          "english": "Rundlet",
+          "woccon": "Yupyupseunne",
+          "source_line": "Rundlet= Yupyupseunne (misspelled as Ynpyupseunne)",
+          "section": "main"
+        },
+        {
+          "english": "Smoak/Soot",
+          "woccon": "too-she",
+          "source_line": "Smoak/Soot= too-she",
+          "section": "main"
+        },
+        {
+          "english": "Snake",
+          "woccon": "Yau-hauk",
+          "source_line": "Snake= Yau-hauk (ya is catawba for snake and sira-k is grass)",
+          "section": "main"
+        },
+        {
+          "english": "That’s all",
+          "woccon": "Cuttaune and may be ended by interrogative mode marker |-ne| and means “That's all?”",
+          "source_line": "That’s all= Cuttaune and may be ended by interrogative mode marker |-ne| and means “That’s all?”",
+          "section": "main"
+        },
+        {
+          "english": "White",
+          "woccon": "waurraupa which is a metaphoric extension from white hot.",
+          "source_line": "White= waurraupa which is a metaphoric extension from white hot.",
+          "section": "main"
+        },
+        {
+          "english": "Wind/Wind is blowing",
+          "woccon": "Yuh-hor",
+          "source_line": "Wind/Wind is blowing= Yuh-hor (misspelled as Yuncor)",
+          "section": "main"
+        },
+        {
+          "english": "Comb",
+          "woccon": "sacketoome posswa (on top of=sacke, toome= hair, poss=skin, wa=third person possessive”",
+          "source_line": "Comb= sacketoome posswa (on top of=sacke, toome= hair, poss=skin, wa=third person possessive”",
+          "section": "main"
+        },
+        {
+          "english": "Seven- nam-mee Which is three plus the ending seen in Eight",
+          "woccon": "Nupsau",
+          "source_line": "Seven- nam-mee Which is three plus the ending seen in Eight=Nupsau",
+          "section": "main"
+        },
+        {
+          "english": "Sonne",
+          "woccon": "ten, Nam-me",
+          "source_line": "Sonne=ten, Nam-me (no-ponne)= three",
+          "section": "main"
+        },
+        {
+          "english": "Old Woman",
+          "woccon": "Yicau (appears to be the possessed form 'your old woman with the second person singular prefix |ya-|",
+          "source_line": "Old Woman- Yicau (appears to be the possessed form ‘your old woman with the second person singular prefix |ya-|",
+          "section": "main"
+        },
+        {
+          "english": "Drunk",
+          "woccon": "Nonnupper “All the Indians are drunk.”",
+          "source_line": "Drunk= Nonnupper “All the Indians are drunk.”",
+          "section": "main"
+        },
+        {
+          "english": "Lazy",
+          "woccon": "Tontaunete= A lazy fellow",
+          "source_line": "Lazy= Tontaunete= A lazy fellow",
+          "section": "main"
+        },
+        {
+          "english": "Remember",
+          "woccon": "Aucummato= I remember it.",
+          "source_line": "Remember= Aucummato= I remember it.",
+          "section": "main"
+        },
+        {
+          "english": "tification and multilingualism in the sixteenth",
+          "woccon": "century Southeast. Ethnohistory, 39",
+          "source_line": "tification and multilingualism in the sixteenth-century Southeast. Ethnohistory, 39(4). 399–451.",
+          "section": "main"
+        },
+        {
+          "english": "Carter, R. 1980. The Woccon Language of North Carolina",
+          "woccon": "Its Genetic Affiliations and",
+          "source_line": "3. Carter, R. 1980. The Woccon Language of North Carolina: Its Genetic Affiliations and",
+          "section": "main"
+        },
+        {
+          "english": "Chamberlain, Alexander F. 1888. The Catawba language. Toronto, ON",
+          "woccon": "Imrie and Graham Printers.",
+          "source_line": "5.Chamberlain, Alexander F. 1888. The Catawba language. Toronto, ON: Imrie and Graham Printers.",
+          "section": "main"
+        },
+        {
+          "english": "America. Archæologia americana",
+          "woccon": "Transactions and collections of the American",
+          "source_line": "America. Archæologia americana: Transactions and collections of the American",
+          "section": "main"
+        },
+        {
+          "english": "Antiquarian Society 2. Cambridge",
+          "woccon": "Cambridge University Press, 1–422.",
+          "source_line": "Antiquarian Society 2. Cambridge: Cambridge University Press, 1–422.",
+          "section": "main"
+        },
+        {
+          "english": "Containing the Exact Description and Natural History of That Country",
+          "woccon": "Together with the",
+          "source_line": "Containing the Exact Description and Natural History of That Country: Together with the",
+          "section": "main"
+        },
+        {
+          "english": "Waccamaw Siouan",
+          "woccon": "Reconciling Ethics, Indigenous Epistemologies, and Colonial Data",
+          "source_line": "Waccamaw Siouan: Reconciling Ethics, Indigenous Epistemologies, and Colonial Data",
+          "section": "main"
+        },
+        {
+          "english": "Archives.” Proceedings of the Linguistic Society of America 9, no. 1 (May)",
+          "woccon": "5717.",
+          "source_line": "Archives.” Proceedings of the Linguistic Society of America 9, no. 1 (May): 5717.",
+          "section": "main"
+        },
+        {
+          "english": "Number Words Blair A. Rudes Source",
+          "woccon": "International Journal of American Linguistics,",
+          "source_line": "Number Words Blair A. Rudes Source: International Journal of American Linguistics,",
+          "section": "main"
+        },
+        {
+          "english": "Vol. 51, No. 4 (Oct., 1985), pp. 566-568, Published by",
+          "woccon": "The University of Chicago Press.",
+          "source_line": "Vol. 51, No. 4 (Oct., 1985), pp. 566-568, Published by: The University of Chicago Press.",
+          "section": "main"
+        },
+        {
+          "english": "Rudes, B.A., 2000. Resurrecting coastal Catawban",
+          "woccon": "The reconstituted phonology and",
+          "source_line": "13. Rudes, B.A., 2000. Resurrecting coastal Catawban: The reconstituted phonology and",
+          "section": "main"
+        },
+        {
+          "english": "morphology of the Woccon language. Southern Journal of Linguistics 24",
+          "woccon": "228-244.",
+          "source_line": "morphology of the Woccon language. Southern Journal of Linguistics 24: 228-244.",
+          "section": "main"
+        },
+        {
+          "english": "South, Stanley, \"The Unabridged Version of Tribes of the Carolina Lowland",
+          "woccon": "Pedee -",
+          "source_line": "16. South, Stanley, \"The Unabridged Version of Tribes of the Carolina Lowland: Pedee -",
+          "section": "main"
+        },
+        {
+          "english": "Sewee",
+          "woccon": "Winyaw - Waccamaw - Cape Fear - Congaree - Wateree - Santee\"",
+          "source_line": "Sewee - Winyaw - Waccamaw - Cape Fear - Congaree - Wateree - Santee\" (1972).",
+          "section": "main"
+        },
+        {
+          "english": "Research Manuscript Series. 16. https",
+          "woccon": "//scholarcommons.sc.edu/archanth_books/16",
+          "source_line": "Research Manuscript Series. 16. https://scholarcommons.sc.edu/archanth_books/16",
+          "section": "main"
+        },
+        {
+          "english": "Eastern Siouan",
+          "woccon": "Catawba and Woccon",
+          "source_line": "1.      Eastern Siouan= Catawba and Woccon",
+          "section": "main"
+        },
+        {
+          "english": "Western Siouan",
+          "woccon": "Dakota, Ofo, Tutelo, Biloxi, etc.",
+          "source_line": "2.      Western Siouan= Dakota, Ofo, Tutelo, Biloxi, etc.",
+          "section": "main"
+        },
+        {
+          "english": "“Waccon was a subdivision of the Waccamaw” https",
+          "woccon": "//stemstudio.waccamaw-siouan.org/resources/language-revitalization",
+          "source_line": "“Waccon was a subdivision of the Waccamaw” https://stemstudio.waccamaw-siouan.org/resources/language-revitalization",
+          "section": "main"
+        }
+      ],
+      "by_section": {
+        "main": {
+          "candidates": 231,
+          "matched": 161,
+          "missing": 70
+        }
+      }
+    },
+    "hybrid": {
+      "profile": "doc_woccon_words",
+      "section": "lawson",
+      "parser_count": 145,
+      "llm_count": 105,
+      "merged_count": 208,
+      "parser_only": 103,
+      "llm_only": 63,
+      "conflicts": [
+        {
+          "key": "tonne\u0000one",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "numeral"
+        },
+        {
+          "key": "num-perre\u0000two",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "numeral"
+        },
+        {
+          "key": "nam-mee\u0000three",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "numeral"
+        },
+        {
+          "key": "punnum-punne\u0000four",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "numeral"
+        },
+        {
+          "key": "nommis-sau\u0000seven",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "numeral"
+        },
+        {
+          "key": "nupsau\u0000eight",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "numeral"
+        },
+        {
+          "key": "weihere\u0000nine",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "numeral"
+        },
+        {
+          "key": "soonenoponne\u0000ten",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "numeral"
+        },
+        {
+          "key": "tonnehaukpea\u0000eleven",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "numeral"
+        },
+        {
+          "key": "soonenomme\u0000twelve",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "numeral"
+        },
+        {
+          "key": "winnop\u0000twenty",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "numeral"
+        },
+        {
+          "key": "rummaer\u0000roanoak",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "noun"
+        },
+        {
+          "key": "tooseawau\u0000kettle",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "noun"
+        },
+        {
+          "key": "soccon\u0000mink",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "noun"
+        },
+        {
+          "key": "yicau\u0000old woman",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "noun"
+        },
+        {
+          "key": "rooeyaukitte\u0000breeches",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "noun"
+        },
+        {
+          "key": "rooesoopossoo\u0000stockings",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "noun"
+        },
+        {
+          "key": "yauka\u0000a little while ago",
+          "field": "pos",
+          "parser": "noun",
+          "llm": "adv"
+        },
+        {
+          "key": "yottoha\u0000yesterday",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "adv"
+        },
+        {
+          "key": "tontarinte\u0000how many",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "pron"
+        },
+        {
+          "key": "quauke\u0000will you go along with me",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "verb"
+        },
+        {
+          "key": "yuppame\u0000go you",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "verb"
+        },
+        {
+          "key": "mothei\u0000give it to me",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "verb"
+        },
+        {
+          "key": "cuttaune\u0000that's all",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "phrase"
+        },
+        {
+          "key": "caure\u0000dead",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "adj"
+        },
+        {
+          "key": "nauhauhoore-ene\u0000i will sell you goods very cheap",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "phrase"
+        },
+        {
+          "key": "nonnupper\u0000all the indians are drunk",
+          "field": "pos",
+          "parser": "noun",
+          "llm": "phrase"
+        },
+        {
+          "key": "noccooeraute\u0000have you got anything to eat",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "phrase"
+        },
+        {
+          "key": "waurepa\u0000i am sick",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "phrase"
+        },
+        {
+          "key": "aucummato\u0000i remember it",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "verb"
+        },
+        {
+          "key": "sauhau\u0000let it alone",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "verb"
+        },
+        {
+          "key": "yonne\u0000peaches",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "noun"
+        },
+        {
+          "key": "nimmia\u0000hickory nuts",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "noun"
+        },
+        {
+          "key": "wottiyau\u0000mouth harp",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "noun"
+        },
+        {
+          "key": "wawawa\u0000snow",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "noun"
+        },
+        {
+          "key": "tsaure\u0000cockles",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "noun"
+        },
+        {
+          "key": "yupwauremauandtooptatmeer\u0000waccon towns",
+          "field": "pos",
+          "parser": "unknown",
+          "llm": "noun"
+        }
+      ],
+      "carry_forward": {
+        "carried_forward_count": 0,
+        "carried_forward": []
+      },
+      "dropped_vs_previous": [
+        {
+          "woccon": "Rummissauwoune",
+          "english": "Button",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "Soone noponne",
+          "english": "eleven",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "Wonsh-shee",
+          "english": "arrow, awl, chert, flint",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "Wee-kau belt",
+          "english": "string",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "chaunoc",
+          "english": "otter",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "Roo or Ru",
+          "english": "thing or nothing",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "Wittapare",
+          "english": "sun or moon (literally it is sky)",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "Waurepa",
+          "english": "I am sick [literally one’s fever]",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "Rooeyaukitte",
+          "english": "Breeches [literally split dress]",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "Quauke",
+          "english": "Will you come along with me?",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "Quaute",
+          "english": "come along/Will you go along with me?",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "Taus-se",
+          "english": "dog",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "Tonne hauk sea",
+          "english": "eleven",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "Witso",
+          "english": "fawn (meat)",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "Rhiieyau",
+          "english": "a flap/dress",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "Rooeyaw",
+          "english": "gunpowder",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "rooe-pu",
+          "english": "hoe",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "suke",
+          "english": "house",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "Ya-",
+          "english": "person-genuine",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "Yupwaureamau",
+          "english": "Loblolly Pine Place",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "Wossoo",
+          "english": "mortar",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "Ettoco",
+          "english": "Wampum",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "Coosauk",
+          "english": "Pease",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "intom",
+          "english": "Tobacco pipe",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "Wauti",
+          "english": "Potato",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "Rummaen",
+          "english": "Ronoak/Bead",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "Yupyupseunne",
+          "english": "Rundlet",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "too-she",
+          "english": "Smoak/Soot",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "Yau-hauk",
+          "english": "Snake",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "Wittapare",
+          "english": "Sun",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "Yuh-hor",
+          "english": "Wind/Wind is blowing",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "Tontaunete",
+          "english": "Lazy fellow",
+          "previous_method": "unknown"
+        },
+        {
+          "woccon": "Aucummato",
+          "english": "I remember it.",
+          "previous_method": "unknown"
+        }
+      ]
+    },
+    "kept_catawba_count": 0
   }
 }

@@ -1,0 +1,78 @@
+{
+  "source_path": "Articles/Carter-WocconLanguageNorth-1980.pdf",
+  "source_url": "https://drive.google.com/file/d/1QieCrXYLhuui2BpCyOzURsSllS28d3zV/view",
+  "content_language": "woccon",
+  "lexicon_entries": [],
+  "grammar_notes": [
+    {
+      "text": "Claim: The Woccon forms for 'snow' (Wawawa) and 'rain' (Yawowa) contain a modal suffix cognate with the Catawba suffix [-we], which marks potential states. Evidence: Woccon 'Wawawa' (snow) parallels Catawba 'wa?wo' / 'wa?wowe' (it may snow). Woccon 'Yawowa' (rain) parallels Catawba roots for water (ya, yqhe, ye, yehiyq). Structure: The suffix [-wa] in Woccon corresponds to [-we] in Catawba. Use: This suffix is used to indicate potentiality or possibility regarding the state described by the root. Caveats: The author notes that the Woccon form 'Wawawa' apparently contains this suffix, and 'Yawowa' parallels it, suggesting a consistent morphological pattern for weather phenomena indicating potential occurrence.",
+      "source_page": 173,
+      "source_page_end": 173,
+      "source_excerpt": "(19) W Wawawa snow, C wa?, wa?wo it may snow. The Woccon form apparently contains a suffix cognate to the Catawba [-we], a modal suffix marking potential states. (20) W Yup-se rum, Yawowa rain; C ya, yqhe, ye, yehiyq water. The Woccon form Yawowa rain parallels the form Wawawa snow and again contains the modal suffix.",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 7,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: The Proto-Catawban (PC) root for the number 'three' contained a medial [*mn] cluster. Evidence: Comparative analysis of cognates across Siouan languages. Catawba [namone], Lakhota [resmni], and Omaha [dabdi] preserve the cluster or its reflexes. Woccon [Nam-mee] (phonetically [nami]) and Tutelo [nani] have simplified the cluster, but in different ways. Structure: PC *...mn... > Woccon [nami] (loss of second element 'n') vs. Tutelo [nani] (loss of first element 'm'). Use: This reconstruction establishes the PC form as containing the medial cluster, distinguishing Woccon's phonological evolution (loss of nasal) from Tutelo's (loss of stop). Caveat: The specific PC root is not fully reconstructed in the text, but the presence of the medial [*mn] cluster is the attested feature.",
+      "source_page": 179,
+      "source_page_end": 179,
+      "source_excerpt": "Proto-Siouan root contained a medial [*mn] cluster is clearly shown by such forms as Catawba [namone], Lakhota [resmni], and Omaha [dabdi]. Woccon and Tutelo have both simplified this cluster, but they have done so in different ways: Tutelo... has lost the first element, while Woccon... has lost the second. Thus, Tutelo has [nani], while Woccon has Nam-mee, phonetically [nami].",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 19,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: The Proto-Catawban (Coastal Catawban) root for the number 'two' is reconstructed as *ne (or similar, based on the Woccon root alone), distinct from the Catawba form which incorporates the predicative suffix -re. Evidence: The text states that the citation form of 'two' in both Woccon and Catawba incorporates the predicative suffix [-re] from Tutelo/other Siouan languages, but 'various compounds in Woccon show the root alone.' This implies the underlying proto-root is isolable in Woccon compounds. Structure: Root *ne (reconstructed) + optional predicative suffix -re (innovated in Catawba, borrowed/retained in Woccon citation forms). Use: When coining new forms or analyzing compounds, the bare root should be used for 'two' in Woccon, whereas Catawba requires the suffixed form. Caveat: The text notes that Woccon and Catawba share common innovations, but the isolation of the root in Woccon compounds suggests a divergence in how the predicative suffix is applied or retained in the base form.",
+      "source_page": 1,
+      "source_page_end": 1,
+      "source_excerpt": "For example, the citation form of the number two in both languages has incorporated the predicative suffix from Tutelo but from all Siouan languages is so [-re], although various compounds in Woccon show the root alone.",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 20,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "CLAIM: Proto-Catawban (Coastal Catawban) exhibits a compound numeral structure for 'eleven' consisting of the root for 'one' followed by a linker/plus morpheme and the root for 'ten'. This structure is reconstructed based on Woccon attested forms and comparative evidence from Lakhota and Catawba.\n\nEVIDENCE & STRUCTURE:\n1. Woccon Attested: 'Tonne hauk pea' (eleven).\n   - Morpheme Breakdown: 'Tonne' (one) + 'hauk' (plus/linker) + 'pea' (ten).\n   - Note: The text notes 'Tonne hauk pea' looks plausible as 'one plus ten'.\n2. Comparative Lakhota: '[wikcemna akhe w,zi]' (eleven).\n   - Structure: 'wikcemna' (ten) + 'akhe' (plus/linker) + 'w,zi' (one).\n   - Note: Lakhota order is Ten-Plus-One, whereas Woccon appears to be One-Plus-Ten, or potentially variable. The text suggests 'hauk' is cognate with Lakhota '[akhe]'.\n3. Proto-Catawban Reconstruction Implication:\n   - Root for 'one': *tonne (Woccon) / *w,zi (Lakhota cognate set).\n   - Root for 'ten': *pi ~ *wi (Woccon 'pea'/'pi') / *picano (Catawba) / *wikcemna (Lakhota).\n   - Linker/Plus: *hauk (Woccon) / *akhe (Lakhota).\n\nUSE: To construct or analyze the number 'eleven' in Proto-Catawban/Woccon, combine the stem for 'one' with the stem for 'ten' using the linker *hauk. The order may vary (One-Plus-Ten in Woccon vs Ten-Plus-One in Lakhota), but the combinatorial elements are consistent.\n\nCAVEATS: The text notes that the root for ten in Woccon is [pi ~ wi], and 'pea' is the form used in the compound. The cognacy of the Woccon 'pi/wi' with Lakhota 'wi-' is considered weak due to unusual sound correspondence, but the structural parallel of using a 'plus' element is strong. The Woccon form 'Tonne hauk pea' is explicitly analyzed as 'Tonne one, hauk plus, and pea ten'.",
+      "source_page": 178,
+      "source_page_end": 178,
+      "source_excerpt": "In nearly all Siouan languages the numbers eleven and twelve mean ten plus one and ten plus two, respectively... Lawson's Woccon forms are as follows: ... Tonne hauk pea eleven... The Woccon form thus looks like Tonne one, hauk plus, and pea ten... hauk is possibly cognate with Lakhota [akhe]...",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 17,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Proto-Catawban (PNC) *pa' is reconstructed for 'moon'. Evidence: This reconstruction is supported by comparative data from related languages, including Catawba (C) 'ina', Lumbee (L) 'wi', and Siouan (S) forms. The text notes that these forms suggest a common origin. Structure: The root is *pa'. Use: This form serves as the lexical base for 'moon' in Proto-Catawban. Caveats: The text presents this as a suggestion based on comparative evidence ('suggests that they might indeed be such').",
+      "source_page": 182,
+      "source_page_end": 182,
+      "source_excerpt": "PNC *pa' moon. suggests that they might indeed be such: Two: W Num-perre; C nqpre, n4p oBreaer;: W Ourka; C nome?; S nyakwai?; PS *nwpa; B nwpa; L nqpa; Y nQw Pe.P *ku-nuks; Ca naw?ci?. Three: W Nam-mee; C namone; PS A Proto-Macro-Siouan root [*n(y)akw?] *ramni; B dani; L yamni; Y nQka; PNC is immediately suggested, from which both of the Eastern Siouan forms could be derived.",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 25,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Proto-Catawban (PNC) *ramni is reconstructed for 'three'. Evidence: The text states that PNC *ramni is 'immediately suggested' from a Proto-Macro-Siouan root [*n(y)akw?]. It is compared with Woccon (W) 'Nam-mee', Catawba (C) 'namone', Biloxi (B) 'dani', Lumbee (L) 'yamni', and Yuchi (Y) 'nQka'. Structure: The root is *ramni. Use: This form serves as the lexical base for the numeral 'three' in Proto-Catawban. Caveats: The derivation is linked to a wider Proto-Macro-Siouan root, and the text notes that Eastern Siouan forms could be derived from this PNC reconstruction.",
+      "source_page": 182,
+      "source_page_end": 182,
+      "source_excerpt": "Three: W Nam-mee; C namone; PS A Proto-Macro-Siouan root [*n(y)akw?] *ramni; B dani; L yamni; Y nQka; PNC is immediately suggested, from which both of the Eastern Siouan forms could be derived. Woccon [r] corresponds with the Catawba [n] in other forms, as noted above.",
+      "grammar_lineage": "proto_catawban",
+      "source_chunk_index": 25,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "pronunciation_notes": [],
+  "cultural_notes": [],
+  "audit": {
+    "raw_lexicon_count": 0,
+    "kept_lexicon_count": 0,
+    "dropped_missing_fields": [],
+    "dropped_duplicates": [],
+    "dropped_non_dict": 0,
+    "kept_catawba_count": 0
+  }
+}

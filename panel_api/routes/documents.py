@@ -5,7 +5,7 @@ from fastapi import APIRouter, BackgroundTasks, File, Form, HTTPException, Uploa
 from fastapi.responses import FileResponse
 from sqlalchemy.orm import Session
 
-from panel_api.db import CanonicalLexicon, CanonicalRule, PendingLexicon, PendingRule, SourceDocument
+from panel_api.db import CanonicalLexicon, CanonicalRule, PendingCatawbaLexicon, PendingLexicon, PendingRule, SourceDocument
 from panel_api.deps import CurrentUser, DbSession, RequireWorker
 from panel_api.extraction_config import validate_extraction_config
 from panel_api.schemas import DriveLinkRequest, MergedSourceOut, SourceDocumentOut, SourceDocumentPatch
@@ -25,13 +25,38 @@ from panel_api.services.ingest import (
     run_ingest_background,
     save_upload_file,
 )
+from panel_api.services.document_files import (
+    document_file_availability,
+    resolve_pdf_path,
+    staging_file_path,
+)
+from panel_api.services.staging_sync import counts_from_staging_file, sync_staging_from_filesystem
 
 router = APIRouter(prefix="/documents", tags=["documents"])
 
 
-def _extraction_counts(db: Session, doc_id: str) -> dict:
+def _extraction_counts(db: Session, doc_id: str, doc: Optional[SourceDocument] = None) -> dict:
     """Pending + committed items per extraction category for library badges."""
     pending_statuses = ("pending", "modified")
+    doc = doc or db.get(SourceDocument, doc_id)
+    if doc and getattr(doc, "content_language", None) == "catawba":
+        vocabulary = (
+            db.query(PendingCatawbaLexicon)
+            .filter(
+                PendingCatawbaLexicon.source_document_id == doc_id,
+                PendingCatawbaLexicon.status.in_(pending_statuses + ("approved",)),
+            )
+            .count()
+        )
+        file_counts = counts_from_staging_file(getattr(doc, "staging_path", None)) or {}
+        counts = {
+            "vocabulary": vocabulary or file_counts.get("vocabulary", 0),
+            "grammar": file_counts.get("grammar", 0),
+            "pronunciation": file_counts.get("pronunciation", 0),
+            "cultural": file_counts.get("cultural", 0),
+        }
+        return counts
+
     vocabulary = (
         db.query(PendingLexicon)
         .filter(
@@ -61,6 +86,11 @@ def _extraction_counts(db: Session, doc_id: str) -> dict:
             )
             .count()
         )
+    if doc and getattr(doc, "staging_path", None):
+        file_counts = counts_from_staging_file(doc.staging_path) or {}
+        for key in ("vocabulary", "grammar", "pronunciation", "cultural"):
+            if counts.get(key, 0) == 0 and file_counts.get(key):
+                counts[key] = file_counts[key]
     return counts
 
 
@@ -89,9 +119,9 @@ def _doc_counts(db: Session, doc: SourceDocument) -> Optional[dict]:
             "base_entries": base_entries,
             "variants_from_other_sources": variants,
             "unmatched_pending": unmatched,
-            "extracted": _extraction_counts(db, doc.id),
+            "extracted": _extraction_counts(db, doc.id, doc),
         }
-    counts: dict = {"extracted": _extraction_counts(db, doc.id)}
+    counts: dict = {"extracted": _extraction_counts(db, doc.id, doc)}
     if doc.drive_file_id or doc.source_url:
         variants = (
             db.query(CanonicalLexicon)
@@ -109,6 +139,7 @@ def _doc_counts(db: Session, doc: SourceDocument) -> Optional[dict]:
 def _doc_out(doc: SourceDocument, db: Session, counts: Optional[dict] = None) -> SourceDocumentOut:
     out = SourceDocumentOut.model_validate(doc)
     out.counts = counts if counts is not None else _doc_counts(db, doc)
+    out.has_pdf, out.has_staging = document_file_availability(doc)
     return out
 
 
@@ -136,6 +167,8 @@ def _dedupe_library_documents(docs: list[SourceDocument]) -> list[SourceDocument
         key = None
         if doc.drive_file_id:
             key = f"drive:{doc.drive_file_id}"
+        elif getattr(doc, "staging_path", None):
+            key = f"staging:{doc.staging_path}"
         elif getattr(doc, "content_hash", None):
             key = f"hash:{doc.content_hash}"
         if key:
@@ -202,6 +235,8 @@ def _library_sort_key(out: SourceDocumentOut) -> tuple:
         if out.source_type == "pronunciation_guide"
         else 2
         if out.is_seed
+        else 2
+        if out.source_type in ("catawba_staging", "woccon_staging", "context_staging")
         else 3
     )
     group_rank = 0
@@ -414,6 +449,7 @@ async def create_from_link(
 
 @router.get("", response_model=list[SourceDocumentOut])
 def list_documents(db: DbSession, user: CurrentUser):
+    sync_staging_from_filesystem(db)
     docs = _dedupe_library_documents(db.query(SourceDocument).all())
     out = _group_library_outputs(docs, db)
     out.sort(key=_library_sort_key)
@@ -448,15 +484,36 @@ def delete_document(doc_id: str, db: DbSession, user: RequireWorker):
     _delete_source_document(db, doc)
 
 
+@router.get("/{doc_id}/staging")
+def get_document_staging(doc_id: str, db: DbSession, user: CurrentUser):
+    doc = db.get(SourceDocument, doc_id)
+    if not doc:
+        raise HTTPException(status_code=404, detail="Document not found")
+    path = staging_file_path(doc)
+    if not path:
+        raise HTTPException(status_code=404, detail="Staging file not found")
+    return FileResponse(path, filename=f"{doc.title}.json", media_type="application/json")
+
+
 @router.get("/{doc_id}/file")
 def get_document_file(doc_id: str, db: DbSession, user: CurrentUser):
     doc = db.get(SourceDocument, doc_id)
     if not doc:
         raise HTTPException(status_code=404, detail="Document not found")
+
+    pdf_path = resolve_pdf_path(doc)
+    if pdf_path:
+        return FileResponse(pdf_path, filename=f"{doc.title}{pdf_path.suffix}")
+
     if doc.source_url and not doc.local_path:
         from fastapi.responses import RedirectResponse
 
         return RedirectResponse(url=doc.source_url)
-    if not doc.local_path or not os.path.isfile(doc.local_path):
-        raise HTTPException(status_code=404, detail="File not available locally")
-    return FileResponse(doc.local_path, filename=doc.title)
+
+    detail = "PDF not available"
+    if getattr(doc, "staging_path", None):
+        detail = (
+            "PDF not available for this source. "
+            "Open Staging to view extracted JSON, or review entries under Pending → Catawba lexicon."
+        )
+    raise HTTPException(status_code=404, detail=detail)

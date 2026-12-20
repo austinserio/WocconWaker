@@ -1,0 +1,211 @@
+{
+  "source_path": "Catawba Language/Catawba Language_Mills-StatisticsOfSouthCarolina-1826.pdf",
+  "source_url": null,
+  "content_language": "catawba",
+  "lexicon_entries": [],
+  "grammar_notes": [],
+  "pronunciation_notes": [],
+  "cultural_notes": [
+    {
+      "text": "The text mentions 'a few specimens of the language of the Catawba Indians' are to be subjoined, but the provided excerpt ends before listing any vocabulary or grammatical specimens.",
+      "source_excerpt": "The text mentions 'a few specimens of the language of the Catawba Indians' are to be subjoined, but the provided excerpt",
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Haiglar is identified as 'king of the Catawba nation'.",
+      "source_excerpt": "Haiglar is identified as 'king of the Catawba nation'.",
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Prow or Trow is identified as 'king of the Catawbas, elected 1765'.",
+      "source_excerpt": "Prow or Trow is identified as 'king of the Catawbas, elected 1765'.",
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The Catawba Indians are wholly unacquainted with the etymology of their own words, and it is desirable, if possible, that this should be obtained, as it would throw considerable light on their language.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "The Catawba Indians are wholly unacquainted with the etymology of their own words, and it is desirable, if possible, tha",
+      "source_chunk_index": 1,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Gen. Scott is identified as the present chief of the Catawba nation, and the grandfather of the person referenced in the footnote.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Gen. Scott is identified as the present chief of the Catawba nation, and the grandfather of the person referenced in the",
+      "source_chunk_index": 1,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "catawba_entries": [
+    {
+      "catawba": "Ne-po-ya",
+      "english": "One",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "One, Ne-po-ya."
+    },
+    {
+      "catawba": "Non-yaw",
+      "english": "My daughter",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "My daughter, - Non-yaw."
+    },
+    {
+      "catawba": "Nau-pa-re",
+      "english": "Two",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Two, Nau-pa-re."
+    },
+    {
+      "catawba": "Cow-re-dha-har-ree",
+      "english": "My son",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "My son, - - Cow-re-dha-har-ree."
+    },
+    {
+      "catawba": "No-mon-da",
+      "english": "Three",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Three, No-mon-da."
+    },
+    {
+      "catawba": "Cow-sin-nee-wi-ra",
+      "english": "A fine boy",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "A fine boy, - - Cow-sin-nee-wi-ra."
+    },
+    {
+      "catawba": "Purree-purree",
+      "english": "Four",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Four, Purree-purree."
+    },
+    {
+      "catawba": "Ya-wee-can-nee",
+      "english": "A beautiful girl",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "A beautiful girl, Ya-wee-can-nee."
+    },
+    {
+      "catawba": "Puc-tree",
+      "english": "Five",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Five, Puc-tree."
+    },
+    {
+      "catawba": "Cow-ri-dhagh",
+      "english": "A baby",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "A baby, - - Cow-ri-dhagh."
+    },
+    {
+      "catawba": "Ne-purree",
+      "english": "Six",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Six. Ne-purree."
+    },
+    {
+      "catawba": "Ne-mough-sa-ragh",
+      "english": "I love you",
+      "pos": "verb",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "I love you - - Ne-mough-sa-ragh."
+    },
+    {
+      "catawba": "Was-sin-nee",
+      "english": "Seven",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Seven, Was-sin-nee."
+    },
+    {
+      "catawba": "Yon-e-go-jau",
+      "english": "My wife",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "My wife, - - Yon-e-go-jau."
+    },
+    {
+      "catawba": "Ne-pis-saw",
+      "english": "Eight",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Eight, Ne-pis-saw."
+    },
+    {
+      "catawba": "Borough-hend-ha",
+      "english": "My brother",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "My brother, - Borough-hend-ha."
+    },
+    {
+      "catawba": "Pat-chaw",
+      "english": "Nine",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Nine, Pat-chaw."
+    },
+    {
+      "catawba": "Cunree-har-ree-yaw-ee",
+      "english": "The girl that I love",
+      "pos": "noun",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "The girl that I love, { Cunree-har-ree-yaw-ee."
+    },
+    {
+      "catawba": "Pitch-in-nee",
+      "english": "Ten",
+      "pos": "numeral",
+      "woccon_cited": null,
+      "source_page": null,
+      "source_excerpt": "Ten, Pitch-in-nee."
+    }
+  ],
+  "audit": {
+    "raw_lexicon_count": 0,
+    "kept_lexicon_count": 0,
+    "dropped_missing_fields": [],
+    "dropped_duplicates": [],
+    "dropped_non_dict": 0,
+    "kept_catawba_count": 19
+  }
+}

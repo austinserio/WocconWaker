@@ -53,6 +53,10 @@
           "type": "array",
           "items": { "type": "string" }
         },
+        "carter_catawba_forms": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
         "notes": { "type": ["string", "null"] },
         "citation_short": { "type": "string", "minLength": 1 },
         "source_path": { "type": "string", "minLength": 1 }

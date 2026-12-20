@@ -1,0 +1,17 @@
+{
+  "source_path": "Catawba Language/Catawba Language_Gallatin-SynopsisOfTheIndianTribes-1836.pdf",
+  "source_url": null,
+  "content_language": "catawba",
+  "lexicon_entries": [],
+  "grammar_notes": [],
+  "pronunciation_notes": [],
+  "cultural_notes": [],
+  "audit": {
+    "raw_lexicon_count": 0,
+    "kept_lexicon_count": 0,
+    "dropped_missing_fields": [],
+    "dropped_duplicates": [],
+    "dropped_non_dict": 0,
+    "kept_catawba_count": 0
+  }
+}

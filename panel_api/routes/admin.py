@@ -6,13 +6,14 @@ import os
 
 from panel_api.db import AuditLog, PendingLexicon, PendingRule, SourceDocument, get_session_factory, init_db
 from panel_api.deps import DbSession, RequireAdmin
-from panel_api.schemas import AuditLogOut, BackfillCitationsResponse, CommitResponse, ComparativeImportResponse, ReextractRequest, ReextractResponse, VocabBaseSyncResponse
+from panel_api.schemas import AuditLogOut, BackfillCitationsResponse, CommitResponse, ComparativeImportResponse, ReextractRequest, ReextractResponse, StagingSyncResponse, VocabBaseSyncResponse
 from panel_api.extraction_config import validate_extraction_config
 from panel_api.services.base_vocab import import_base_vocab
 from panel_api.services.citation_backfill import backfill_from_citations
 from panel_api.services.commit import commit_pending, export_unified_json, reload_assistant
 from panel_api.services.comparative_import import import_comparative_all
 from panel_api.services.ingest import reload_document_text, run_reextract_background
+from panel_api.services.staging_sync import sync_staging_from_filesystem
 
 router = APIRouter(prefix="/admin", tags=["admin"])
 
@@ -67,6 +68,22 @@ def sync_vocab_base(db: DbSession, admin: RequireAdmin):
         document_id=result.get("document_id", ""),
         pronunciation=result.get("pronunciation"),
     )
+
+
+@router.post("/staging/sync", response_model=StagingSyncResponse)
+def sync_staging(db: DbSession, admin: RequireAdmin):
+    result = sync_staging_from_filesystem(db)
+    db.add(
+        AuditLog(
+            entity_type="staging_sync",
+            entity_id="filesystem",
+            action="sync",
+            user_id=admin.id,
+            payload_json=str(result),
+        )
+    )
+    db.commit()
+    return StagingSyncResponse(**result)
 
 
 @router.get("/commit/preview")

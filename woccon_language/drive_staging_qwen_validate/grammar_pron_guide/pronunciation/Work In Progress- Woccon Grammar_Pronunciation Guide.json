@@ -1,0 +1,45 @@
+{
+  "source_path": "Work In Progress- Woccon Grammar/Pronunciation Guide",
+  "source_url": "https://drive.google.com/file/d/12ayErZai_QDICFJcR80H5mGtkVQbr0uww76vUj5k7WY/view",
+  "content_language": "woccon",
+  "lexicon_entries": [],
+  "grammar_notes": [],
+  "pronunciation_notes": [
+    {
+      "text": "Woccon Vowel Pronunciation Guide:\n- 'a' is pronounced as 'ah' (as in Father).\n- 'e' is pronounced as 'ay' (as in way).\n- 'i' is pronounced as 'ee' (as in weep).\n- 'o' is pronounced as 'oh' (as in Row).\n- 'oo' is an elongated 'oh'.\n- 'u' is pronounced as 'oo' (as in choose).\n- 'ą́' is listed but no pronunciation guide is provided in the text.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Pronunciation: a= ah as in Father ą́= e=ay as in way i=ee as in weep o=oh as in Row oo= elongated oh u= oo as in choose",
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Woccon Consonant and Special Sound Pronunciation:\n- 'r' and 'n' are nasalized and trilled.\n- 'č' is pronounced as 'ch'.\n- 'J' is pronounced as 'ch'.\n- The glottal stop is described as the pause between 'uh' and 'oh' in 'uhoh', represented orthographically as '--' (e.g., uh--oh).",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "r&n are nasalized and trilled (probably not the right word) č=ch J= ch Glottal stop- the pause between uh and oh in uhoh represented as= uh--oh",
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Orthographic Variations and Alternative Pronunciations (likely reflecting dialectal or historical spelling variations):\n- 'oo' can correspond to 'u'.\n- 'o' can correspond to 'ah'.\n- 'che' is pronounced as 'chi'.\n- 'ou' corresponds to 'oo'.\n- 'au' corresponds to 'aw'.\n- 'e' can correspond to 'eh'.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Wa cahn- oo= u o= ah che= chi Oh ou= oo au= aw e=eh",
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "cultural_notes": [],
+  "audit": {
+    "raw_lexicon_count": 0,
+    "kept_lexicon_count": 0,
+    "dropped_missing_fields": [],
+    "dropped_duplicates": [],
+    "dropped_non_dict": 0,
+    "kept_catawba_count": 0
+  }
+}

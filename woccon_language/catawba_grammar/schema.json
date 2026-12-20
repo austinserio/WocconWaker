@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Catawba comparative grammar sidecars",
+  "description": "Comparative evidence only — never Woccon teaching rules.",
+  "content_language": "catawba",
+  "types": {
+    "morpheme": {
+      "required": ["form", "type", "confidence"],
+      "properties": {
+        "form": { "type": "string" },
+        "type": { "enum": ["prefix", "suffix", "clitic"] },
+        "function": { "type": "string" },
+        "gloss": { "type": "string" },
+        "confidence": { "enum": ["heuristic", "scholar_stated", "llm_inferred", "linguist_approved"] },
+        "source_path": { "type": "string" },
+        "source_excerpt": { "type": "string" }
+      }
+    },
+    "compound": {
+      "required": ["surface_form", "components", "confidence"],
+      "properties": {
+        "surface_form": { "type": "string" },
+        "gloss": { "type": "string" },
+        "components": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "form": { "type": "string" },
+              "gloss": { "type": "string" }
+            }
+          }
+        },
+        "confidence": { "enum": ["heuristic", "scholar_stated", "llm_inferred", "linguist_approved"] },
+        "source_path": { "type": "string" },
+        "source_excerpt": { "type": "string" }
+      }
+    },
+    "sense": {
+      "required": ["sense_id", "english", "pos", "catawba_form"],
+      "properties": {
+        "sense_id": { "type": "string" },
+        "english": { "type": "string" },
+        "pos": { "type": "string" },
+        "catawba_form": { "type": "string" },
+        "confidence": { "enum": ["heuristic", "scholar_stated", "llm_inferred", "linguist_approved"] },
+        "source_path": { "type": "string" }
+      }
+    }
+  }
+}

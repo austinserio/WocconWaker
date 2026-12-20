@@ -42,15 +42,54 @@ Everyday engine = **Lawson ↔ Catawba**, not “derive everything from PSC.”
 
 ## Operational pipeline (how we expand past 143)
 
+**Linear reconstruction pipeline (Option A, Aug 2026):** use scholar spellings at each stage; do not train a phonetic→Lawson exact-match mapper (measured 0/13 on gold phonetics).
+
 ```text
 Want a Woccon form for gloss G?
 
-1. Attested in Lawson (cleaned)?     → use it                    (Tier 1)
-2. Else usable Catawba cognate?      → project via W↔C rules     (Tier 2)
-3. Else PS/PSC cognate + real rule?  → project cautiously        (Tier 2/3)
-4. Else                              → do not auto-coin
-                                       (or mark speculative Tier 3)
+1. Attested in English-Woccon / Lawson (cleaned)?
+   → use exact community spelling                          (Tier 1)
+
+2. Else: usable Catawba cognate?
+   → project via W↔C sound laws to Rudes phonetic form    (Tier 2 reconstruction)
+   → emit structured confidence (rules, status, cognate type, disagreement)
+   → holdout reports precision *per confidence band* vs Rudes *-reconstructions
+
+3. For NEW teaching display only (Lawson never wrote it):
+   → thin Latin display formatter from phonetic             (Tier 2 display)
+   → label provenance_status: reconstructed
+
+4. Else PS/PSC cognate + real rule?
+   → project cautiously                                     (Tier 2/3)
+
+5. Else
+   → do not auto-coin / mark unknown
 ```
+
+```mermaid
+flowchart LR
+  G[Gloss] --> A{Attested in English-Woccon?}
+  A -->|yes| T1[Tier1 exact community spelling]
+  A -->|no| C{Catawba cognate?}
+  C -->|yes| P[Sound laws]
+  P --> R[Rudes phonetic form]
+  R --> Conf[Confidence band]
+  Conf --> Gate[Per-band holdout precision]
+  R --> D[Display formatter optional]
+  D --> T2[Tier2 reconstructed display]
+  C -->|no| U[Unknown]
+```
+
+| Stage | Spelling used | Source |
+|-------|---------------|--------|
+| Tier 1 (known words) | Exact English-Woccon `woccon` field | Community list / cleaned Lawson |
+| Reconstruction check | Exact Rudes `*`-reconstitutions | Rudes 2000 appendix |
+| Comparative input | Exact Catawba forms (with diacritics) | Speck / Lieber / Gatschet / Rudes / Carter |
+| Tier 2 display | Latin surface from phonetic | [`lawson_speller.py`](../woccon_reconstruction/lawson_speller.py) — **not** recovered Lawson |
+
+**What we explicitly do not do:** turn `kus` into `cose` via learned grapheme rules and call that reconstruction accuracy. Lawson explorer orthography is underdetermined from phonetics at n≈34 train pairs.
+
+Legacy expansion diagram (scholarly context):
 
 ```mermaid
 flowchart TB
@@ -59,11 +98,11 @@ flowchart TB
   C --> D[Lock correspondences from certain set]
   D --> E[Lineage filter: PC retention vs Catawba innovation]
   E --> F{Gloss needed?}
-  F -->|attested| T1[Tier 1 lexicon]
-  F -->|Catawba cognate| T2[Project Woccon candidate]
+  F -->|attested| T1b[Tier 1 lexicon]
+  F -->|Catawba cognate| T2b[Project Woccon candidate]
   F -->|PS/PSC only| T23[Selective PS/PSC projection]
   F -->|no evidence| X[No coin / speculative only]
-  T2 --> G[Validate with Woccon rule base]
+  T2b --> G[Validate with Woccon rule base]
   T23 --> G
   G --> H[Committee gate + provenance]
   H --> I[Teaching surface: Tier 1 default]
@@ -95,7 +134,7 @@ In rewrite notation `A → B`, **A** is the **LHS** (left-hand side / input), **
 
 Current `rules_unified.json` and extracted grammar notes are a **mix** of all three. Before any auto-coiner ships, rules must be **split and tagged** by kind, with coverage/status (`established` / `tentative` / `singleton`).
 
-**Holdout test (required before trusting projection):** train correspondences on ~113 Lawson items with known cognates; score on ~30 held-out attested forms. Report accuracy and per-rule diagnostics (rule vs coincidence).
+**Holdout test (required before trusting projection):** train correspondences on ~113 Lawson items with known cognates; score on ~30 held-out attested forms. Report **precision and coverage per confidence band**, plus per-rule diagnostics (rule vs coincidence). Legacy blended accuracy remains a diagnostic only.
 
 ---
 
@@ -114,7 +153,7 @@ Current `rules_unified.json` and extracted grammar notes are a **mix** of all th
 ### Missing fuel (priority order)
 
 1. ~~**Structured cognate sets**~~ — **Phase 1 done** (see below). Rudes App. 1–4 as versioned JSON; Carter crosswalk deferred.
-2. **Catawba working lexicon** — form + gloss + source + dialect (Esaw/Saraw when known). Breadth first; morpheme breaks next.
+2. ~~**Catawba working lexicon**~~ — **In progress (Aug 2026):** Speck / Lieber / Gatschet / Aubin extracted to [`catawba_staging/`](../woccon_language/catawba_staging/) (~2,850 entries). Linking pass: [`scripts/link_catawba_lexicon.py`](../scripts/link_catawba_lexicon.py).
 3. ~~**Rule-kind tags**~~ — **Phase 2 done** (see below). Orthographic / sister W↔C / diachronic split with `correspondence_status`.
 4. **Correspondence registry v2** — richer environments, alignment helper, holdout metrics (Phase 3).
 5. **Selective PS/PSC** — CSD ([csd.clld.org](https://csd.clld.org)) for orphan glosses and prefix morphology; not a full family rebuild.
@@ -170,10 +209,12 @@ Projection engine (roadmap R3) reads **only** `sister_wc` / diachronic rows with
 | Tier | Meaning | Default learner use |
 |------|---------|---------------------|
 | **1** | Attested Woccon (Lawson + confirmed community) | Default drills |
-| **2** | Strong Catawba (+ correspondence) projection; optional PS backing | Intermediate / labeled |
+| **2** | Strong Catawba (+ correspondence) projection; optional PS backing | Intermediate / labeled — **gated by confidence band** |
 | **3** | Speculative / typology-only / low coverage | Reference only |
 
-Map to `grammar_tier` + `pattern_origin` as in [RECONSTRUCTION_ROADMAP.md](RECONSTRUCTION_ROADMAP.md).
+**Confidence bands** (orthogonal to provenance tier; see [RECONSTRUCTION_AGENT_HANDOFF.md](RECONSTRUCTION_AGENT_HANDOFF.md) §1): high / medium / low from rule status, cognate type, and input ambiguity. Committee policy is tier-×-band specific (e.g. high-confidence Tier 2 may enter classrooms with disclaimer once precision @ high clears ~85–90%; medium/low stay reference-only).
+
+Map to `grammar_tier` + `pattern_origin` as in [RECONSTRUCTION_ROADMAP.md](RECONSTRUCTION_ROADMAP.md); candidates also carry `confidence_band`.
 
 ---
 
@@ -294,7 +335,7 @@ Reproducible train/holdout split and deterministic Catawba→Woccon proposer eva
 | Holdout report | [`data/holdout_report.json`](../data/holdout_report.json) |
 | Proposer | [`woccon_reconstruction/proposer.py`](../woccon_reconstruction/proposer.py) |
 
-**Headline metrics (v1 proposer):** exact 5 · partial 12 · miss 13 · combined **56.7%** (gate threshold 70% — **documented FAIL**, proceed with caution).
+**Headline metrics (v1 proposer):** exact 5 · partial 12 · miss 13 · combined **56.7%** (legacy gate threshold 70% — **documented FAIL** under the old blended-accuracy policy). Treat the blended number as a **diagnostic**; the successor gate is **precision and coverage per confidence band** (see [Calibration gate](#calibration-gate-aug-2026) below).
 
 **Regenerate:**
 
@@ -330,6 +371,9 @@ Three compounding errors were corrected:
 | Tiered scoring + baseline + ablation | [`woccon_reconstruction/scoring.py`](../woccon_reconstruction/scoring.py) |
 | Recurrence + ablation gate | [`woccon_reconstruction/recurrence.py`](../woccon_reconstruction/recurrence.py) |
 | Morphology track | [`woccon_reconstruction/morphology.py`](../woccon_reconstruction/morphology.py) |
+| Display speller (Tier 2) | [`woccon_reconstruction/lawson_speller.py`](../woccon_reconstruction/lawson_speller.py) |
+| English-Woccon targets | [`woccon_reconstruction/english_woccon.py`](../woccon_reconstruction/english_woccon.py) |
+| Catawba lexicon linking | [`scripts/link_catawba_lexicon.py`](../scripts/link_catawba_lexicon.py) |
 
 **Regenerate pipeline:**
 
@@ -338,6 +382,7 @@ python3 scripts/build_rudes_cognate_seed.py          # applies corrections.json
 python3 scripts/parse_carter_sets.py --write       # re-adds carter_set_ids (seed rebuild clears them)
 python3 scripts/verify_cognate_seed.py             # Lawson vs dictionary.json
 python3 scripts/merge_segment_rules.py             # merge into registry.json
+python3 scripts/link_catawba_lexicon.py --write-seed   # link Catawba lexicon → seed gaps (review first)
 python3 scripts/build_holdout_split.py             # train / dev / test + checksum
 python3 scripts/run_lawson_holdout.py --eval-split dev
 python3 scripts/run_lawson_holdout.py --eval-split test --final   # locked test only
@@ -346,7 +391,7 @@ python3 scripts/import_cognates_to_panel.py
 python3 scripts/import_correspondences_to_panel.py
 ```
 
-**Gate policy (v3):** headline metric is **`value_added_segment`** over the copy baseline. Buckets with **<15** items carry `small_sample_warning` and must not be used as headline numbers. Compounds, reduplication, fragments, corrupt OCR, **affixed** (Woccon-only suffix), and **broken** pairs are scored separately in `metrics_by_bucket`. Rules must fire on **≥1 training item** *and* pass **ablation** — removal must lower the train segment score across all projectable buckets. The firing-count precondition was lowered from 2 to 1 because on ~30 training items it rejected genuine Rudes laws (`b→p`, `rd→d`); ablation is the real filter.
+**Gate policy (v4):** headline metric is **`value_added_segment`** over the copy baseline, scored against **Rudes `*`-reconstructions** (phonetic stage). English-Woccon community spellings and pronunciation guides are **diagnostic / Tier-1 product** metrics — not the reconstruction gate. A separate **attested-bypass** metric reports Tier-1 ceiling (product path uses exact English-Woccon when attested). Buckets with **<15** items carry `small_sample_warning`. Rules must fire on **≥1 training item** *and* pass **ablation**.
 
 **Every report also carries:**
 - `rows_changed_by_rules` — if 0, a flat value-added means *no applicable environment in this split*, not rule failure
@@ -377,7 +422,27 @@ Each sound law needs training examples to be learned *and* held-out examples to 
 
 With one carrier, `rd → d` (*wirdyu* → *widyu*) is a documented Rudes law that can never be both trained and validated on this corpus. [`build_holdout_split.py`](../scripts/build_holdout_split.py) now stratifies by rule environment (`--no-stratify-environments` to disable) so dev/test contain applicable cases; before this, every carrier landed in train and dev/test could not measure any rule at all.
 
-**95% whole-word exact is not achievable** on ~58 certain cognates. Segment value-added over the copy baseline is the honest progress measure, and materially raising it requires more cognates, not more rules.
+**95% whole-word exact is not achievable** on ~58 certain cognates, and **blended 70% accuracy is the wrong success criterion** for revitalization risk: averaging clean and murky cases discards trust information. Segment value-added over the copy baseline remains a useful *diagnostic* of rule lift; the *publication* gate is calibration (next section). Raising high-confidence **coverage** requires more cognates and established carriers, not more rules.
+
+### Calibration gate (Aug 2026)
+
+**Reframe:** selective prediction over average accuracy. With ~90–140 pairs max, the cost of a wrong teaching form is not abstract. Evaluate two things separately:
+
+1. **Coverage** — fraction of proposals in the high-confidence band.
+2. **Precision @ band** — of forms claimed high-confidence, how many match Rudes `*`-targets (and committee review).
+
+A low-coverage / high-precision system is preferable to a mid accuracy score across the board. Progress = more words graduating into high confidence as evidence accumulates (established rules, cognate pairs, morpheme corroboration), not the blended accuracy number creeping upward.
+
+**Concrete requirements (engineering follow-on):**
+
+| Piece | Requirement |
+|-------|-------------|
+| Proposer output | Form + structured confidence: rule IDs + `established`/`tentative`/`singleton`; cognate type (direct / morpheme / inferred); scholar-disagreement / input-ambiguity flags |
+| Holdout report | Precision and coverage **per confidence band** (legacy combined % kept as diagnostic only) |
+| Committee policy | Band-specific: e.g. high → classroom-with-disclaimer above ~85–90% precision; medium/low → reference / explore mode |
+| Growth KPI | Count of high-confidence Tier 2 forms eligible for teaching — not overall exact-match % |
+
+This is a stronger scientific claim than “70% accurate”: a linguist can inspect *why* a given word is high-confidence rather than trusting a black-box percentage.
 
 ### Rules demoted for linguistic reasons
 
@@ -526,15 +591,15 @@ Lexicon linking: normalize Lawson / reconstituted form → `canonical_lexicon.wo
 1. ~~**Import Rudes/Carter cognate sets**~~ — **Done (Phase 1):** [`rudes_carter_seed.json`](../woccon_language/cognate_sets/rudes_carter_seed.json).
 2. ~~**Tag existing rules**~~ — **Done (Phase 2):** [`correspondences/registry.json`](../woccon_language/correspondences/registry.json).
 3. ~~**Upgrade correspondence registry**~~ — **Done (Phase 3):** environments + alignments + gap report.
-4. ~~**Run Lawson holdout evaluation**~~ — **Done (Phase 4):** 56.7% combined (below 70% gate); review failures before bulk coining.
+4. ~~**Run Lawson holdout evaluation**~~ — **Done (Phase 4):** legacy combined 56.7% (below old 70% gate); successor metric is **precision/coverage per confidence band** (calibration gate).
 5. ~~**Stand up cognate_set + correspondence tables**~~ — **Done (Phase 5):** panel DB + API + Comparative browse page.
 
 ### Medium-term (fuel + projection)
 
 6. **Ingest a Catawba working lexicon** (Shea / Rudes drafts / Speck / committee-approved lists) with dialect tags; link to cognate sets.
-7. **Deterministic Catawba→Woccon proposer** using only tagged sister rules + Woccon phoneme/morphology validators; write `reconstruction_candidates` with explanation + rule IDs.
+7. **Deterministic Catawba→Woccon proposer** using only tagged sister rules + Woccon phoneme/morphology validators; write `reconstruction_candidates` with explanation + rule IDs + **confidence band**.
 8. **Selective CSD/PSC path** for orphan glosses and prefixes; never as silent fallback for all glosses.
-9. **Committee policy** on Tier 2 in lessons; wire assistant/lessons to refuse unlabeled coinages.
+9. **Committee policy** on Tier 2 × confidence band in lessons; wire assistant/lessons to refuse unlabeled coinages and non-high bands by default.
 
 ### Parallel archive work (optional but high leverage)
 
@@ -551,11 +616,12 @@ Lexicon linking: normalize Lawson / reconstituted form → `canonical_lexicon.wo
 
 ## Open decisions
 
-1. Official orthography for Tier 1 display: Lawson spelling vs reconstituted phonetic?
-2. Tier 2 in classrooms: disclaimer vs reference-only?
+1. ~~Official orthography for Tier 1 display~~ — **Resolved:** Tier 1 = exact English-Woccon Lawson spelling; Tier 2 reconstruction = Rudes phonetic; Tier 2 display = [`lawson_speller`](woccon_reconstruction/lawson_speller.py) output labeled `reconstructed`.
+2. Tier 2 in classrooms: **band-specific** — high-confidence with disclaimer once precision @ high clears committee bar (~85–90%)? Medium/low reference-only forever?
 3. Rules-first proposer vs ML-assisted ranking (ML never sole authority)?
 4. Which candidate rows may be public vs panel-only?
+5. Exact scoring formula for confidence bands (weights on rule status, carrier count, cognate type, disagreement flags)?
 
 ---
 
-*Recorded: 2026-08-01. Phase 1 cognate seed shipped 2026-08-01. Phase 2 rule-kind registry shipped 2026-08-01. Phase 3 registry v2 + alignments shipped 2026-08-02. Phase 4 holdout report shipped 2026-08-02. Phase 5 panel comparative DB shipped 2026-08-02.*
+*Recorded: 2026-08-01. Phase 1 cognate seed shipped 2026-08-01. Phase 2 rule-kind registry shipped 2026-08-01. Phase 3 registry v2 + alignments shipped 2026-08-02. Phase 4 holdout report shipped 2026-08-02. Phase 5 panel comparative DB shipped 2026-08-02. Calibration reframe (selective prediction over blended 70% accuracy) recorded 2026-08-03.*

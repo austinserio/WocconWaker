@@ -1,0 +1,36 @@
+{
+  "source_path": "IPA_chart_2018.pdf",
+  "source_url": "https://drive.google.com/file/d/1Z3we64js0xVPabFOyQOymwpJFCPuavN5/view",
+  "content_language": "woccon",
+  "lexicon_entries": [],
+  "grammar_notes": [],
+  "pronunciation_notes": [
+    {
+      "text": "The International Phonetic Alphabet (IPA) chart provides the standard symbols for representing Woccon sounds. Consonants are categorized by place (e.g., Bilabial, Alveolar, Velar) and manner (e.g., Plosive, Nasal, Fricative). Vowels are categorized by height (Close, Open) and backness (Front, Central, Back). Diacritics indicate secondary articulations such as aspiration (ʰ), nasalization (̃), and stress (ˈ, ˌ).",
+      "source_page": 1,
+      "source_page_end": null,
+      "source_excerpt": "THE INTERNATIONAL PHONET IC ALPHABET (revised to 2018) CONSONANTS (PULMONIC) ... VOWELS ... DIACRITICS ... TONES AND WORD ACCENTS",
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The text provides a legend for IPA diacritics and symbols used in the chart. Key symbols include: Syllabic (̩), Lowered (̞, noted as voiced bilabial approximant), Extra low falling (̏e ˩), Rising-low falling (᷈e ), Non-syllabic (̯), Advanced Tongue Root (̘), Downstep (ꜜ), Global rise (↗), Rhoticity (˞ ɚ a˞ e), Retracted Tongue Root (̙), Upstep (ꜛ), and Global fall (↘).",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Syllabic ̩ Lowered ̞ ( ̞= voiced bilabial approximant) ̏e ˩ Extra ᷈e  Rising-low falling e e ̯ Non-syllabic ̯ ̘ Advanced Tongue Root ̘ ꜜ Downstep ↗ Global rise ˞ ɚ a˞ e ꜛ ↘ Rhoticity ̙ Retracted Tong",
+      "source_chunk_index": 1,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "cultural_notes": [],
+  "audit": {
+    "raw_lexicon_count": 0,
+    "kept_lexicon_count": 0,
+    "dropped_missing_fields": [],
+    "dropped_duplicates": [],
+    "dropped_non_dict": 0,
+    "kept_catawba_count": 0
+  }
+}

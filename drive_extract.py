@@ -617,8 +617,9 @@ def extract_one_file(
             seen_catawba.add(key)
             file_catawba.append(e)
         # Structural guard: a non-Woccon source contributes no Woccon lexicon, whatever the
-        # model returned. Its grammar and pronunciation notes are still wanted, so this drops
-        # only the lexicon bucket rather than returning early.
+        # model returned. Grammar/pronunciation/cultural notes may still be collected here for
+        # catawba_staging JSON (comparative evidence), but panel ingest and merge_staging refuse
+        # to route them into Woccon PendingRule or rules_unified.json.
         incoming_lexicon = extracted.get("lexicon_entries") or []
         if not allows_woccon_lexicon(content_lang):
             if incoming_lexicon:

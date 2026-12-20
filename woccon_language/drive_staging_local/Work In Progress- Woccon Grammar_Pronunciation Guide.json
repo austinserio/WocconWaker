@@ -1,14 +1,39 @@
 {
   "source_path": "Work In Progress- Woccon Grammar/Pronunciation Guide",
   "source_url": "https://drive.google.com/file/d/12ayErZai_QDICFJcR80H5mGtkVQbr0uww76vUj5k7WY/view",
+  "content_language": "woccon",
   "lexicon_entries": [
     {
       "woccon": "Yupyupseunne",
       "english": "heavily wooded river",
+      "pos": "noun phrase",
+      "pronunciation": null,
+      "source_page": null,
+      "source_excerpt": "Ie: Yupyupseunne= (yup=wood, seunne=river) heavily wooded river",
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "yup",
+      "english": "wood",
       "pos": "noun",
       "pronunciation": null,
       "source_page": null,
-      "source_excerpt": "Reduplication- if a word shows reduplication then it is for emphasis on it being heavy or more of… Ie: Yupyupseunne= (yup=wood, seunne=river) heavily wooded river",
+      "source_excerpt": "Ie: Yupyupseunne= (yup=wood, seunne=river) heavily wooded river",
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "seunne",
+      "english": "river",
+      "pos": "noun",
+      "pronunciation": null,
+      "source_page": null,
+      "source_excerpt": "Ie: Yupyupseunne= (yup=wood, seunne=river) heavily wooded river",
       "source_chunk_index": 0,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
@@ -16,11 +41,23 @@
     },
     {
       "woccon": "Wawawa",
-      "english": "snow- heavily",
+      "english": "heavily [snow]",
       "pos": "noun",
       "pronunciation": null,
       "source_page": null,
-      "source_excerpt": "Reduplication- if a word shows reduplication then it is for emphasis on it being heavy or more of… Ie: Wawawa= snow- heavily",
+      "source_excerpt": "Wawawa= snow- heavily",
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null,
+      "source": "community_drive"
+    },
+    {
+      "woccon": "Wa cahn",
+      "english": "Oh",
+      "pos": "interjection",
+      "pronunciation": null,
+      "source_page": null,
+      "source_excerpt": "Wa cahn- ... Oh",
       "source_chunk_index": 0,
       "_chunk_page_start": null,
       "_chunk_page_end": null,
@@ -29,7 +66,7 @@
   ],
   "grammar_notes": [
     {
-      "text": "Subject-Object-Verb order",
+      "text": "Woccon follows a Subject-Object-Verb (SOV) word order.",
       "source_page": null,
       "source_page_end": null,
       "source_excerpt": "Subject-Object-Verb order",
@@ -39,7 +76,7 @@
       "_chunk_page_end": null
     },
     {
-      "text": "Reduplication is used for emphasis on a word being heavy or more of something. Example: Yupyupseunne (heavily wooded river) and Wawawa (heavy snow).",
+      "text": "Reduplication is used for emphasis, specifically indicating heaviness or quantity ('more of'). Example: 'Yupyupseunne' (heavily wooded river) from 'yup' (wood) + 'seunne' (river); 'Wawawa' (heavily [snow]) from 'snow'.",
       "source_page": null,
       "source_page_end": null,
       "source_excerpt": "Reduplication- if a word shows reduplication then it is for emphasis on it being heavy or more of… Ie: Yupyupseunne= (yup=wood, seunne=river) heavily wooded river Wawawa= snow- heavily",
@@ -49,17 +86,27 @@
       "_chunk_page_end": null
     },
     {
-      "text": "2nd person singular possessive prefix is 'ya-' or 'yi-', and 3rd person possessive suffix is 'wa'.",
+      "text": "The 2nd person singular possessive prefix is 'ya-' or 'yi-'.",
       "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "2nd person singular possessive= ya-/yi- 3rd person possessive= wa",
+      "source_excerpt": "2nd person singular possessive= ya-/yi-",
       "grammar_lineage": "woccon_attested",
       "source_chunk_index": 0,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "The questioning/interrogative mode marker is '-ne'.",
+      "text": "The 3rd person possessive prefix is 'wa'.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "3rd person possessive= wa",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The suffix '-ne' marks the questioning or interrogative mode.",
       "source_page": null,
       "source_page_end": null,
       "source_excerpt": "Questioning/interrogative mode marker= -ne",
@@ -69,7 +116,7 @@
       "_chunk_page_end": null
     },
     {
-      "text": "Independent modal suffix is '-re'.",
+      "text": "The suffix '-re' is an independent modal suffix.",
       "source_page": null,
       "source_page_end": null,
       "source_excerpt": "Independent modal suffix= -re",
@@ -81,37 +128,100 @@
   ],
   "pronunciation_notes": [
     {
-      "text": "a= ah as in Father, ą́= (no pronunciation given), e=ay as in way, i=ee as in weep, o=oh as in Row, oo= elongated oh, u= oo as in choose",
+      "text": "Vowel 'a' is pronounced 'ah' as in Father.",
       "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "Pronunciation: a= ah as in Father ą́= e=ay as in way i=ee as in weep o=oh as in Row oo= elongated oh u= oo as in choose",
+      "source_excerpt": "a= ah as in Father",
       "source_chunk_index": 0,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "r&n are nasalized and trilled (probably not the right word), č=ch, J= ch",
+      "text": "Vowel 'e' is pronounced 'ay' as in way.",
       "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "Pronunciation: r&n are nasalized and trilled (probably not the right word) č=ch J= ch",
+      "source_excerpt": "e=ay as in way",
       "source_chunk_index": 0,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "Glottal stop is represented as a pause between uh and oh in 'uhoh', written as uh--oh.",
+      "text": "Vowel 'i' is pronounced 'ee' as in weep.",
       "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "Pronunciation: Glottal stop- the pause between uh and oh in uhoh represented as= uh--oh",
+      "source_excerpt": "i=ee as in weep",
       "source_chunk_index": 0,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "Wa cahn- oo= u, o= ah, che= chi, Oh, ou= oo, au= aw, e=eh",
+      "text": "Vowel 'o' is pronounced 'oh' as in Row.",
       "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "Pronunciation: Wa cahn- oo= u o= ah che= chi Oh ou= oo au= aw e=eh",
+      "source_excerpt": "o=oh as in Row",
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Digraph 'oo' is an elongated 'oh'.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "oo= elongated oh",
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Vowel 'u' is pronounced 'oo' as in choose.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "u= oo as in choose",
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Consonants 'r' and 'n' are nasalized and trilled.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "r&n are nasalized and trilled (probably not the right word)",
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The character 'č' is pronounced 'ch'.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "č=ch",
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The character 'J' is pronounced 'ch'.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "J= ch",
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The glottal stop is the pause between 'uh' and 'oh' in 'uhoh', represented as 'uh--oh'.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Glottal stop- the pause between uh and oh in uhoh represented as= uh--oh",
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "In 'Wa cahn': 'oo' is pronounced 'u'; 'o' is pronounced 'ah'; 'che' is pronounced 'chi'; 'ou' is pronounced 'oo'; 'au' is pronounced 'aw'; 'e' is pronounced 'eh'.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Wa cahn- oo= u o= ah che= chi Oh ou= oo au= aw e=eh",
       "source_chunk_index": 0,
       "_chunk_page_start": null,
       "_chunk_page_end": null
@@ -119,10 +229,11 @@
   ],
   "cultural_notes": [],
   "audit": {
-    "raw_lexicon_count": 2,
-    "kept_lexicon_count": 2,
+    "raw_lexicon_count": 5,
+    "kept_lexicon_count": 5,
     "dropped_missing_fields": [],
     "dropped_duplicates": [],
-    "dropped_non_dict": 0
+    "dropped_non_dict": 0,
+    "kept_catawba_count": 0
   }
 }

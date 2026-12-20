@@ -1,0 +1,22 @@
+{
+  "files": [
+    {
+      "file": "Articles_Carter-WocconLanguageNorth-1980.json",
+      "source_path": "Articles/Carter-WocconLanguageNorth-1980",
+      "source_url": "https://drive.google.com/file/d/10Sg53_D1mTjwBt-ZLkL9wb3mgbIShcVUmtfqdlvsjTA/view",
+      "lexicon_count": 0,
+      "grammar_count": 10,
+      "pronunciation_count": 0,
+      "cultural_count": 0
+    },
+    {
+      "file": "Articles_Carter-WocconLanguageNorth-1980.pdf.json",
+      "source_path": "Articles/Carter-WocconLanguageNorth-1980.pdf",
+      "source_url": "https://drive.google.com/file/d/1QieCrXYLhuui2BpCyOzURsSllS28d3zV/view",
+      "lexicon_count": 0,
+      "grammar_count": 6,
+      "pronunciation_count": 0,
+      "cultural_count": 0
+    }
+  ]
+}

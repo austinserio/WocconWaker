@@ -1,22 +1,11 @@
 {
   "source_path": "Meeting Notes/7/27/25 Language Meeting Notes",
   "source_url": "https://drive.google.com/file/d/1MFDw5ICjPmpN1qU_hh4rWcA1fstoaSlOnEmQYibbGDw/view",
+  "content_language": "woccon",
   "lexicon_entries": [
     {
-      "woccon": "he",
-      "english": "marker for animacy/sentient",
-      "pos": "marker",
-      "pronunciation": null,
-      "source_page": null,
-      "source_excerpt": "he could be a marker for animacy/sentient It occurs in brother, dog, and indian",
-      "source_chunk_index": 0,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null,
-      "source": "community_drive"
-    },
-    {
       "woccon": "tauh-he",
-      "english": "dog",
+      "english": "Dog",
       "pos": "noun",
       "pronunciation": null,
       "source_page": null,
@@ -29,20 +18,50 @@
   ],
   "grammar_notes": [
     {
-      "text": "The marker 'he' can indicate animacy or sentience in Woccon. It appears in words like brother, dog, and Indian.",
+      "text": "The suffix -he is identified as a potential marker for animacy or sentience. It is attested in the forms for 'brother', 'dog' (tauh-he), and 'indian'. The committee notes that while it could theoretically indicate gender (feminine/masculine), this is unlikely because most Siouan languages do not have grammatical gender distinctions. Therefore, -he is treated as an animacy/sentience marker rather than a gender marker.",
       "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "he could be a marker for animacy/sentient It occurs in brother, dog, and indian",
+      "source_excerpt": "-he question -he could be a marker for animacy/sentient It occurs in brother, dog, and indian Does Catawba have a marker for animacy? Sentience? Could it be feminine and masculine? Probably not- most Siouan do not have feminine or masculine. Dog- tauh-he",
       "grammar_lineage": "woccon_attested",
       "source_chunk_index": 0,
       "_chunk_page_start": null,
       "_chunk_page_end": null
     },
     {
-      "text": "Proto-Siouan and Proto-Catawban are distinct reconstructions. Proto-Siouan is considered to be below the level of Proto-Siouan Catawba.",
+      "text": "The words for 'sun' and 'day' are noted as similar but likely not etymologically related. The distinction is based on phonetic differences between H and W sounds, which are considered very different and not phonetically related in this context.",
       "source_page": null,
       "source_page_end": null,
-      "source_excerpt": "Relationship between shared ancestor between proto-siouan and catawba, there is also proto-siouan and proto-catawba. Lots of comparison in proto-siouan.",
+      "source_excerpt": "Austin mentioned that sun and day similar. Probably not exactly. H and W are very different sounds. Phonetically not really related.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "In the word 'Au work', nasality is identified as one of the first phonological features to be lost over time. This suggests that historical nasal consonants or vowels may have been present in earlier stages of the language but have been depalatalized or denasalized in modern attested forms.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Au work= one of the first sounds to go away over time is nasality.",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The symbol '?' represents a glottal stop in the orthography.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "? is a glottal stop",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "The linguistic relationship involves a shared ancestor between Proto-Siouan and Catawba, referred to as Proto-Siouan-Catawba. Proto-Siouan is positioned below (i.e., derived from or later than) Proto-Siouan-Catawba in the genealogical hierarchy. Glottochronology is mentioned as a method used to date the split or unification of these languages.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Relationship between shared ancestor between proto-siouan and catawba, there is also proto-siouan and proto-catawba. Lots of comparison in proto-siouan. What is the relationship between them Glottochronology- trying to date back to when languages split or were unified. Proto-siouan would be below Proto-Siouan Catawba",
       "grammar_lineage": "proto_siouan_catawban",
       "source_chunk_index": 0,
       "_chunk_page_start": null,
@@ -51,7 +70,7 @@
   ],
   "pronunciation_notes": [
     {
-      "text": "The glottal stop is represented by '?'",
+      "text": "The symbol '?' denotes a glottal stop.",
       "source_page": null,
       "source_page_end": null,
       "source_excerpt": "? is a glottal stop",
@@ -60,7 +79,16 @@
       "_chunk_page_end": null
     },
     {
-      "text": "Nasality tends to disappear over time in Woccon.",
+      "text": "H and W are considered very different sounds and are not phonetically related in the context of comparing 'sun' and 'day'.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "H and W are very different sounds. Phonetically not really related.",
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Nasality is a phonological feature that tends to be lost early in the language's historical development, as seen in the form 'Au work'.",
       "source_page": null,
       "source_page_end": null,
       "source_excerpt": "Au work= one of the first sounds to go away over time is nasality.",
@@ -69,31 +97,13 @@
       "_chunk_page_end": null
     }
   ],
-  "cultural_notes": [
-    {
-      "text": "The community is working on revitalizing Woccon language and culture through meetings and homework.",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "Working with our homework",
-      "source_chunk_index": 0,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    },
-    {
-      "text": "Grant funds are being used for the long house project, including figuring out roofing.",
-      "source_page": null,
-      "source_page_end": null,
-      "source_excerpt": "Grant funds from our long house project… we are trying to figure out roofing.",
-      "source_chunk_index": 0,
-      "_chunk_page_start": null,
-      "_chunk_page_end": null
-    }
-  ],
+  "cultural_notes": [],
   "audit": {
-    "raw_lexicon_count": 2,
-    "kept_lexicon_count": 2,
+    "raw_lexicon_count": 1,
+    "kept_lexicon_count": 1,
     "dropped_missing_fields": [],
     "dropped_duplicates": [],
-    "dropped_non_dict": 0
+    "dropped_non_dict": 0,
+    "kept_catawba_count": 0
   }
 }

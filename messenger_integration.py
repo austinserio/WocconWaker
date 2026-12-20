@@ -270,12 +270,12 @@ class MessengerIntegration:
         params = {"access_token": self.page_access_token}
         upload_url = self.api_url.replace("/me/messages", "/me/message_attachments")
         try:
+            # Graph expects form field message=<json> where json is the attachment
+            # object itself (not wrapped in another "message" key).
             upload_payload = {
-                "message": {
-                    "attachment": {
-                        "type": "audio",
-                        "payload": {"is_reusable": is_reusable},
-                    }
+                "attachment": {
+                    "type": "audio",
+                    "payload": {"is_reusable": is_reusable},
                 }
             }
             upload_resp = requests.post(

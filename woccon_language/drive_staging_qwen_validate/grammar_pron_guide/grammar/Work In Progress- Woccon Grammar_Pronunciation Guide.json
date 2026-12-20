@@ -1,0 +1,78 @@
+{
+  "source_path": "Work In Progress- Woccon Grammar/Pronunciation Guide",
+  "source_url": "https://drive.google.com/file/d/12ayErZai_QDICFJcR80H5mGtkVQbr0uww76vUj5k7WY/view",
+  "content_language": "woccon",
+  "lexicon_entries": [],
+  "grammar_notes": [
+    {
+      "text": "Claim: Woccon exhibits Subject-Object-Verb (SOV) word order.\nEvidence: The guide explicitly lists 'Subject-Object-Verb order' as a structural rule.\nStructure: [Subject] [Object] [Verb].\nUse: This determines the canonical syntactic arrangement of clauses in Woccon.\nCaveats: No specific attested sentence examples are provided in this excerpt to demonstrate the order in practice, but the rule is stated as a general grammatical property.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Subject-Object-Verb order",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Reduplication in Woccon is used for emphasis, specifically to indicate intensity ('heavily') or quantity ('more of').\nEvidence: Attested forms include 'Yupyupseunne' (heavily wooded river) and 'Wawawa' (heavily [snow]).\nMorpheme Breakdown:\n- Yupyupseunne: yup (wood) + yup (reduplication for emphasis) + seunne (river). Gloss: heavily wooded river.\n- Wawawa: wa (snow) + wa (reduplication for emphasis). Gloss: heavily [snow].\nStructure: Stem + Reduplicated Stem (or partial reduplication) to modify the semantic weight of the noun.\nUse: Apply reduplication to nouns to convey that the entity is characterized by a high degree of the noun's quality (e.g., heavy snow, dense woods).\nCaveats: The text notes this indicates 'heavy or more of'.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Reduplication- if a word shows reduplication then it is for emphasis on it being heavy or more of… Ie: Yupyupseunne= (yup=wood, seunne=river) heavily wooded river Wawawa= snow- heavily",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Woccon uses specific prefixes to mark 2nd person singular possession.\nEvidence: The guide lists 'ya-' and 'yi-' as the markers for 2nd person singular possessive.\nStructure: ya-/yi- + Noun Stem.\nUse: To indicate that the noun belongs to 'you' (singular).\nCaveats: The text provides the prefixes but does not provide a full attested example sentence or specify the phonological conditioning for choosing between 'ya-' and 'yi-' (e.g., vowel harmony or consonant environment).",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "2nd person singular possessive= ya-/yi-",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: Woccon uses the prefix 'wa-' to mark 3rd person possession.\nEvidence: The guide lists 'wa' as the 3rd person possessive marker.\nStructure: wa- + Noun Stem.\nUse: To indicate that the noun belongs to 'he/she/it/they'.\nCaveats: No specific attested example sentence is provided in this excerpt, but the morpheme is explicitly identified as Woccon.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "3rd person possessive= wa",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: The suffix '-ne' marks the questioning or interrogative mode in Woccon.\nEvidence: The guide explicitly identifies '-ne' as the 'Questioning/interrogative mode marker'.\nStructure: Verb/Clause + -ne.\nUse: Attached to a statement to convert it into a question.\nCaveats: No attested example sentence is provided in this excerpt to show the suffix in context.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Questioning/interrogative mode marker= -ne",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    },
+    {
+      "text": "Claim: The suffix '-re' functions as an independent modal suffix in Woccon.\nEvidence: The guide explicitly identifies '-re' as the 'Independent modal suffix'.\nStructure: Verb/Clause + -re.\nUse: Indicates modality (e.g., possibility, necessity, or evidentiality, though specific semantic nuance is not detailed in this excerpt).\nCaveats: The specific semantic range of this modal marker is not defined in the provided text, only its grammatical category.",
+      "source_page": null,
+      "source_page_end": null,
+      "source_excerpt": "Independent modal suffix= -re",
+      "grammar_lineage": "woccon_attested",
+      "source_chunk_index": 0,
+      "_chunk_page_start": null,
+      "_chunk_page_end": null
+    }
+  ],
+  "pronunciation_notes": [],
+  "cultural_notes": [],
+  "audit": {
+    "raw_lexicon_count": 0,
+    "kept_lexicon_count": 0,
+    "dropped_missing_fields": [],
+    "dropped_duplicates": [],
+    "dropped_non_dict": 0,
+    "kept_catawba_count": 0
+  }
+}
