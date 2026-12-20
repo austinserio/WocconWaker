@@ -1,0 +1,24 @@
+{
+  "id": "gatschet1900",
+  "title": "Gatschet, Grammatic Sketch of the Catawba Language (American Anthropologist, 1900)",
+  "source_description": "pages of a 1900 journal article (American Anthropologist) describing the Catawba language",
+  "layout_note": "The text is English prose in roman type; Catawba words and phrases are printed in italics, usually followed by their English meaning, and are often run into the sentence. Transcribe the whole strip, English and Catawba alike, keeping line breaks as printed. Running page headers (author, journal, page number) and footers are part of the strip. A word broken by a hyphen at the end of a line: copy it as printed, hyphen included.",
+  "marks": [
+    ["acute accent over a vowel (stress)", "á é í ó ú ý"],
+    ["grave accent over a vowel", "à è ì ò ù"],
+    ["macron over a vowel (long)", "ā ē ī ō ū"],
+    ["breve over a vowel (short / neutral)", "ă ĕ ĭ ŏ ŭ"],
+    ["circumflex or small cap over a vowel (â; Gatschet's 'hollow' i and u)", "â î û"],
+    ["two dots over a vowel (umlaut)", "ä ö ü"],
+    ["two marks on one vowel (e.g. a breve with an acute)", "both on the vowel, in the order printed, e.g. ĕ́"],
+    ["small raised n after a vowel (nasal)", "ⁿ"],
+    ["small raised c (epenthetic h)", "ᶜ"],
+    ["raised stress tick after a syllable", "'"],
+    ["Greek chi / gamma used as letters", "χ γ"],
+    ["other superscript letters", "Unicode superscripts where they exist, otherwise ^ + letter"]
+  ],
+  "folds": [["ǝ", "ə"], ["ɑ", "a"], ["ı", "i"]],
+  "apostrophe_class": "'ʼʾ’′´`‘",
+  "legacy_ocr_fixes": [],
+  "calibration": {"min_key_exact": 0.95, "min_double_read_agreement": 0.90, "min_key_entries": 15}
+}
