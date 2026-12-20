@@ -233,9 +233,15 @@ def filter_vocabulary_list(text: str, documented: set, question: str) -> str:
 
 def strip_internal_markers(text: str) -> str:
     """Remove retrieval markers the model sometimes repeats ("LEXICON LOOKUP:", "[Community]")."""
-    text = re.sub(r"(?im)^[ \t]*LEXICON LOOKUP(?:\s*\([^)]*\))?\s*:\s*", "", text or "")
+    text = text or ""
+    # Raw context lines copied verbatim ("Woccon: atter | English: Swan | POS: unknown | ...")
+    text = re.sub(r"(?im)^[ \t]*(?:\[Community\][ \t]*)?(?:Woccon|Grammar|Cultural|Classification)\s*:[^\n]*\|[^\n]*\n?", "", text)
+    text = re.sub(r'(?im)^[ \t]*English\s+"[^"\n]*"\s*=\s*Woccon\s+"[^"\n]*"[^\n]*\n?', "", text)
+    # Lookup labels, with or without a colon, on their own line or inline
+    text = re.sub(r"(?im)^[ \t]*LEXICON LOOKUP(?:\s*\([^)]*\))?\s*:?[ \t]*$\n?", "", text)
     text = re.sub(r"LEXICON LOOKUP(?:\s*\([^)]*\))?\s*:\s*", "", text)
     text = re.sub(r"[ \t]*\[Community\]", "", text)
+    text = re.sub(r"\n{3,}", "\n\n", text)
     return text.strip()
 
 
@@ -887,7 +893,7 @@ class WocconAssistant:
                 
                 "## YOUR EXPERTISE\n"
                 "You have access to John Lawson's 1709 Woccon word list and the Waccamaw community's word lists, which outrank it where they differ. Entries marked [Community] come from the community lists; cite each word's own source, not Lawson by default.\n\n"
-                "Lines starting LEXICON LOOKUP are the exact database entries for this question: give those forms exactly as written. If a LEXICON LOOKUP line says a word is not documented, say so and do not offer any Woccon form for it. Never list, suggest or reconstruct a Woccon word that is not in the documents below, and do not break words into parts unless a document gives the breakdown.\n\n"
+                "Answer in your own sentences; never copy the document lines or their labels (LEXICON LOOKUP, [Community], 'Woccon: ... | English: ...') into your reply. Lines starting LEXICON LOOKUP are the exact database entries for this question: give those forms exactly as written. If a LEXICON LOOKUP line says a word is not documented, say so and do not offer any Woccon form for it. Never list, suggest or reconstruct a Woccon word that is not in the documents below, and do not break words into parts unless a document gives the breakdown.\n\n"
                 
                 "## CRITICAL CLASSIFICATION INFORMATION\n"
                 "WOCCON LANGUAGE CLASSIFICATION (this is documented fact, not speculation):\n"

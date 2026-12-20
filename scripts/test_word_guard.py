@@ -156,5 +156,10 @@ r = 'LEXICON LOOKUP: there is NO documented Woccon word for "mother".\n\n1. **Fo
 out = strip_internal_markers(r)
 check("LEXICON" not in out and "[Community]" not in out and "tauh-he" in out, f"markers stripped: {out!r}")
 
+r = ('LEXICON LOOKUP\nWoccon: tauh-he | English: fox | POS: noun | Topic: animals\n\n'
+     'English "swan" = Woccon "atter" | source: Lawson 1709\nThe Woccon word for "fox" is "tauh-he".')
+out = strip_internal_markers(r)
+check(out == 'The Woccon word for "fox" is "tauh-he".', f"copied context lines stripped: {out!r}")
+
 print("all passed" if not failures else f"{failures} failed")
 sys.exit(1 if failures else 0)
