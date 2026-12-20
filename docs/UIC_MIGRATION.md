@@ -123,6 +123,14 @@ Notes from staging:
 - At cutover the final dump needs the temporary firewall rule again (UIC's public IP
   173.56.35.201).
 
+## Anthropic key for the page-reading runner
+
+A dedicated API key for the page re-reading runner (see docs/LOCAL_READER_PLAN.md) is stored at
+`/opt/wocconwaker/secrets/anthropic-reader.env` (root, 600). It is mounted only into runner jobs,
+never into the bot, whose `.env` still holds an older, unused `ANTHROPIC_API_KEY` from Azure
+(the Anthropic fallback is off). Store or rotate it from a Mac terminal, typing the key at a hidden
+prompt: `bash deploy/uic/store-anthropic-key.sh`. Verified Dec 20, 2026 with a free token-count call.
+
 ## Afterwards
 
 - **Deploys:** build on UIC (`docker build -f Dockerfile.azure -t wocconwaker:<sha> .` from a
