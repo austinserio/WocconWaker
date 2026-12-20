@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
 """Guard rails against invented Woccon words.
 
-1. Word questions are answered from the lexicon; a missing word gets "not documented".
-2. Replies from the model that present an undocumented form as Woccon are replaced.
+1. Word questions ("word for X", "what does X mean") get an exact lexicon lookup at the top of
+   the model's context, including "NOT documented" when there is no entry.
+2. The model's reply must agree with the lookup; otherwise it is replaced with the documented
+   answer.
+3. Replies that present an undocumented form as Woccon are replaced.
 
 No LLM or models are loaded. Run: python scripts/test_word_guard.py
 """
@@ -17,6 +20,7 @@ sys.path.insert(0, str(ROOT))
 from woccon_llama_integration import (  # noqa: E402
     WocconAssistant,
     extract_claimed_forms,
+    extract_meaning_request,
     extract_word_request,
 )
 
@@ -41,8 +45,12 @@ def assistant():
 A = assistant()
 
 
-def answer(q):
-    return WocconAssistant._answer_word_request(A, q)
+def lookup(q):
+    return WocconAssistant._lexicon_lookup(A, q)
+
+
+def enforce(reply, q):
+    return WocconAssistant._enforce_lookup(A, reply, lookup(q))
 
 
 def guard(reply):
@@ -65,18 +73,47 @@ for q, want in [
     got = extract_word_request(q)
     check(got == want, f"request {q!r} -> {got!r}")
 
-# -- answers come from the lexicon
-a = answer("what is the woccon word for fox") or ""
-check("tauh-he" in a and "community" in a, f"fox answered from lexicon: {a!r}")
-a = answer("how do you say three in woccon") or ""
-check("nam" in a.lower(), f"three answered: {a!r}")
-a = answer("what is the woccon word for computer") or ""
-check("don't have a documented" in a and "computer" in a, f"missing word refused: {a!r}")
-a = answer("what is the woccon word for skin") or ""
-check("poss" in a or "teep" in a, f"skin answered: {a!r}")
-a = answer("what is the woccon word for undressed") or ""
-check("don't have a documented Woccon word" in a and "teep" in a, f"partial match listed: {a!r}")
-check(answer("what are the suffixes in woccon") is None, "grammar question goes to the normal path")
+# -- meaning questions
+for q, want in [
+    ("what does hannatockore mean", "hannatockore"),
+    ("What does 'tauh-he' mean?", "tauh-he"),
+    ("meaning of ejau", "ejau"),
+    ("what is the word for fox", None),
+]:
+    got = extract_meaning_request(q)
+    check(got == want, f"meaning request {q!r} -> {got!r}")
+
+# -- the lookup the model sees
+L = lookup("what is the woccon word for fox")
+check(L and any("tauh-he" in c for c in L["context"]), f"fox lookup in context: {L and L['context']}")
+L = lookup("what is the woccon word for computer")
+check(L and not L["entries"] and "NO documented" in L["context"][0], "computer lookup says not documented")
+L = lookup("what is the woccon word for undressed")
+check(L and not L["entries"] and any("teep" in c for c in L["context"]), "partial lookup lists teep")
+L = lookup("what does hannatockore mean")
+check(L and L["entries"] and "fox-skin" in L["entries"][0]["english"].lower(), "hannatockore -> fox-skin")
+L = lookup("what does zimbaloo mean")
+check(L and not L["entries"] and "NOT a documented" in L["context"][0], "unknown form flagged")
+check(lookup("tell me about woccon grammar") is None, "non-word question has no lookup")
+
+# -- the model's reply must agree with the lookup
+q = "what is the woccon word for fox"
+r = "Great question! The Woccon word for fox is tauh-he, from the community word list."
+check(enforce(r, q) == r, "model reply with the documented form is kept")
+r = "Foxes were important in coastal Carolina culture, but I'm not sure of the word."
+out = enforce(r, q)
+check("tauh-he" in out and out != r, f"reply missing the form is replaced: {out!r}")
+q = "what does hannatockore mean"
+r = "Hannatockore means fox-skin; it appears in the community list."
+check(enforce(r, q) == r, "meaning reply with the gloss is kept")
+r = "Hannatockore is a Woccon word related to animals."
+out = enforce(r, q)
+check("fox-skin" in out.lower() and out != r, f"meaning reply missing the gloss is replaced: {out!r}")
+q = "what is the woccon word for computer"
+r = "There's no documented Woccon word for computer; it's a modern concept."
+check(enforce(r, q) == r and guard(r) == r, "honest 'not documented' reply is kept")
+r = "The Woccon word for computer is tekko-wah."
+check(guard(r) != r, "invented word for an undocumented concept is caught")
 
 # -- invented forms in model replies are caught, documented ones pass
 bad = [

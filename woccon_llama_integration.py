@@ -202,6 +202,36 @@ def extract_claimed_forms(text: str) -> List[str]:
     return found
 
 
+_MEANING_PATTERNS = [
+    re.compile(r"\bwhat\s+does\s+(.+?)\s+mean(?:\s+in\s+english)?$"),
+    re.compile(r"\b(?:what\s+is\s+the\s+)?meaning\s+of\s+(.+)$"),
+    re.compile(r"^what(?:'s|s| is)\s+(.+?)\s+in\s+english$"),
+    re.compile(r"\btranslate\s+(.+?)\s+(?:in|into|to)\s+english$"),
+]
+
+
+def extract_meaning_request(text: str) -> Optional[str]:
+    """Return the Woccon form in "what does X mean", or None."""
+    t = text.lower().strip().strip("?!. ").replace("\u2019", "'")
+    for pat in _MEANING_PATTERNS:
+        m = pat.search(t)
+        if m:
+            form = m.group(1).strip(" '\"\u201c\u201d")
+            form = re.sub(r"^(?:the\s+)?(?:woccon\s+)?(?:word\s+)?", "", form).strip(" '\"")
+            if form and len(form.split()) <= 4:
+                return form
+    return None
+
+
+def _lookup_line(entry: Dict[str, Any]) -> str:
+    source = "community word list" if _is_community(entry) else "Lawson 1709"
+    line = (f"LEXICON LOOKUP (authoritative, quote this form exactly): English \"{entry['english']}\" = "
+            f"Woccon \"{entry['woccon']}\"")
+    if entry.get("pronunciation"):
+        line += f" | pronounced {entry['pronunciation']}"
+    return line + f" | source: {source}"
+
+
 def format_word_answer(target: str, entries: List[Dict[str, Any]]) -> str:
     first = entries[0]
     source = "the community word list" if _is_community(first) else "Lawson's 1709 word list"
@@ -525,18 +555,18 @@ class WocconAssistant:
             session["lesson"] = GrammarLessonManager(items, parent=self)
             return "📚 Starting a grammar lesson!\n\n" + session["lesson"].prompt()
 
-        # 3️⃣ Word lookups ("word for X", "how do you say X") are answered from the lexicon,
-        #     never by the model, so a missing word gets "not documented" instead of an invention.
-        word_answer = self._answer_word_request(text)
-        if word_answer is not None:
-            session["history"].append({"role": "user", "content": text})
-            session["history"].append({"role": "assistant", "content": word_answer})
-            return word_answer
+        # 3️⃣ Exact lexicon lookup for word questions ("word for X", "what does X mean"). The
+        #     model still answers, but the lookup leads its context and its reply is checked
+        #     against it (see _enforce_lookup), so it can explain and explore without inventing.
+        lookup = self._lexicon_lookup(text)
 
-        # 4️⃣ Process all other queries with LLM-driven intent detection
+        # 4️⃣ Process all queries with LLM-driven intent detection, constrained to retrieved docs
         retrieved, has_strong_match = self._retrieve(text)
-        log.info(f"[RAG] Query: '{text}' → Retrieved {len(retrieved)} documents, strong_match: {has_strong_match}")
-        
+        if lookup:
+            retrieved = lookup["context"] + [d for d in retrieved if d not in lookup["context"]]
+            has_strong_match = has_strong_match or bool(lookup["entries"])
+        log.info(f"[RAG] Query: '{text}' → Retrieved {len(retrieved)} documents, strong_match: {has_strong_match}, lookup: {lookup['kind'] + ('/found' if lookup['entries'] else '/none') if lookup else None}")
+
         # Always generate response using LLM - let it determine intent and scope
         if retrieved:
             # We have documents, proceed with LLM generation
@@ -550,6 +580,7 @@ class WocconAssistant:
             
             # Only verify for word hallucination if LLM response claims specific Woccon words
             answer = self._verify_word_claims_only(raw)
+            answer = self._enforce_lookup(answer, lookup)
             
             # Check if LLM detected a lesson request anywhere in the response
             import re
@@ -960,32 +991,76 @@ class WocconAssistant:
             + [{"role": "user", "content": query}]
         )
 
-    def _answer_word_request(self, text: str) -> Optional[str]:
-        """Answer "what is the Woccon word for X" straight from the lexicon.
+    def _lexicon_lookup(self, text: str) -> Optional[Dict[str, Any]]:
+        """Exact lexicon lookup for word questions, as context lines for the model.
 
-        Returns None when the message is not a word request, so the normal path handles it.
+        "word for X" / "how do you say X" look up the English gloss; "what does X mean" looks up
+        the Woccon form. Returns None for other messages. The context lines tell the model what
+        is documented, including when nothing is, so it can explain without inventing.
         """
+        lexicon = self.dictionary.get("lexicon", [])
         target = extract_word_request(text)
-        if not target:
-            return None
-        asked = {_stem(w) for w in _words(target)} - _QUERY_STOPWORDS
-        if not asked:
-            return None
-        exact, partial = find_lexicon_matches(asked, self.dictionary.get("lexicon", []))
-        if exact:
-            return format_word_answer(target, exact)
-        if partial:
-            listing = "; ".join(f"{e['english']} = {e['woccon']}" for e in partial[:5])
-            return (
-                f"I don't have a documented Woccon word for “{target}” on its own. "
-                f"These documented entries include it: {listing}."
-            )
-        return (
-            f"I don't have a documented Woccon word for “{target}”. The vocabulary I use comes "
-            f"from Lawson's 1709 list and the community word lists, and that word isn't in them. "
-            f"I won't guess, because an invented word could be taken for a real one. "
-            f"You can ask me about another word, or start a vocabulary lesson."
-        )
+        if target:
+            asked = {_stem(w) for w in _words(target)} - _QUERY_STOPWORDS
+            if asked:
+                exact, partial = find_lexicon_matches(asked, lexicon)
+                if exact:
+                    context = [_lookup_line(e) for e in exact[:4]]
+                elif partial:
+                    context = [f"LEXICON LOOKUP: no entry for \"{target}\" on its own; documented "
+                               f"entries that include it follow."] + [_lookup_line(e) for e in partial[:5]]
+                else:
+                    context = [f"LEXICON LOOKUP: there is NO documented Woccon word for \"{target}\" in "
+                               f"Lawson's 1709 list or the community word lists. Say so plainly. Do not "
+                               f"suggest, reconstruct or invent a Woccon form for it."]
+                return {"kind": "word", "target": target, "entries": exact, "partial": partial,
+                        "context": context}
+        form = extract_meaning_request(text)
+        if form:
+            key = _letters(form)
+            hits = [e for e in lexicon if key and _letters(e.get("woccon")) == key]
+            if not hits:
+                hits = [e for e in lexicon if key and len(key) >= 4 and _letters(e.get("woccon"))
+                        and abs(len(_letters(e["woccon"])) - len(key)) <= 2
+                        and (key in _letters(e["woccon"]) or _letters(e["woccon"]) in key)]
+            hits = sorted(hits, key=lambda e: not _is_community(e))
+            if hits:
+                context = [_lookup_line(e) for e in hits[:4]]
+            else:
+                context = [f"LEXICON LOOKUP: \"{form}\" is NOT a documented Woccon word. Say so plainly "
+                           f"and do not guess a meaning for it."]
+            return {"kind": "meaning", "target": form, "entries": hits, "partial": [], "context": context}
+        return None
+
+    def _enforce_lookup(self, answer: str, lookup: Optional[Dict[str, Any]]) -> str:
+        """Make sure the model's reply agrees with the lexicon lookup.
+
+        If a documented entry exists and the reply doesn't give it, the reply is replaced with
+        the documented answer. (Invented forms when nothing is documented are caught by
+        _verify_word_claims_only.)
+        """
+        if not lookup or not lookup["entries"]:
+            return answer
+        entries = lookup["entries"]
+        text_letters = _letters(answer)
+        if lookup["kind"] == "word":
+            if any(_letters(e["woccon"]) and _letters(e["woccon"]) in text_letters for e in entries):
+                return answer
+            log.warning("[GUARD] Reply omitted the documented form for %r; using the lexicon answer",
+                        lookup["target"])
+            return format_word_answer(lookup["target"], entries)
+        # meaning: the reply must mention the documented English gloss
+        answer_words = {_stem(w) for w in _words(answer)}
+        for e in entries:
+            gloss = {_stem(w) for w in _words(e.get("english") or "")} - _QUERY_STOPWORDS
+            if gloss and gloss <= answer_words:
+                return answer
+        first = entries[0]
+        log.warning("[GUARD] Reply omitted the documented meaning of %r; using the lexicon answer",
+                    lookup["target"])
+        source = "the community word list" if _is_community(first) else "Lawson's 1709 word list"
+        return (f"\u201c{first['woccon']}\u201d is documented as meaning \u201c{first['english']}\u201d "
+                f"(from {source}).")
 
     def _verify_word_claims_only(self, text: str) -> str:
         """

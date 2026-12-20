@@ -221,12 +221,13 @@ python scripts/test_page_reread.py
 
 ### Bot guard rails (no invented words)
 
-Word questions ("word for X", "how do you say X", "X in Woccon") are answered straight from the
-lexicon in `WocconAssistant._answer_word_request`; a word that isn't documented gets a plain "not
-documented" answer and the LLM is never asked. Everything else the LLM says is checked by
-`_verify_word_claims_only`, which replaces any reply presenting an undocumented form as Woccon
-(quoted or not). Retrieval (`rank_chunks`) ignores question words and ranks by rare whole-word and
-gloss matches.
+The bot is meant to help people explore the database through the model, constrained to what is
+documented. Word questions ("word for X", "how do you say X", "what does X mean") still go to the
+model, but `WocconAssistant._lexicon_lookup` puts the exact lexicon entry first in its context,
+or says plainly that nothing is documented. `_enforce_lookup` then replaces any reply that
+omits the documented form or meaning, and `_verify_word_claims_only` replaces any reply that
+presents an undocumented form as Woccon (quoted or not; no "safe phrase" bypass). Retrieval
+(`rank_chunks`) ignores question words and ranks by rare whole-word and gloss matches.
 
 ```bash
 python scripts/test_word_guard.py
