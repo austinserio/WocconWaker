@@ -1,8 +1,9 @@
 # Moving WocconWaker from Azure to UIC
 
-Status: **cut over on Dec 20, 2026 (about 14:15 UTC).** `woccon.austinserio.com` now points at the
-UIC tunnel. Azure is still running, untouched, as the rollback target until it is shut down
-(step 7).
+Status: **done (Dec 20, 2026).** `woccon.austinserio.com` and the Messenger webhook are served from
+UIC. Azure hosting (Container App, environment, registry, Postgres) was deleted the same day at
+Austin's request; only the Foundry LLM (`woccon-foundry-rg`) remains on Azure. There is no Azure
+rollback any more: recovery is from the UIC backups (below).
 
 ## Why
 
@@ -77,9 +78,14 @@ Steps marked **(approval)** change something outside UIC and wait for Austin's O
    Because the record is now proxied, Cloudflare's Browser Integrity Check (on for the zone)
    applies: Meta's crawlers (`facebookexternalua`, `facebookexternalhit`) pass, scripts with no
    or a default Python user agent get 403. Send a User-Agent when testing from scripts.
-7. **(approval)** After a week with no problems: scale the Azure app to zero, then delete the
-   Container App, environment, registry and Postgres server (take a final dump first).
-   Leave `woccon-foundry-rg` (the LLM) alone.
+7. **Done (approved Dec 20, same day as cutover, instead of after a week).** Final Azure dump
+   taken first and checked against the cutover copy (identical: same size, same row counts, newest
+   audit entry Aug 2026), then the Container App, its environment (with the managed certificate),
+   the registry and the Postgres server were deleted. `woccon-foundry-rg` (the LLM) and the Log
+   Analytics workspace in `rg-wocconwaker` were left. Backups, on UIC in
+   `/opt/wocconwaker/backups/` and on the Mac in `data/backups/`:
+   `azure_woccon_20261220_shutdown.dump` (Azure's last state) and
+   `uic_woccon_20261220_after_azure_shutdown.dump` (UIC after the vocabulary sync).
 
 **Messenger callback URL (found after cutover):** the Meta app's webhook was registered with the
 Azure app's own address (`wocconwaker-app-central.thankfulwave-1eff59a7.centralus.azurecontainerapps.io`),
@@ -116,6 +122,14 @@ Notes from staging:
   Facebook each time the container starts.
 - At cutover the final dump needs the temporary firewall rule again (UIC's public IP
   173.56.35.201).
+
+## Anthropic key for the page-reading runner
+
+A dedicated API key for the page re-reading runner (see docs/LOCAL_READER_PLAN.md) is stored at
+`/opt/wocconwaker/secrets/anthropic-reader.env` (root, 600). It is mounted only into runner jobs,
+never into the bot, whose `.env` still holds an older, unused `ANTHROPIC_API_KEY` from Azure
+(the Anthropic fallback is off). Store or rotate it from a Mac terminal, typing the key at a hidden
+prompt: `bash deploy/uic/store-anthropic-key.sh`. Verified Dec 20, 2026 with a free token-count call.
 
 ## Afterwards
 
