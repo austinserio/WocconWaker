@@ -198,6 +198,17 @@ def import_catawba_pending_rows(db: Session, doc: SourceDocument, data: dict) ->
             continue
         seen.add(key)
         row = by_key.get(key)
+        verification = raw.get("verification") if isinstance(raw.get("verification"), dict) else {}
+        reread = {
+            "catawba_prev": raw.get("catawba_prev"),
+            "verification_status": verification.get("status"),
+            "source_image": json.dumps(raw["source_image"], ensure_ascii=False) if raw.get("source_image") else None,
+        }
+        if row is not None:
+            # Provenance of the page re-reading, not a reviewer decision: kept current on every row.
+            for attr, value in reread.items():
+                if value is not None:
+                    setattr(row, attr, value)
         if row is None:
             row = PendingCatawbaLexicon(
                 source_document_id=doc.id,
@@ -208,6 +219,7 @@ def import_catawba_pending_rows(db: Session, doc: SourceDocument, data: dict) ->
                 source_url=data.get("source_url") or doc.source_url,
                 status="pending",
                 provenance_status=raw.get("provenance_status") or "inferred",
+                **reread,
             )
             db.add(row)
             imported += 1
@@ -324,3 +336,39 @@ def sync_staging_from_filesystem(
     db.commit()
     log.info("Staging sync: %s", summary)
     return summary
+
+
+def write_back_catawba_edit(doc: SourceDocument, old_catawba: str, old_english: str,
+                            new_catawba: str, new_english: str, reviewer: Optional[str] = None) -> bool:
+    """Keep the staging JSON in step with a reviewer's edit of a Catawba row.
+
+    Without this, the next staging sync sees the row's new (catawba, english) key as missing from
+    staging and deletes the edited row (if pending) or adds the old form back as a new pending row.
+    Returns True when a staging entry was updated.
+    """
+    from datetime import datetime, timezone
+
+    rel = getattr(doc, "staging_path", None)
+    if not rel:
+        return False
+    path = Path(rel) if Path(rel).is_absolute() else Path(__file__).resolve().parents[2] / rel
+    if not path.is_file():
+        return False
+    raw = path.read_text(encoding="utf-8")
+    data = json.loads(raw)
+    target = _entry_key(old_catawba, old_english)
+    for e in data.get("catawba_entries") or []:
+        if _entry_key(e.get("catawba") or "", e.get("english") or "") != target:
+            continue
+        if (e.get("catawba") or "") != new_catawba:
+            e.setdefault("catawba_prev", e.get("catawba"))
+            e["catawba"] = new_catawba
+        e["english"] = new_english
+        v = e.get("verification") if isinstance(e.get("verification"), dict) else {}
+        e["verification"] = {**v, "status": "reviewed", "reviewed_by": reviewer,
+                             "reviewed_at": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+        indent = 2 if '\n  "' in raw else None
+        path.write_text(json.dumps(data, indent=indent, ensure_ascii=False) + ("\n" if raw.endswith("\n") else ""),
+                        encoding="utf-8")
+        return True
+    return False

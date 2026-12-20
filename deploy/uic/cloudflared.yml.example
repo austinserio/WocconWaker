@@ -1,0 +1,14 @@
+# Copy to /opt/wocconwaker/cloudflared.yml on UIC and fill in the tunnel id.
+# The credentials JSON goes in /opt/wocconwaker/cloudflared/credentials.json (chmod 600, never commit).
+# Inside the compose network the app is reachable as http://app:8000.
+
+tunnel: <tunnel-id>
+credentials-file: /etc/cloudflared/credentials.json
+
+ingress:
+  # Test hostname first; add woccon.austinserio.com only at cutover.
+  - hostname: woccon-uic.austinserio.com
+    service: http://app:8000
+  # - hostname: woccon.austinserio.com
+  #   service: http://app:8000
+  - service: http_status:404

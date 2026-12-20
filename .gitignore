@@ -15,3 +15,8 @@ data/
 !data/pronunciation_audio/**
 panel/node_modules/
 panel/dist/
+
+# UIC deploy secrets (tunnel credentials)
+deploy/uic/cloudflared/
+tmp/
+panel/tsconfig.tsbuildinfo

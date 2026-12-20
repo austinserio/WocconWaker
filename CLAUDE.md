@@ -198,6 +198,48 @@ blocks `PendingLexicon` inserts in the panel. Override folder names with `CATAWB
 python scripts/test_content_language_guard.py   # verifies every layer, incl. a rogue-model case
 ```
 
+### Verified page re-reading (forms with diacritics)
+
+OCR — Google Drive's and the local vision models alike — drops the phonetic marks these sources
+depend on (nasal hooks, length dots, glottal stops), and the old extraction step retyped forms
+instead of copying them. Before trusting word forms from a scan, re-read it with clean-context
+Claude readers on zoomed strips, pass a calibration gate, then match and apply:
+[docs/PAGE_REREAD.md](docs/PAGE_REREAD.md) (`page_reread/`, `scripts/page_reread.py`,
+`.claude/agents/page-reader.md`). Speck 1934 and the Rudes 2000 cognate seed are done; the other
+Catawba sources are not. `drive_extract` now flags Catawba entries that are not verbatim in their
+source text (`verbatim_in_source`).
+
+The long-term aim is a **local** reader (UIC or Mac) trained on these verified readings, so the
+work can extend to other languages without renting cloud models per page; Claude readers are
+teachers and graders in the meantime. Plan: [docs/LOCAL_READER_PLAN.md](docs/LOCAL_READER_PLAN.md).
+The Waccamaw Azure subscription is `2fef1120…`; the CLI default is a different (ShockTalk)
+subscription, so always pass `--subscription`.
+
+```bash
+python scripts/test_page_reread.py
+```
+
+### Bot guard rails (no invented words)
+
+The bot is meant to help people explore the database through the model, constrained to what is
+documented. Word questions ("word for X", "how do you say X", "what does X mean") still go to the
+model, but `WocconAssistant._lexicon_lookup` puts the exact lexicon entry first in its context,
+or says plainly that nothing is documented. `_enforce_lookup` then replaces any reply that
+omits the documented form or meaning, and `_verify_word_claims_only` replaces any reply that
+presents an undocumented form as Woccon (quoted or not; no "safe phrase" bypass). Retrieval
+(`rank_chunks`) ignores question words and ranks by rare whole-word and gloss matches.
+
+```bash
+python scripts/test_word_guard.py
+python scripts/test_rag_retrieval.py
+```
+
+### Production hosting
+
+Production runs on UIC (Docker in WSL, `/opt/wocconwaker`, Cloudflare tunnel) since Dec 20, 2026;
+the LLM is still Azure Foundry (Llama 4 Scout). Runbook, deploys and rollback:
+[docs/UIC_MIGRATION.md](docs/UIC_MIGRATION.md).
+
 **Diacritic-stripped scans:** scanned journal PDFs embed an OCR text layer that reads as dense
 clean English while having dropped every phonetic character, so a character-count check scores
 them as good text. `pages_with_lossy_text_layer()` also routes image-backed pages with no

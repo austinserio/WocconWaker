@@ -63,6 +63,31 @@ class TestBaseVocabCuration(unittest.TestCase):
         self.db.flush()
         return row
 
+    def test_swan_after_corrected_to_atter_and_stays_fixed(self) -> None:
+        from panel_api.db import CanonicalLexicon
+        from panel_api.services.base_vocab_curation import apply_base_vocab_curation
+        from panel_api.services.vocab_match import normalize_woccon
+
+        head = self._add_base("atter", "Swan", pron="aht-tayr")
+        for form, eng in (("after", "swan"), ("After", "Swan")):
+            v = self._add_base(form, eng)
+            v.is_base_entry = False
+            v.base_entry_id = head.id
+        unrelated = self._add_base("after", "later")  # same spelling, different gloss: untouched
+        self.db.commit()
+
+        for _ in range(2):  # a re-sync must not bring "after" back
+            result = apply_base_vocab_curation(self.db)
+            self.db.commit()
+
+        swan_forms = sorted(
+            r.woccon for r in self.db.query(CanonicalLexicon).all()
+            if (r.english or "").lower() == "swan"
+        )
+        self.assertEqual(swan_forms, ["atter"])
+        self.assertEqual(self.db.get(CanonicalLexicon, unrelated.id).woccon, "after")
+        self.assertIn("corrections", result)
+
     def test_wind_and_ten_policy_and_resync_idempotent(self) -> None:
         from panel_api.db import CanonicalLexicon
         from panel_api.services.base_vocab_curation import apply_base_vocab_curation

@@ -96,19 +96,6 @@
       "provenance_text": "Inverse of nasal oral rule"
     },
     {
-      "id": "rudes_c_rd_to_w_d",
-      "rule_kind": "sister_wc",
-      "lhs": "d",
-      "rhs": "rd",
-      "environment": "word-medial",
-      "direction": "w_to_c",
-      "correspondence_status": "established",
-      "grammar_lineage": "proto_catawban",
-      "source": "Cluster simplification",
-      "notes": "C rd cluster -> W d (inverse: rd -> d means apply when projecting C to W)",
-      "provenance_text": "wirdyu -> widyu"
-    },
-    {
       "id": "rudes_c_e_to_w_a_final",
       "rule_kind": "sister_wc",
       "lhs": "a",
@@ -133,7 +120,9 @@
       "source": "Boulder #5; íti trú",
       "notes": "C word-initial i -> W í on the first morpheme of a compound only; excludes simplex iktare (bread) and iták (wampum)",
       "provenance_text": "íti trú boulder cognate",
-      "example_cognate_ids": ["rudes2000_app1_005"]
+      "example_cognate_ids": [
+        "rudes2000_app1_005"
+      ]
     },
     {
       "id": "rudes_c_r_to_w_r_medial",

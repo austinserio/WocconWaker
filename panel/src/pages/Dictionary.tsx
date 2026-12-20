@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import {
   api,
@@ -14,6 +14,7 @@ import { SourceCitation } from "../components/SourceCitation";
 import { EmptyState, PageHeader, Spinner } from "../components/ui";
 import { LexiconTaxonomy } from "../lexiconTaxonomy";
 import { useAuth } from "../context/AuthContext";
+import { useDebouncedValue } from "../utils/useDebouncedValue";
 
 type ViewMode = "base" | "all" | "units";
 type DictLanguage = "woccon" | "catawba";
@@ -52,6 +53,9 @@ export default function Dictionary() {
   const [wordClassFilter, setWordClassFilter] = useState<string | null>(null);
   const [bandFilter, setBandFilter] = useState<string | null>(null);
   const [search, setSearch] = useState("");
+  const debouncedSearch = useDebouncedValue(search);
+  // Bumped per fetch so a slow, older response can never overwrite a newer one.
+  const requestSeq = useRef(0);
   const [editId, setEditId] = useState<string | null>(null);
   const [expandedId, setExpandedId] = useState<string | null>(null);
   const [reclassifying, setReclassifying] = useState(false);
@@ -78,11 +82,11 @@ export default function Dictionary() {
     }
   }, [initialDoc]);
 
-  const loadWoccon = useCallback(() => {
+  const loadWoccon = useCallback((isStale: () => boolean) => {
     const params = new URLSearchParams();
     if (wordClassFilter) params.set("word_class", wordClassFilter);
     if (bandFilter) params.set("lesson_band", bandFilter);
-    if (search.trim()) params.set("q", search.trim());
+    if (debouncedSearch.trim()) params.set("q", debouncedSearch.trim());
 
     const requests: Promise<unknown>[] = [api<LexiconStats>("/lexicon/stats")];
 
@@ -104,6 +108,7 @@ export default function Dictionary() {
     }
 
     return Promise.allSettled(requests).then((results) => {
+      if (isStale()) return;
       const statsResult = results[0];
       if (statsResult.status === "fulfilled") {
         setStats(statsResult.value as LexiconStats);
@@ -123,27 +128,32 @@ export default function Dictionary() {
         setActiveUnit((prev) => prev ?? g[0]?.teaching_unit ?? null);
       }
     });
-  }, [viewMode, wordClassFilter, bandFilter, search, allPage, allSort]);
+  }, [viewMode, wordClassFilter, bandFilter, debouncedSearch, allPage, allSort]);
 
-  const loadCatawba = useCallback(() => {
+  const loadCatawba = useCallback((isStale: () => boolean) => {
     const params = new URLSearchParams({
       status: "approved",
       page: String(catawbaPage),
       page_size: String(pageSize),
       sort: catawbaSort,
     });
-    if (search.trim()) params.set("q", search.trim());
+    if (debouncedSearch.trim()) params.set("q", debouncedSearch.trim());
     if (catawbaDocFilter) params.set("document_id", catawbaDocFilter);
     return api<PendingCatawbaListResponse>(`/pending/catawba/dictionary?${params}`).then((resp) => {
+      if (isStale()) return;
       setCatawbaItems(resp.items);
       setCatawbaTotal(resp.total);
     });
-  }, [catawbaPage, catawbaSort, search, catawbaDocFilter]);
+  }, [catawbaPage, catawbaSort, debouncedSearch, catawbaDocFilter]);
 
   const load = useCallback(() => {
     setLoading(true);
-    const promise = dictLanguage === "catawba" ? loadCatawba() : loadWoccon();
-    promise.finally(() => setLoading(false));
+    const seq = ++requestSeq.current;
+    const isStale = () => seq !== requestSeq.current;
+    const promise = dictLanguage === "catawba" ? loadCatawba(isStale) : loadWoccon(isStale);
+    promise.finally(() => {
+      if (!isStale()) setLoading(false);
+    });
   }, [dictLanguage, loadCatawba, loadWoccon]);
 
   useEffect(() => {

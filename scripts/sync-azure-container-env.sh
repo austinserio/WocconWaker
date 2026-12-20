@@ -31,16 +31,28 @@ if [[ -z "$FQDN" ]]; then
   exit 1
 fi
 
-# Always use the Container App FQDN for invite links in Azure (ignore localhost from .env).
-PANEL_PUBLIC_BASE_URL="https://${FQDN}"
-PANEL_CORS_ORIGINS="https://${FQDN}"
-PUBLIC_WEBHOOK_BASE_URL="https://${FQDN}"
-AZURE_CONTAINER_APP_WEBHOOK_URL="https://${FQDN}"
+# Prefer custom public hostname (e.g. woccon.austinserio.com) when set; else ACA FQDN.
+# Keep ACA FQDN in CORS so both hostnames work during cutover.
+PUBLIC_HOST="${PANEL_CUSTOM_DOMAIN:-${WOCCON_PUBLIC_HOSTNAME:-}}"
+PUBLIC_HOST="${PUBLIC_HOST#https://}"
+PUBLIC_HOST="${PUBLIC_HOST%/}"
+if [[ -n "$PUBLIC_HOST" ]]; then
+  PANEL_PUBLIC_BASE_URL="https://${PUBLIC_HOST}"
+  PANEL_CORS_ORIGINS="https://${PUBLIC_HOST},https://${FQDN}"
+  PUBLIC_WEBHOOK_BASE_URL="https://${PUBLIC_HOST}"
+  AZURE_CONTAINER_APP_WEBHOOK_URL="https://${PUBLIC_HOST}"
+else
+  PANEL_PUBLIC_BASE_URL="https://${FQDN}"
+  PANEL_CORS_ORIGINS="https://${FQDN}"
+  PUBLIC_WEBHOOK_BASE_URL="https://${FQDN}"
+  AZURE_CONTAINER_APP_WEBHOOK_URL="https://${FQDN}"
+fi
 
 echo "=== Sync Azure Container App env ==="
 echo "App:     $APP"
 echo "Group:   $RG"
-echo "URL:     https://${FQDN}"
+echo "ACA URL: https://${FQDN}"
+echo "Public:  ${PANEL_PUBLIC_BASE_URL}"
 echo "Panel:   ${PANEL_PUBLIC_BASE_URL}/panel/"
 echo ""
 

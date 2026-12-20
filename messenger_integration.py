@@ -65,7 +65,8 @@ class MessengerIntegration:
                                 "ABOUT_WOCCON": "Tell me about the Woccon language",
                                 "YES": "yes",
                                 "NO": "no",
-                                "NO_LESSON": "No thanks, I don't want a lesson right now"
+                                "NO_LESSON": "No thanks, I don't want a lesson right now",
+                                "PRON_VARIANTS": "variants",
                             }
                             
                             # Use the mapped text or the payload itself if not found

@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   DndContext,
   closestCenter,
@@ -23,6 +23,7 @@ import { RuleEntryEditor } from "../components/RuleEditPanel";
 import { EmptyState, PageHeader, PillTabs, Spinner } from "../components/ui";
 import { Taxonomy } from "../taxonomy";
 import { useAuth } from "../context/AuthContext";
+import { useDebouncedValue } from "../utils/useDebouncedValue";
 
 const NOTE_CATEGORIES = [
   { id: "grammar" as const, label: "Grammar" },
@@ -112,25 +113,32 @@ function GrammarRulesView({ taxonomy }: { taxonomy: Taxonomy }) {
   const [posFilter, setPosFilter] = useState<string | null>(null);
   const [constructionFilter, setConstructionFilter] = useState<string | null>(null);
   const [search, setSearch] = useState("");
+  const debouncedSearch = useDebouncedValue(search);
   const [editId, setEditId] = useState<string | null>(null);
+
+  const requestSeq = useRef(0);
 
   const load = useCallback(() => {
     setLoading(true);
+    const seq = ++requestSeq.current;
     const params = new URLSearchParams({ category: "grammar" });
     if (posFilter) params.set("pos_tag", posFilter);
     if (constructionFilter) params.set("construction_type", constructionFilter);
-    if (search.trim()) params.set("q", search.trim());
+    if (debouncedSearch.trim()) params.set("q", debouncedSearch.trim());
     Promise.all([
       api<RuleGroup[]>(`/rules/grouped?${params}`),
       api<Stats>("/rules/stats?category=grammar"),
     ])
       .then(([g, s]) => {
+        if (seq !== requestSeq.current) return;
         setGroups(g);
         setStats(s);
         setActiveDomain((prev) => prev ?? g[0]?.grammar_domain ?? null);
       })
-      .finally(() => setLoading(false));
-  }, [posFilter, constructionFilter, search]);
+      .finally(() => {
+        if (seq === requestSeq.current) setLoading(false);
+      });
+  }, [posFilter, constructionFilter, debouncedSearch]);
 
   useEffect(() => {
     load();

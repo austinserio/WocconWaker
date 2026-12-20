@@ -5,51 +5,51 @@
     {
       "cognate_id": "rudes2000_app1_005",
       "field": "woccon_reconstituted",
-      "corrected_value": "íti trú",
-      "verified_by": "raw app1.txt #5",
-      "note": "OCR f -> í in word-initial position"
+      "corrected_value": "í·ti tirú·",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (letters)"
     },
     {
       "cognate_id": "rudes2000_app1_005",
       "field": "catawba_form",
-      "corrected_value": "iti tirú",
-      "verified_by": "raw app1.txt #5 Citi tirú",
-      "note": "Compound Catawba boulder form"
+      "corrected_value": "į́ti tirú·",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
     },
     {
       "cognate_id": "rudes2000_app1_010",
       "field": "catawba_form",
-      "corrected_value": "kuwá're",
-      "verified_by": "raw app1.txt #10",
-      "note": "Apostrophe in Catawba kills-it form"
+      "corrected_value": "kuwá·re·",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
     },
     {
       "cognate_id": "rudes2000_app1_013",
       "field": "woccon_reconstituted",
-      "corrected_value": "nápusa",
-      "verified_by": "raw app1.txt #13",
-      "note": "Stray guillemet OCR"
+      "corrected_value": "nápusa·",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
     },
     {
       "cognate_id": "rudes2000_app1_014",
       "field": "woccon_reconstituted",
-      "corrected_value": "tu hárksa",
-      "verified_by": "raw app1.txt #14",
-      "note": "Stray digit 2 from OCR"
+      "corrected_value": "tų há·ksa·?",
+      "verified_by": "Rudes 2000 printed page 238 (page image, Dec 2026)",
+      "note": "Rudes prints a raised length dot here; OCR misread it as 'r'"
     },
     {
       "cognate_id": "rudes2000_app1_014",
       "field": "catawba_form",
-      "corrected_value": "dapiné há·ksa?",
-      "verified_by": "raw app1.txt #14",
-      "note": "Eleven compound Catawba"
+      "corrected_value": "dapiné há·ksa·?",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
     },
     {
       "cognate_id": "rudes2000_app1_018",
       "field": "woccon_reconstituted",
-      "corrected_value": "párapari",
-      "verified_by": "raw app1.txt #18",
-      "note": "Turkish dotless i OCR artifact"
+      "corrected_value": "párąpari",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
     },
     {
       "cognate_id": "rudes2000_app1_021",
@@ -61,9 +61,9 @@
     {
       "cognate_id": "rudes2000_app1_022",
       "field": "woccon_reconstituted",
-      "corrected_value": "ruhiyu",
-      "verified_by": "raw app1.txt #22",
-      "note": "Entry lacks leading star; gunpowder form"
+      "corrected_value": "ruhí·yu",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
     },
     {
       "cognate_id": "rudes2000_app1_023",
@@ -82,37 +82,37 @@
     {
       "cognate_id": "rudes2000_app1_027",
       "field": "catawba_form",
-      "corrected_value": "yɩ míra?",
-      "verified_by": "raw app1.txt #27 Cyɩ míra?",
-      "note": "Glued Cy label; yɩ = man/person"
+      "corrected_value": "yį míra?",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
     },
     {
       "cognate_id": "rudes2000_app1_029",
       "field": "catawba_form",
-      "corrected_value": "wá sa ?",
-      "verified_by": "raw app1.txt #29",
-      "note": "Mortar pestle compound C side"
+      "corrected_value": "wá·sa·?",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
     },
     {
       "cognate_id": "rudes2000_app1_030",
       "field": "catawba_form",
-      "corrected_value": "supí",
-      "verified_by": "raw app1.txt #30",
-      "note": "Mat entry; compound head only for simple track"
+      "corrected_value": "sapí",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (letters)"
     },
     {
       "cognate_id": "rudes2000_app1_031",
       "field": "catawba_form",
-      "corrected_value": "wáča",
-      "verified_by": "raw app1.txt #31",
-      "note": "Nine cognate"
+      "corrected_value": "wą́?ča·",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
     },
     {
       "cognate_id": "rudes2000_app1_032",
       "field": "catawba_form",
-      "corrected_value": "ty",
-      "verified_by": "raw app1.txt #32 Cty",
-      "note": "Glued C label for one/little"
+      "corrected_value": "tų",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (letters)"
     },
     {
       "cognate_id": "rudes2000_app1_033",
@@ -124,37 +124,37 @@
     {
       "cognate_id": "rudes2000_app1_034",
       "field": "catawba_form",
-      "corrected_value": "wydka ?",
-      "verified_by": "raw app1.txt #34 Cwydka",
-      "note": "Paint; glued C label"
+      "corrected_value": "wiyáka·?",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "UNSURE at scan resolution; see data/review/rudes2000_unsure/"
     },
     {
       "cognate_id": "rudes2000_app1_035",
       "field": "catawba_form",
-      "corrected_value": "itá kče",
-      "verified_by": "raw app1.txt #35 Cutá kče",
-      "note": "Peak/wampum; glued C label"
+      "corrected_value": "įtá·kče",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
     },
     {
       "cognate_id": "rudes2000_app1_037",
       "field": "catawba_form",
-      "corrected_value": "itu",
-      "verified_by": "raw app1.txt #37 Citu",
-      "note": "Pipe; glued C label"
+      "corrected_value": "į́tu",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
     },
     {
       "cognate_id": "rudes2000_app1_038",
       "field": "catawba_form",
-      "corrected_value": "wá-ti",
-      "verified_by": "raw app1.txt #38 footnote 1.26",
-      "note": "OCR with -> wá-ti per Rudes; pending PDF if disputed"
+      "corrected_value": "wį́ti",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (letters)"
     },
     {
       "cognate_id": "rudes2000_app1_039",
       "field": "woccon_reconstituted",
-      "corrected_value": "wi-ta-?",
-      "verified_by": "raw app1.txt #39",
-      "note": "7 -> glottal stop"
+      "corrected_value": "wí·ta·?",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
     },
     {
       "cognate_id": "rudes2000_app1_040",
@@ -166,51 +166,51 @@
     {
       "cognate_id": "rudes2000_app1_041",
       "field": "catawba_form",
-      "corrected_value": "nú?mą?",
-      "verified_by": "raw app1.txt #41 Cnú?mą?",
-      "note": "Ronoak bead; Esaw dialect"
+      "corrected_value": "nų́?mą?",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
     },
     {
       "cognate_id": "rudes2000_app1_045",
       "field": "woccon_reconstituted",
-      "corrected_value": "yá ?",
-      "verified_by": "raw app1.txt #45",
-      "note": "Park is OCR noise in snake compound"
+      "corrected_value": "yá·?a·k",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (letters)"
     },
     {
       "cognate_id": "rudes2000_app1_049",
       "field": "catawba_form",
-      "corrected_value": "wárpit",
-      "verified_by": "raw app1.txt #49",
-      "note": "Tobacco pipe cognate"
+      "corrected_value": "wá·pit",
+      "verified_by": "Rudes 2000 printed page 240 (page image, Dec 2026)",
+      "note": "Rudes prints a raised length dot here; OCR misread it as 'r'"
     },
     {
       "cognate_id": "rudes2000_app1_051",
       "field": "catawba_form",
-      "corrected_value": "katé",
-      "verified_by": "raw app1.txt #51",
-      "note": "Stop before English indeed/good-bye gloss leak"
+      "corrected_value": "katé·",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
     },
     {
       "cognate_id": "rudes2000_app1_053",
       "field": "catawba_form",
-      "corrected_value": "pa",
-      "verified_by": "raw app1.txt #53",
-      "note": "Wood/beam cognate head"
+      "corrected_value": "į́pa·",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (letters)"
     },
     {
       "cognate_id": "rudes2000_app1_055",
       "field": "catawba_form",
-      "corrected_value": "yehiye",
-      "verified_by": "raw app1.txt #55",
-      "note": "Water cognate; stop before English water gloss"
+      "corrected_value": "yéhiye",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
     },
     {
       "cognate_id": "rudes2000_app1_057",
       "field": "catawba_form",
-      "corrected_value": "yéhu",
-      "verified_by": "raw app1.txt #57",
-      "note": "Yes cognate"
+      "corrected_value": "yéhu·",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
     },
     {
       "cognate_id": "rudes2000_app1_012",
@@ -222,9 +222,9 @@
     {
       "cognate_id": "rudes2000_app1_003",
       "field": "catawba_form",
-      "corrected_value": "nú ne ?",
-      "verified_by": "raw app1.txt #3",
-      "note": "Blankets multi-token Catawba"
+      "corrected_value": "nú·ne·?",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
     },
     {
       "cognate_id": "rudes2000_app1_008",
@@ -288,6 +288,748 @@
       "corrected_value": "Rummaen",
       "verified_by": "raw app1.txt #41 error for Rummaen",
       "note": "Ronoak Lawson correction"
+    },
+    {
+      "cognate_id": "rudes2000_app1_015",
+      "field": "catawba_form",
+      "corrected_value": "wí·dyu·",
+      "verified_by": "Rudes 2000 printed page 238 (page image, Dec 2026)",
+      "note": "Rudes prints a raised length dot here; OCR misread it as 'r'"
+    },
+    {
+      "cognate_id": "rudes2000_app1_026",
+      "field": "woccon_reconstituted",
+      "corrected_value": "yá·ye",
+      "verified_by": "Rudes 2000 printed page 239 (page image, Dec 2026)",
+      "note": "Rudes prints a raised length dot here; OCR misread it as 'r'"
+    },
+    {
+      "cognate_id": "rudes2000_app1_029",
+      "field": "woccon_reconstituted",
+      "corrected_value": "wá·sa·?",
+      "verified_by": "Rudes 2000 printed page 239 (page image, Dec 2026)",
+      "note": "Rudes prints a raised length dot here; OCR misread it as 'r'"
+    },
+    {
+      "cognate_id": "rudes2000_app4_010",
+      "field": "woccon_reconstituted",
+      "corrected_value": "yá·ta",
+      "verified_by": "Rudes 2000 printed page 242 (page image, Dec 2026)",
+      "note": "Rudes prints a raised length dot here; OCR misread it as 'r'"
+    },
+    {
+      "cognate_id": "rudes2000_app1_001",
+      "field": "gloss",
+      "corrected_value": "awl",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (gloss)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_001",
+      "field": "woccon_reconstituted",
+      "corrected_value": "wą́se",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_002",
+      "field": "woccon_reconstituted",
+      "corrected_value": "yá·če",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_002",
+      "field": "catawba_form",
+      "corrected_value": "yá·če",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_005",
+      "field": "lawson_form",
+      "corrected_value": "Itte teraugh",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (letters)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_006",
+      "field": "catawba_form",
+      "corrected_value": "iktáre·",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_007",
+      "field": "woccon_reconstituted",
+      "corrected_value": "ruhíya·? kítha?",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_007",
+      "field": "catawba_form",
+      "corrected_value": "yúhiyą?",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (letters)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_008",
+      "field": "woccon_reconstituted",
+      "corrected_value": "kú·wate·",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_008",
+      "field": "catawba_form",
+      "corrected_value": "kú·wade·",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_010",
+      "field": "woccon_reconstituted",
+      "corrected_value": "kuwá·re·",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_011",
+      "field": "woccon_reconstituted",
+      "corrected_value": "tá·si",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_012",
+      "field": "woccon_reconstituted",
+      "corrected_value": "|-ra·-|",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "UNSURE at scan resolution; see data/review/rudes2000_unsure/"
+    },
+    {
+      "cognate_id": "rudes2000_app1_013",
+      "field": "catawba_form",
+      "corrected_value": "dábusa·",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_015",
+      "field": "woccon_reconstituted",
+      "corrected_value": "wí·dyu·",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_016",
+      "field": "woccon_reconstituted",
+      "corrected_value": "ya·",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_016",
+      "field": "catawba_form",
+      "corrected_value": "yą́ču·",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_017",
+      "field": "woccon_reconstituted",
+      "corrected_value": "rúhiya·?",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_017",
+      "field": "catawba_form",
+      "corrected_value": "yúhiyą?",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (letters)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_019",
+      "field": "woccon_reconstituted",
+      "corrected_value": "|-ku·-|",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_019",
+      "field": "catawba_form",
+      "corrected_value": "|-kų-|",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_020",
+      "field": "woccon_reconstituted",
+      "corrected_value": "(ni) wį́tite·",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_020",
+      "field": "catawba_form",
+      "corrected_value": "ni wį́tide·",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (letters)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_021",
+      "field": "catawba_form",
+      "corrected_value": "á·ha·?",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_022",
+      "field": "gloss",
+      "corrected_value": "gunpowder",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (gloss)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_022",
+      "field": "catawba_form",
+      "corrected_value": "bú·hi· hí·yu",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_024",
+      "field": "woccon_reconstituted",
+      "corrected_value": "ruí·pa",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_024",
+      "field": "catawba_form",
+      "corrected_value": "|-įpa|",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_026",
+      "field": "catawba_form",
+      "corrected_value": "yį́ye",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_028",
+      "field": "woccon_reconstituted",
+      "corrected_value": "?yap wári· ma",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (letters)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_028",
+      "field": "catawba_form",
+      "corrected_value": "?yap wári·",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_030",
+      "field": "lawson_form",
+      "corrected_value": "Soppepepor",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (missing)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_030",
+      "field": "woccon_reconstituted",
+      "corrected_value": "sapí pé·?pe·?",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_031",
+      "field": "woccon_reconstituted",
+      "corrected_value": "wą́?ča·re·",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_032",
+      "field": "woccon_reconstituted",
+      "corrected_value": "tų",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (letters)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_034",
+      "field": "woccon_reconstituted",
+      "corrected_value": "wíyą",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (letters)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_035",
+      "field": "woccon_reconstituted",
+      "corrected_value": "i·tá·k",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_036",
+      "field": "woccon_reconstituted",
+      "corrected_value": "kusá·k",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_036",
+      "field": "catawba_form",
+      "corrected_value": "kusá·k",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_037",
+      "field": "woccon_reconstituted",
+      "corrected_value": "į́tu",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_038",
+      "field": "woccon_reconstituted",
+      "corrected_value": "wá·ti",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_039",
+      "field": "catawba_form",
+      "corrected_value": "wį́ta?",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_041",
+      "field": "woccon_reconstituted",
+      "corrected_value": "rú?mą?",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_042",
+      "field": "lawson_form_corrected",
+      "corrected_value": "Yupyupseunne",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (missing)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_042",
+      "field": "woccon_reconstituted",
+      "corrected_value": "?yáp?yap í·suwa",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_042",
+      "field": "catawba_form",
+      "corrected_value": "?yap",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_044",
+      "field": "catawba_form",
+      "corrected_value": "atusí",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_045",
+      "field": "catawba_form",
+      "corrected_value": "ya·?",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_046",
+      "field": "woccon_reconstituted",
+      "corrected_value": "wá·?wawa",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_046",
+      "field": "catawba_form",
+      "corrected_value": "wa·?",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_047",
+      "field": "woccon_reconstituted",
+      "corrected_value": "rusamí·",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_047",
+      "field": "catawba_form",
+      "corrected_value": "|ru-|",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_049",
+      "field": "woccon_reconstituted",
+      "corrected_value": "witá·pire·",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_050",
+      "field": "woccon_reconstituted",
+      "corrected_value": "nimę́? warápha?",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_050",
+      "field": "catawba_form",
+      "corrected_value": "nimę́?",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_051",
+      "field": "woccon_reconstituted",
+      "corrected_value": "katé·ne",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_052",
+      "field": "woccon_reconstituted",
+      "corrected_value": "ná·mi",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_052",
+      "field": "catawba_form",
+      "corrected_value": "ná·mina",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_053",
+      "field": "woccon_reconstituted",
+      "corrected_value": "į́pa",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "UNSURE at scan resolution; see data/review/rudes2000_unsure/"
+    },
+    {
+      "cognate_id": "rudes2000_app1_054",
+      "field": "woccon_reconstituted",
+      "corrected_value": "ną́pari",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_054",
+      "field": "catawba_form",
+      "corrected_value": "ną́pari",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_055",
+      "field": "woccon_reconstituted",
+      "corrected_value": "yéhiya·",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_056",
+      "field": "woccon_reconstituted",
+      "corrected_value": "warápha?",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_057",
+      "field": "woccon_reconstituted",
+      "corrected_value": "yéhu·",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_058",
+      "field": "woccon_reconstituted",
+      "corrected_value": "yą",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app1_058",
+      "field": "catawba_form",
+      "corrected_value": "yą́pi",
+      "verified_by": "Rudes 2000 printed p. 238-241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (letters)"
+    },
+    {
+      "cognate_id": "rudes2000_app2_001",
+      "field": "gloss",
+      "corrected_value": "button",
+      "verified_by": "Rudes 2000 printed p. 241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (gloss)"
+    },
+    {
+      "cognate_id": "rudes2000_app2_001",
+      "field": "woccon_reconstituted",
+      "corrected_value": "wų",
+      "verified_by": "Rudes 2000 printed p. 241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (letters)"
+    },
+    {
+      "cognate_id": "rudes2000_app2_001",
+      "field": "catawba_form",
+      "corrected_value": "wu·",
+      "verified_by": "Rudes 2000 printed p. 241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (letters)"
+    },
+    {
+      "cognate_id": "rudes2000_app2_002",
+      "field": "woccon_reconstituted",
+      "corrected_value": "sakí temą́ píswa?",
+      "verified_by": "Rudes 2000 printed p. 241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "UNSURE at scan resolution; see data/review/rudes2000_unsure/"
+    },
+    {
+      "cognate_id": "rudes2000_app2_002",
+      "field": "catawba_form",
+      "corrected_value": "sakí",
+      "verified_by": "Rudes 2000 printed p. 241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app2_003",
+      "field": "woccon_reconstituted",
+      "corrected_value": "temą́ píswa?",
+      "verified_by": "Rudes 2000 printed p. 241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "UNSURE at scan resolution; see data/review/rudes2000_unsure/"
+    },
+    {
+      "cognate_id": "rudes2000_app2_004",
+      "field": "woccon_reconstituted",
+      "corrected_value": "itús yehíya·",
+      "verified_by": "Rudes 2000 printed p. 241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app2_004",
+      "field": "catawba_form",
+      "corrected_value": "itús",
+      "verified_by": "Rudes 2000 printed p. 241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app2_005",
+      "field": "woccon_reconstituted",
+      "corrected_value": "písya·?",
+      "verified_by": "Rudes 2000 printed p. 241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app2_006",
+      "field": "woccon_reconstituted",
+      "corrected_value": "ná·misa·",
+      "verified_by": "Rudes 2000 printed p. 241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app2_007",
+      "field": "woccon_reconstituted",
+      "corrected_value": "są ná·mi",
+      "verified_by": "Rudes 2000 printed p. 241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app3_001",
+      "field": "gloss",
+      "corrected_value": "afraid",
+      "verified_by": "Rudes 2000 printed p. 241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (gloss)"
+    },
+    {
+      "cognate_id": "rudes2000_app3_001",
+      "field": "catawba_form",
+      "corrected_value": "nąsyá·re·",
+      "verified_by": "Rudes 2000 printed p. 241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (letters)"
+    },
+    {
+      "cognate_id": "rudes2000_app3_002",
+      "field": "gloss",
+      "corrected_value": "bowl, spoon",
+      "verified_by": "Rudes 2000 printed p. 241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (gloss)"
+    },
+    {
+      "cognate_id": "rudes2000_app3_003",
+      "field": "gloss",
+      "corrected_value": "box",
+      "verified_by": "Rudes 2000 printed p. 241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (gloss)"
+    },
+    {
+      "cognate_id": "rudes2000_app3_003",
+      "field": "catawba_form",
+      "corrected_value": "?yap",
+      "verified_by": "Rudes 2000 printed p. 241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app3_004",
+      "field": "gloss",
+      "corrected_value": "fat",
+      "verified_by": "Rudes 2000 printed p. 241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (gloss)"
+    },
+    {
+      "cognate_id": "rudes2000_app3_004",
+      "field": "catawba_form",
+      "corrected_value": "į́dri·",
+      "verified_by": "Rudes 2000 printed p. 241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (letters)"
+    },
+    {
+      "cognate_id": "rudes2000_app3_005",
+      "field": "gloss",
+      "corrected_value": "fish",
+      "verified_by": "Rudes 2000 printed p. 241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (gloss)"
+    },
+    {
+      "cognate_id": "rudes2000_app3_005",
+      "field": "catawba_form",
+      "corrected_value": "yi·",
+      "verified_by": "Rudes 2000 printed p. 241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (letters)"
+    },
+    {
+      "cognate_id": "rudes2000_app3_006",
+      "field": "gloss",
+      "corrected_value": "little while ago",
+      "verified_by": "Rudes 2000 printed p. 241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (gloss)"
+    },
+    {
+      "cognate_id": "rudes2000_app3_006",
+      "field": "catawba_form",
+      "corrected_value": "húkat",
+      "verified_by": "Rudes 2000 printed p. 241 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (letters)"
+    },
+    {
+      "cognate_id": "rudes2000_app4_001",
+      "field": "woccon_reconstituted",
+      "corrected_value": "hų́ka·",
+      "verified_by": "Rudes 2000 printed p. 242 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app4_001",
+      "field": "proto_siouan",
+      "corrected_value": "wihų́·te",
+      "verified_by": "Rudes 2000 printed p. 242 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app4_002",
+      "field": "gloss",
+      "corrected_value": "canoe",
+      "verified_by": "Rudes 2000 printed p. 242 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (gloss)"
+    },
+    {
+      "cognate_id": "rudes2000_app4_002",
+      "field": "woccon_reconstituted",
+      "corrected_value": "wat",
+      "verified_by": "Rudes 2000 printed p. 242 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (missing)"
+    },
+    {
+      "cognate_id": "rudes2000_app4_003",
+      "field": "woccon_reconstituted",
+      "corrected_value": "hanatúkare·",
+      "verified_by": "Rudes 2000 printed p. 242 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app4_005",
+      "field": "woccon_reconstituted",
+      "corrected_value": "wi",
+      "verified_by": "Rudes 2000 printed p. 242 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (letters)"
+    },
+    {
+      "cognate_id": "rudes2000_app4_006",
+      "field": "lawson_form",
+      "corrected_value": "Yicau",
+      "verified_by": "Rudes 2000 printed p. 242 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (missing)"
+    },
+    {
+      "cognate_id": "rudes2000_app4_006",
+      "field": "woccon_reconstituted",
+      "corrected_value": "yíku·",
+      "verified_by": "Rudes 2000 printed p. 242 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app4_006",
+      "field": "proto_siouan",
+      "corrected_value": "ihkų́",
+      "verified_by": "Rudes 2000 printed p. 242 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app4_007",
+      "field": "woccon_reconstituted",
+      "corrected_value": "witá·",
+      "verified_by": "Rudes 2000 printed p. 242 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app4_007",
+      "field": "proto_siouan",
+      "corrected_value": "wihtą́",
+      "verified_by": "Rudes 2000 printed p. 242 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app4_008",
+      "field": "woccon_reconstituted",
+      "corrected_value": "húha·",
+      "verified_by": "Rudes 2000 printed p. 242 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app4_009",
+      "field": "woccon_reconstituted",
+      "corrected_value": "a·hé",
+      "verified_by": "Rudes 2000 printed p. 242 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (diacritics)"
+    },
+    {
+      "cognate_id": "rudes2000_app4_009",
+      "field": "proto_siouan",
+      "corrected_value": "wihé(-ka)",
+      "verified_by": "Rudes 2000 printed p. 242 (page image audit, Dec 2026; see rudes2000_page_audit.json)",
+      "note": "page-image audit (letters)"
     }
   ]
 }

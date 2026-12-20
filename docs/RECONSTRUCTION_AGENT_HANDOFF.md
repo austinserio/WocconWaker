@@ -108,6 +108,7 @@ PSC is backup and morphology, not the default coinage crank. Woccon is Catawba�
 ### Lane 2 — Catawba comparative (never Woccon lexicon)
 
 1. Ingest / re-OCR diacritic-stripped Catawba PDFs (`reocr_lossy_pdf.py`, `pages_with_lossy_text_layer`).
+   **Dec 2026:** OCR output (any engine) is a draft — verify forms with the page re-reading workflow before use: [PAGE_REREAD.md](PAGE_REREAD.md).
 2. Sync staging → panel Pending **Catawba lexicon** (`POST /api/admin/staging/sync`).
 3. Human review Catawba pending; **do not Commit into Woccon dictionary**.
 4. Run `link_catawba_lexicon.py` → seed gaps; review **Comparative Links** tab.
@@ -269,8 +270,8 @@ python3 scripts/run_lawson_holdout.py --eval-split test --final
 python3 scripts/link_catawba_lexicon.py --write-seed
 
 # Panel DB import (needs DATABASE_URL)
-python3 scripts/import_cognates_to_panel.py
-python3 scripts/import_correspondences_to_panel.py
+python3 scripts/import_correspondences_to_panel.py   # first: it clears cognate_rule_examples
+python3 scripts/import_cognates_to_panel.py          # second: rebuilds the rule-example links
 
 # Re-OCR lossy Catawba/Woccon PDF
 python scripts/reocr_lossy_pdf.py --pdf data/ingest_sources/<file>.pdf --dpi 300 --write

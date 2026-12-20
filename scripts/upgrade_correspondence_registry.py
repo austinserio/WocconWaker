@@ -21,7 +21,6 @@ DEFAULT_IN = ROOT / "woccon_language/correspondences/registry.json"
 DEFAULT_OUT = ROOT / "woccon_language/correspondences/registry.json"
 
 ENV_BY_ID = {
-    "rudes_wc_r_n_medial": "word-medial",
     "rudes_wc_defective_r": "word-initial",
     "rudes_wc_nasal_oral": "vowel_correspondence",
     "rudes_ortho_no_bd": "attested_inventory",

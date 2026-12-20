@@ -163,6 +163,11 @@ class PendingCatawbaLexicon(Base):
     source_excerpt: Mapped[str | None] = mapped_column(Text, nullable=True)
     source_chunk_index: Mapped[int | None] = mapped_column(Integer, nullable=True)
     provenance_status: Mapped[str | None] = mapped_column(String(16), nullable=True)
+    # Verified page re-reading (docs/PAGE_REREAD.md): the form before re-reading, the outcome, and
+    # where on the page image the reading came from (JSON: page, strip, y0/y1/x0/x1 page fractions).
+    catawba_prev: Mapped[str | None] = mapped_column(String(512), nullable=True)
+    verification_status: Mapped[str | None] = mapped_column(String(32), nullable=True)
+    source_image: Mapped[str | None] = mapped_column(Text, nullable=True)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=_utcnow)
 
     source_document: Mapped["SourceDocument | None"] = relationship(back_populates="pending_catawba")
@@ -668,6 +673,22 @@ def _ensure_pending_catawba_table() -> None:
     Base.metadata.create_all(bind=get_engine(), tables=[PendingCatawbaLexicon.__table__])
 
 
+def _ensure_catawba_verification_columns() -> None:
+    """Add page re-reading columns (catawba_prev, verification_status, source_image)."""
+    from sqlalchemy import inspect, text
+
+    engine = get_engine()
+    insp = inspect(engine)
+    with engine.connect() as conn:
+        if "pending_catawba_lexicon" not in insp.get_table_names():
+            return
+        existing = {c["name"] for c in insp.get_columns("pending_catawba_lexicon")}
+        for name, ddl in (("catawba_prev", "VARCHAR(512)"), ("verification_status", "VARCHAR(32)"), ("source_image", "TEXT")):
+            if name not in existing:
+                conn.execute(text(f"ALTER TABLE pending_catawba_lexicon ADD COLUMN {name} {ddl}"))
+        conn.commit()
+
+
 def init_db() -> None:
     """Create tables if missing."""
     settings = get_settings()
@@ -692,6 +713,7 @@ def init_db() -> None:
     _ensure_content_language_column()
     _ensure_staging_path_column()
     _ensure_pending_catawba_table()
+    _ensure_catawba_verification_columns()
 
 
 def get_db():

@@ -387,8 +387,8 @@ python3 scripts/build_holdout_split.py             # train / dev / test + checks
 python3 scripts/run_lawson_holdout.py --eval-split dev
 python3 scripts/run_lawson_holdout.py --eval-split test --final   # locked test only
 python3 scripts/validate_holdout_report.py
-python3 scripts/import_cognates_to_panel.py
-python3 scripts/import_correspondences_to_panel.py
+python3 scripts/import_correspondences_to_panel.py   # first: it clears cognate_rule_examples
+python3 scripts/import_cognates_to_panel.py          # second: rebuilds the rule-example links
 ```
 
 **Gate policy (v4):** headline metric is **`value_added_segment`** over the copy baseline, scored against **Rudes `*`-reconstructions** (phonetic stage). English-Woccon community spellings and pronunciation guides are **diagnostic / Tier-1 product** metrics — not the reconstruction gate. A separate **attested-bypass** metric reports Tier-1 ceiling (product path uses exact English-Woccon when attested). Buckets with **<15** items carry `small_sample_warning`. Rules must fire on **≥1 training item** *and* pass **ablation**.

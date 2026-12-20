@@ -44,7 +44,7 @@ export default function Layout() {
   return (
     <AuthProvider user={user}>
       <div className="min-h-screen flex bg-render-canvas">
-        <aside className="w-60 shrink-0 flex flex-col border-r border-render-border bg-render-surface px-4 py-6">
+        <aside className="sticky top-0 h-screen self-start w-60 shrink-0 flex flex-col border-r border-render-border bg-render-surface px-4 py-6">
           <div className="mb-8 px-2">
             <div className="flex items-center gap-2">
               <div className="h-8 w-8 rounded-lg bg-white flex items-center justify-center shadow-glow">
@@ -59,7 +59,7 @@ export default function Layout() {
             </div>
           </div>
 
-          <nav className="flex flex-col gap-0.5 flex-1">
+          <nav className="flex flex-col gap-0.5 flex-1 min-h-0 overflow-y-auto">
             {publicNav.map((item) => (
               <NavLink
                 key={item.to}
@@ -88,7 +88,7 @@ export default function Layout() {
               })}
           </nav>
 
-          <div className="mt-6 pt-4 border-t border-render-border px-2">
+          <div className="shrink-0 mt-6 pt-4 border-t border-render-border px-2">
             {user ? (
               <>
                 <p className="text-xs text-render-text truncate" title={user.email}>

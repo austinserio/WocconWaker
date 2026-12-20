@@ -1,0 +1,1515 @@
+{
+ "version": 1,
+ "source": "Rudes, Blair A. 2000. Resurrecting Coastal Catawban: The Reconstituted Phonology and Morphology of the Woccon Language. Southern Journal of Linguistics 24, Appendices 1-4, pp. 238-242.",
+ "scan": "data/ingest_sources/1fhPtPinqxgPpGO7cvjrMCMj0XueEu3t3_2025-05-06T11_13_10_000Z.pdf (image-only, ~170 dpi)",
+ "method": "Each entry read by eye from page images rendered at 4.2x zoom (Dec 19 2026), then compared by script with rudes_carter_seed.json. Seed notation kept: '?' = glottal stop, '·' = vowel length. 'unsure' marks readings where a nasal hook or length dot is too faint at scan resolution; a linguist should confirm those against a better copy of the journal.",
+ "status": "applied to seed, split and corrections.json on 2026-12-19",
+ "unsure": [
+  {
+   "id": "rudes2000_app1_034",
+   "field": "catawba_form",
+   "why": "nasal hook under the accented a is unclear, and the final vowel may be u rather than a (wiyáka·? / wiyą́ka·? / wiyáku·?)"
+  },
+  {
+   "id": "rudes2000_app1_053",
+   "field": "woccon_reconstituted",
+   "why": "final vowel may carry a nasal hook (į́pa vs į́pą); two renders disagree"
+  },
+  {
+   "id": "rudes2000_app2_002",
+   "field": "woccon_reconstituted",
+   "why": "nasal hook on temą́ is faint"
+  },
+  {
+   "id": "rudes2000_app2_003",
+   "field": "woccon_reconstituted",
+   "why": "nasal hook on temą́ is faint"
+  },
+  {
+   "id": "rudes2000_app1_012",
+   "field": "woccon_reconstituted",
+   "why": "length dot in |-ra·-| is faint"
+  }
+ ],
+ "mismatches": [
+  {
+   "id": "rudes2000_app1_001",
+   "field": "gloss",
+   "kind": "gloss",
+   "seed": "awi",
+   "printed": "awl",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_001",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "wase",
+   "printed": "wą́se",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_002",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "yá če",
+   "printed": "yá·če",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_002",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "yá-če",
+   "printed": "yá·če",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_003",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "nú ne ?",
+   "printed": "nú·ne·?",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_005",
+   "field": "lawson_form",
+   "kind": "letters",
+   "seed": "itte terraugh",
+   "printed": "Itte teraugh",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_005",
+   "field": "woccon_reconstituted",
+   "kind": "letters",
+   "seed": "íti trú",
+   "printed": "í·ti tirú·",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_005",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "iti tirú",
+   "printed": "į́ti tirú·",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_006",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "iktare",
+   "printed": "iktáre·",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_007",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "ruhiya'? kítha?",
+   "printed": "ruhíya·? kítha?",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_007",
+   "field": "catawba_form",
+   "kind": "letters",
+   "seed": "úhiya?",
+   "printed": "yúhiyą?",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_008",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "kú wate⋅",
+   "printed": "kú·wate·",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_008",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "kuwade",
+   "printed": "kú·wade·",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_010",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "kuwáre",
+   "printed": "kuwá·re·",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_010",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "kuwá're",
+   "printed": "kuwá·re·",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_011",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "tá si",
+   "printed": "tá·si",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_012",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics (unsure)",
+   "seed": "|-ra-|",
+   "printed": "|-ra·-|",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_013",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "nápusa",
+   "printed": "nápusa·",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_013",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "dábusa-",
+   "printed": "dábusa·",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_014",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "dapiné há·ksa?",
+   "printed": "dapiné há·ksa·?",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_015",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "widyu",
+   "printed": "wí·dyu·",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_016",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "ya--",
+   "printed": "ya·",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_016",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "yaču",
+   "printed": "yą́ču·",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_017",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "rúhiya ?",
+   "printed": "rúhiya·?",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_017",
+   "field": "catawba_form",
+   "kind": "letters",
+   "seed": "úhiya?",
+   "printed": "yúhiyą?",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_018",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "párapari",
+   "printed": "párąpari",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_019",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "|-ku-|",
+   "printed": "|-ku·-|",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_019",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "|-ku-",
+   "printed": "|-kų-|",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_020",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "(ni) witite•",
+   "printed": "(ni) wį́tite·",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_020",
+   "field": "catawba_form",
+   "kind": "letters",
+   "seed": "ni wĺtide",
+   "printed": "ni wį́tide·",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_021",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "á·ha-?",
+   "printed": "á·ha·?",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_022",
+   "field": "gloss",
+   "kind": "gloss",
+   "seed": "item 22",
+   "printed": "gunpowder",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_022",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "ruhiyu",
+   "printed": "ruhí·yu",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_022",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "bu-hi hiyu",
+   "printed": "bú·hi· hí·yu",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_024",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "ruípa",
+   "printed": "ruí·pa",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_024",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "|--ipa|",
+   "printed": "|-įpa|",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_026",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "yiye",
+   "printed": "yį́ye",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_027",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "yɩ míra?",
+   "printed": "yį míra?",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_028",
+   "field": "woccon_reconstituted",
+   "kind": "letters",
+   "seed": "Pyap wári ma",
+   "printed": "?yap wári· ma",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_028",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "yap wari",
+   "printed": "?yap wári·",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_029",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "wá sa ?",
+   "printed": "wá·sa·?",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_030",
+   "field": "lawson_form",
+   "kind": "missing",
+   "seed": null,
+   "printed": "Soppepepor",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_030",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "sapí pé·?pe ?",
+   "printed": "sapí pé·?pe·?",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_030",
+   "field": "catawba_form",
+   "kind": "letters",
+   "seed": "supí",
+   "printed": "sapí",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_031",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "wa?čare··",
+   "printed": "wą́?ča·re·",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_031",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "wáča",
+   "printed": "wą́?ča·",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_032",
+   "field": "woccon_reconstituted",
+   "kind": "letters",
+   "seed": "ty",
+   "printed": "tų",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_032",
+   "field": "catawba_form",
+   "kind": "letters",
+   "seed": "ty",
+   "printed": "tų",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_034",
+   "field": "woccon_reconstituted",
+   "kind": "letters",
+   "seed": "wiyq",
+   "printed": "wíyą",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_034",
+   "field": "catawba_form",
+   "kind": "letters (unsure)",
+   "seed": "wydka ?",
+   "printed": "wiyáka·?",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_035",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "iták",
+   "printed": "i·tá·k",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_035",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "itá kče",
+   "printed": "įtá·kče",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_036",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "kusák",
+   "printed": "kusá·k",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_036",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "kusák",
+   "printed": "kusá·k",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_037",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "itu",
+   "printed": "į́tu",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_037",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "itu",
+   "printed": "į́tu",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_038",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "wá-ti",
+   "printed": "wá·ti",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_038",
+   "field": "catawba_form",
+   "kind": "letters",
+   "seed": "wá-ti",
+   "printed": "wį́ti",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_039",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "wi-ta-?",
+   "printed": "wí·ta·?",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_039",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "wita?",
+   "printed": "wį́ta?",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_041",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "rú?ma?",
+   "printed": "rú?mą?",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_041",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "nú?mą?",
+   "printed": "nų́?mą?",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_042",
+   "field": "lawson_form_corrected",
+   "kind": "missing",
+   "seed": null,
+   "printed": "Yupyupseunne",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_042",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "?yáp?yap ísuwa",
+   "printed": "?yáp?yap í·suwa",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_042",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "yap",
+   "printed": "?yap",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_044",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "atusi",
+   "printed": "atusí",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_045",
+   "field": "woccon_reconstituted",
+   "kind": "letters",
+   "seed": "yá ?",
+   "printed": "yá·?a·k",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_045",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "ya ?",
+   "printed": "ya·?",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_046",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "wá ?wawa",
+   "printed": "wá·?wawa",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_046",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "wa?",
+   "printed": "wa·?",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_047",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "rusami.",
+   "printed": "rusamí·",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_047",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "[ru-]",
+   "printed": "|ru-|",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_049",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "witá-pire",
+   "printed": "witá·pire·",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_050",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "nimé? waráphẩ?",
+   "printed": "nimę́? warápha?",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_050",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "nimé?",
+   "printed": "nimę́?",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_051",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "katé1ne",
+   "printed": "katé·ne",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_051",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "katé",
+   "printed": "katé·",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_052",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "ná mi",
+   "printed": "ná·mi",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_052",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "ná-mina",
+   "printed": "ná·mina",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_053",
+   "field": "woccon_reconstituted",
+   "kind": "letters (unsure)",
+   "seed": "pa",
+   "printed": "į́pa",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_053",
+   "field": "catawba_form",
+   "kind": "letters",
+   "seed": "pa",
+   "printed": "į́pa·",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_054",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "napari",
+   "printed": "ną́pari",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_054",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "nápari",
+   "printed": "ną́pari",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_055",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "yéhiya",
+   "printed": "yéhiya·",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_055",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "yehiye",
+   "printed": "yéhiye",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_056",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "warapha?",
+   "printed": "warápha?",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_057",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "yéhu",
+   "printed": "yéhu·",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_057",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "yéhu",
+   "printed": "yéhu·",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_058",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "ya",
+   "printed": "yą",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app1_058",
+   "field": "catawba_form",
+   "kind": "letters",
+   "seed": "dpi",
+   "printed": "yą́pi",
+   "page": "238-241"
+  },
+  {
+   "id": "rudes2000_app2_001",
+   "field": "gloss",
+   "kind": "gloss",
+   "seed": "button (Rummissau)",
+   "printed": "button",
+   "page": "241"
+  },
+  {
+   "id": "rudes2000_app2_001",
+   "field": "woccon_reconstituted",
+   "kind": "letters",
+   "seed": "wy",
+   "printed": "wų",
+   "page": "241"
+  },
+  {
+   "id": "rudes2000_app2_001",
+   "field": "catawba_form",
+   "kind": "letters",
+   "seed": "ww",
+   "printed": "wu·",
+   "page": "241"
+  },
+  {
+   "id": "rudes2000_app2_002",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics (unsure)",
+   "seed": "saki temá píswa?",
+   "printed": "sakí temą́ píswa?",
+   "page": "241"
+  },
+  {
+   "id": "rudes2000_app2_002",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "saki",
+   "printed": "sakí",
+   "page": "241"
+  },
+  {
+   "id": "rudes2000_app2_003",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics (unsure)",
+   "seed": "temá píswa?",
+   "printed": "temą́ píswa?",
+   "page": "241"
+  },
+  {
+   "id": "rudes2000_app2_004",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "itus yehiya",
+   "printed": "itús yehíya·",
+   "page": "241"
+  },
+  {
+   "id": "rudes2000_app2_004",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "itus",
+   "printed": "itús",
+   "page": "241"
+  },
+  {
+   "id": "rudes2000_app2_005",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "písya ?",
+   "printed": "písya·?",
+   "page": "241"
+  },
+  {
+   "id": "rudes2000_app2_006",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "ná misa",
+   "printed": "ná·misa·",
+   "page": "241"
+  },
+  {
+   "id": "rudes2000_app2_007",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "sa námi",
+   "printed": "są ná·mi",
+   "page": "241"
+  },
+  {
+   "id": "rudes2000_app3_001",
+   "field": "gloss",
+   "kind": "gloss",
+   "seed": "item 1",
+   "printed": "afraid",
+   "page": "241"
+  },
+  {
+   "id": "rudes2000_app3_001",
+   "field": "catawba_form",
+   "kind": "letters",
+   "seed": "nqsyd·re.",
+   "printed": "nąsyá·re·",
+   "page": "241"
+  },
+  {
+   "id": "rudes2000_app3_002",
+   "field": "gloss",
+   "kind": "gloss",
+   "seed": "item 2",
+   "printed": "bowl, spoon",
+   "page": "241"
+  },
+  {
+   "id": "rudes2000_app3_003",
+   "field": "gloss",
+   "kind": "gloss",
+   "seed": "item 3",
+   "printed": "box",
+   "page": "241"
+  },
+  {
+   "id": "rudes2000_app3_003",
+   "field": "catawba_form",
+   "kind": "diacritics",
+   "seed": "yap",
+   "printed": "?yap",
+   "page": "241"
+  },
+  {
+   "id": "rudes2000_app3_004",
+   "field": "gloss",
+   "kind": "gloss",
+   "seed": "item 4",
+   "printed": "fat",
+   "page": "241"
+  },
+  {
+   "id": "rudes2000_app3_004",
+   "field": "catawba_form",
+   "kind": "letters",
+   "seed": "(dri",
+   "printed": "į́dri·",
+   "page": "241"
+  },
+  {
+   "id": "rudes2000_app3_005",
+   "field": "gloss",
+   "kind": "gloss",
+   "seed": "item 5",
+   "printed": "fish",
+   "page": "241"
+  },
+  {
+   "id": "rudes2000_app3_005",
+   "field": "catawba_form",
+   "kind": "letters",
+   "seed": "i",
+   "printed": "yi·",
+   "page": "241"
+  },
+  {
+   "id": "rudes2000_app3_006",
+   "field": "gloss",
+   "kind": "gloss",
+   "seed": "item 6",
+   "printed": "little while ago",
+   "page": "241"
+  },
+  {
+   "id": "rudes2000_app3_006",
+   "field": "catawba_form",
+   "kind": "letters",
+   "seed": "húkut",
+   "printed": "húkat",
+   "page": "241"
+  },
+  {
+   "id": "rudes2000_app4_001",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "húka",
+   "printed": "hų́ka·",
+   "page": "242"
+  },
+  {
+   "id": "rudes2000_app4_001",
+   "field": "proto_siouan",
+   "kind": "diacritics",
+   "seed": "wihú'te",
+   "printed": "wihų́·te",
+   "page": "242"
+  },
+  {
+   "id": "rudes2000_app4_002",
+   "field": "gloss",
+   "kind": "gloss",
+   "seed": "item 2",
+   "printed": "canoe",
+   "page": "242"
+  },
+  {
+   "id": "rudes2000_app4_002",
+   "field": "woccon_reconstituted",
+   "kind": "missing",
+   "seed": null,
+   "printed": "wat",
+   "page": "242"
+  },
+  {
+   "id": "rudes2000_app4_003",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "hanatúkare",
+   "printed": "hanatúkare·",
+   "page": "242"
+  },
+  {
+   "id": "rudes2000_app4_005",
+   "field": "woccon_reconstituted",
+   "kind": "letters",
+   "seed": "w",
+   "printed": "wi",
+   "page": "242"
+  },
+  {
+   "id": "rudes2000_app4_006",
+   "field": "lawson_form",
+   "kind": "missing",
+   "seed": null,
+   "printed": "Yicau",
+   "page": "242"
+  },
+  {
+   "id": "rudes2000_app4_006",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "yíku",
+   "printed": "yíku·",
+   "page": "242"
+  },
+  {
+   "id": "rudes2000_app4_006",
+   "field": "proto_siouan",
+   "kind": "diacritics",
+   "seed": "ihkú",
+   "printed": "ihkų́",
+   "page": "242"
+  },
+  {
+   "id": "rudes2000_app4_007",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "witá",
+   "printed": "witá·",
+   "page": "242"
+  },
+  {
+   "id": "rudes2000_app4_007",
+   "field": "proto_siouan",
+   "kind": "diacritics",
+   "seed": "wihtá",
+   "printed": "wihtą́",
+   "page": "242"
+  },
+  {
+   "id": "rudes2000_app4_008",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "húha",
+   "printed": "húha·",
+   "page": "242"
+  },
+  {
+   "id": "rudes2000_app4_009",
+   "field": "woccon_reconstituted",
+   "kind": "diacritics",
+   "seed": "a hé",
+   "printed": "a·hé",
+   "page": "242"
+  },
+  {
+   "id": "rudes2000_app4_009",
+   "field": "proto_siouan",
+   "kind": "letters",
+   "seed": "wihé(-ka) *raccoon'",
+   "printed": "wihé(-ka)",
+   "page": "242"
+  }
+ ],
+ "printed_transcription": {
+  "rudes2000_app1_001": {
+   "gloss": "awl",
+   "lawson_form": "Wonsh-shee",
+   "woccon_reconstituted": "wą́se",
+   "catawba_form": "wą"
+  },
+  "rudes2000_app1_002": {
+   "lawson_form": "Yah-testea",
+   "woccon_reconstituted": "yá·če",
+   "catawba_form": "yá·če"
+  },
+  "rudes2000_app1_003": {
+   "lawson_form": "Roo-iune",
+   "woccon_reconstituted": "ruyú·ne·?",
+   "catawba_form": "nú·ne·?"
+  },
+  "rudes2000_app1_004": {
+   "lawson_form": "Wattape",
+   "woccon_reconstituted": "wátapi",
+   "catawba_form": "wátapi"
+  },
+  "rudes2000_app1_005": {
+   "lawson_form": "Itte teraugh",
+   "woccon_reconstituted": "í·ti tirú·",
+   "catawba_form": "į́ti tirú·"
+  },
+  "rudes2000_app1_006": {
+   "lawson_form": "Ikettau",
+   "woccon_reconstituted": "iktá·?",
+   "catawba_form": "iktáre·"
+  },
+  "rudes2000_app1_007": {
+   "lawson_form": "Rooeyaukitte",
+   "woccon_reconstituted": "ruhíya·? kítha?",
+   "catawba_form": "yúhiyą?"
+  },
+  "rudes2000_app1_008": {
+   "woccon_reconstituted": "kú·wate·",
+   "catawba_form": "kú·wade·"
+  },
+  "rudes2000_app1_009": {
+   "lawson_form": "Cose",
+   "woccon_reconstituted": "kus",
+   "catawba_form": "kus"
+  },
+  "rudes2000_app1_010": {
+   "lawson_form": "Caure",
+   "woccon_reconstituted": "kuwá·re·",
+   "catawba_form": "kuwá·re·"
+  },
+  "rudes2000_app1_011": {
+   "woccon_reconstituted": "tá·si",
+   "catawba_form": "tási"
+  },
+  "rudes2000_app1_012": {
+   "lawson_form": "Noccoo Eraute",
+   "woccon_reconstituted": "|-ra·-|",
+   "catawba_form": "|-ra-|"
+  },
+  "rudes2000_app1_013": {
+   "lawson_form": "Nupsau",
+   "woccon_reconstituted": "nápusa·",
+   "catawba_form": "dábusa·"
+  },
+  "rudes2000_app1_014": {
+   "woccon_reconstituted": "tų há·ksa·?",
+   "catawba_form": "dapiné há·ksa·?"
+  },
+  "rudes2000_app1_015": {
+   "woccon_reconstituted": "wí·dyu·",
+   "catawba_form": "wí·dyu·"
+  },
+  "rudes2000_app1_016": {
+   "lawson_form": "Yau",
+   "woccon_reconstituted": "ya·",
+   "catawba_form": "yą́ču·"
+  },
+  "rudes2000_app1_017": {
+   "lawson_form": "Rhiieyau",
+   "woccon_reconstituted": "rúhiya·?",
+   "catawba_form": "yúhiyą?"
+  },
+  "rudes2000_app1_018": {
+   "lawson_form": "Punnum-punne",
+   "woccon_reconstituted": "párąpari",
+   "catawba_form": "párapari"
+  },
+  "rudes2000_app1_019": {
+   "lawson_form": "Noccoo Eraute",
+   "woccon_reconstituted": "|-ku·-|",
+   "catawba_form": "|-kų-|"
+  },
+  "rudes2000_app1_020": {
+   "lawson_form": "Mothei",
+   "woccon_reconstituted": "(ni) wį́tite·",
+   "catawba_form": "ni wį́tide·"
+  },
+  "rudes2000_app1_021": {
+   "lawson_form": "Auhaun",
+   "woccon_reconstituted": "á·hą?",
+   "catawba_form": "á·ha·?"
+  },
+  "rudes2000_app1_022": {
+   "gloss": "gunpowder",
+   "woccon_reconstituted": "ruhí·yu",
+   "catawba_form": "bú·hi· hí·yu"
+  },
+  "rudes2000_app1_023": {
+   "lawson_form": "Tomme",
+   "woccon_reconstituted": "temą",
+   "catawba_form": "temá·"
+  },
+  "rudes2000_app1_024": {
+   "lawson_form": "Rooe-pu",
+   "woccon_reconstituted": "ruí·pa",
+   "catawba_form": "|-įpa|"
+  },
+  "rudes2000_app1_025": {
+   "woccon_reconstituted": "suk",
+   "catawba_form": "suk"
+  },
+  "rudes2000_app1_026": {
+   "lawson_form": "Yauh-he",
+   "woccon_reconstituted": "yá·ye",
+   "catawba_form": "yį́ye"
+  },
+  "rudes2000_app1_027": {
+   "lawson_form": "Roamore",
+   "woccon_reconstituted": "rumíra?",
+   "catawba_form": "yį míra?"
+  },
+  "rudes2000_app1_028": {
+   "lawson_form": "Yupwauremau",
+   "woccon_reconstituted": "?yap wári· ma",
+   "catawba_form": "?yap wári·"
+  },
+  "rudes2000_app1_029": {
+   "woccon_reconstituted": "wá·sa·?",
+   "catawba_form": "wá·sa·?"
+  },
+  "rudes2000_app1_030": {
+   "lawson_form": "Soppepepor",
+   "woccon_reconstituted": "sapí pé·?pe·?",
+   "catawba_form": "sapí"
+  },
+  "rudes2000_app1_031": {
+   "woccon_reconstituted": "wą́?ča·re·",
+   "catawba_form": "wą́?ča·"
+  },
+  "rudes2000_app1_032": {
+   "lawson_form": "Tonne",
+   "woccon_reconstituted": "tų",
+   "catawba_form": "tų"
+  },
+  "rudes2000_app1_033": {
+   "lawson_form": "noponne",
+   "woccon_reconstituted": "napiné",
+   "catawba_form": "dapiné"
+  },
+  "rudes2000_app1_034": {
+   "lawson_form": "Whooyeonne",
+   "woccon_reconstituted": "wíyą",
+   "catawba_form": "wiyáka·?"
+  },
+  "rudes2000_app1_035": {
+   "woccon_reconstituted": "i·tá·k",
+   "catawba_form": "įtá·kče"
+  },
+  "rudes2000_app1_036": {
+   "lawson_form": "Coosauk",
+   "woccon_reconstituted": "kusá·k",
+   "catawba_form": "kusá·k"
+  },
+  "rudes2000_app1_037": {
+   "lawson_form": "Intom",
+   "woccon_reconstituted": "į́tu",
+   "catawba_form": "į́tu"
+  },
+  "rudes2000_app1_038": {
+   "woccon_reconstituted": "wá·ti",
+   "catawba_form": "wį́ti"
+  },
+  "rudes2000_app1_039": {
+   "lawson_form": "Wittau",
+   "woccon_reconstituted": "wí·ta·?",
+   "catawba_form": "wį́ta?"
+  },
+  "rudes2000_app1_040": {
+   "lawson_form": "Teep",
+   "woccon_reconstituted": "dápa",
+   "catawba_form": "dápa"
+  },
+  "rudes2000_app1_041": {
+   "woccon_reconstituted": "rú?mą?",
+   "catawba_form": "nų́?mą?"
+  },
+  "rudes2000_app1_042": {
+   "lawson_form_corrected": "Yupyupseunne",
+   "woccon_reconstituted": "?yáp?yap í·suwa",
+   "catawba_form": "?yap"
+  },
+  "rudes2000_app1_043": {
+   "lawson_form": "Waurepa",
+   "woccon_reconstituted": "warápha?",
+   "catawba_form": "wárap"
+  },
+  "rudes2000_app1_044": {
+   "lawson_form": "Too-she",
+   "woccon_reconstituted": "atusí",
+   "catawba_form": "atusí"
+  },
+  "rudes2000_app1_045": {
+   "lawson_form": "Yau-hauk",
+   "woccon_reconstituted": "yá·?a·k",
+   "catawba_form": "ya·?"
+  },
+  "rudes2000_app1_046": {
+   "lawson_form": "Wawawa",
+   "woccon_reconstituted": "wá·?wawa",
+   "catawba_form": "wa·?"
+  },
+  "rudes2000_app1_047": {
+   "lawson_form": "Roosomme",
+   "woccon_reconstituted": "rusamí·",
+   "catawba_form": "|ru-|"
+  },
+  "rudes2000_app1_048": {
+   "lawson_form": "Rooesoo possoo",
+   "woccon_reconstituted": "ru?ísap píswa?",
+   "catawba_form": "ísap"
+  },
+  "rudes2000_app1_049": {
+   "lawson_form": "Wittapare",
+   "woccon_reconstituted": "witá·pire·",
+   "catawba_form": "wá·pit"
+  },
+  "rudes2000_app1_050": {
+   "lawson_form": "Nommewarraupau",
+   "woccon_reconstituted": "nimę́? warápha?",
+   "catawba_form": "nimę́?"
+  },
+  "rudes2000_app1_051": {
+   "lawson_form": "Cuttaune",
+   "woccon_reconstituted": "katé·ne",
+   "catawba_form": "katé·"
+  },
+  "rudes2000_app1_052": {
+   "lawson_form": "Nam-mee",
+   "woccon_reconstituted": "ná·mi",
+   "catawba_form": "ná·mina"
+  },
+  "rudes2000_app1_053": {
+   "woccon_reconstituted": "į́pa",
+   "catawba_form": "į́pa·"
+  },
+  "rudes2000_app1_054": {
+   "lawson_form": "Num-perre",
+   "woccon_reconstituted": "ną́pari",
+   "catawba_form": "ną́pari"
+  },
+  "rudes2000_app1_055": {
+   "lawson_form": "Ejau",
+   "woccon_reconstituted": "yéhiya·",
+   "catawba_form": "yéhiye"
+  },
+  "rudes2000_app1_056": {
+   "lawson_form": "Waurraupa",
+   "woccon_reconstituted": "warápha?",
+   "catawba_form": "warápha?"
+  },
+  "rudes2000_app1_057": {
+   "woccon_reconstituted": "yéhu·",
+   "catawba_form": "yéhu·"
+  },
+  "rudes2000_app1_058": {
+   "lawson_form": "Yonne",
+   "woccon_reconstituted": "yą",
+   "catawba_form": "yą́pi"
+  },
+  "rudes2000_app2_001": {
+   "gloss": "button",
+   "lawson_form": "Rummissauwonne",
+   "woccon_reconstituted": "wų",
+   "catawba_form": "wu·"
+  },
+  "rudes2000_app2_002": {
+   "lawson_form": "Sacketoome posswa",
+   "woccon_reconstituted": "sakí temą́ píswa?",
+   "catawba_form": "sakí"
+  },
+  "rudes2000_app2_003": {
+   "lawson_form": "Intome-posswa",
+   "woccon_reconstituted": "temą́ píswa?",
+   "catawba_form": "pis"
+  },
+  "rudes2000_app2_004": {
+   "lawson_form": "Tooseawau",
+   "woccon_reconstituted": "itús yehíya·",
+   "catawba_form": "itús"
+  },
+  "rudes2000_app2_005": {
+   "lawson_form": "Eppesyau",
+   "woccon_reconstituted": "písya·?",
+   "catawba_form": "pis"
+  },
+  "rudes2000_app2_006": {
+   "lawson_form": "Nommis-sau",
+   "woccon_reconstituted": "ná·misa·"
+  },
+  "rudes2000_app2_007": {
+   "lawson_form": "Soone nomme",
+   "woccon_reconstituted": "są ná·mi"
+  },
+  "rudes2000_app3_001": {
+   "gloss": "afraid",
+   "lawson_form": "Reheshiwau",
+   "catawba_form": "nąsyá·re·"
+  },
+  "rudes2000_app3_002": {
+   "gloss": "bowl, spoon",
+   "lawson_form": "Cotsoo",
+   "catawba_form": "yúkse"
+  },
+  "rudes2000_app3_003": {
+   "gloss": "box",
+   "lawson_form": "Yopoonitsa",
+   "catawba_form": "?yap"
+  },
+  "rudes2000_app3_004": {
+   "gloss": "fat",
+   "lawson_form": "Yendare",
+   "catawba_form": "į́dri·"
+  },
+  "rudes2000_app3_005": {
+   "gloss": "fish",
+   "lawson_form": "Yacunne",
+   "catawba_form": "yi·"
+  },
+  "rudes2000_app3_006": {
+   "gloss": "little while ago",
+   "lawson_form": "Yauka",
+   "catawba_form": "húkat"
+  },
+  "rudes2000_app4_001": {
+   "woccon_reconstituted": "hų́ka·",
+   "proto_siouan": "wihų́·te"
+  },
+  "rudes2000_app4_002": {
+   "gloss": "canoe",
+   "lawson_form": "Watt",
+   "woccon_reconstituted": "wat",
+   "proto_siouan": "wáti"
+  },
+  "rudes2000_app4_003": {
+   "lawson_form": "Hanatockore",
+   "woccon_reconstituted": "hanatúkare·",
+   "proto_siouan": "wihtóxka"
+  },
+  "rudes2000_app4_004": {
+   "lawson_form": "Poppe",
+   "woccon_reconstituted": "pápi",
+   "proto_siouan": "pha"
+  },
+  "rudes2000_app4_005": {
+   "lawson_form": "Wee",
+   "woccon_reconstituted": "wi"
+  },
+  "rudes2000_app4_006": {
+   "lawson_form": "Yicau",
+   "woccon_reconstituted": "yíku·",
+   "proto_siouan": "ihkų́"
+  },
+  "rudes2000_app4_007": {
+   "lawson_form": "Wattau",
+   "woccon_reconstituted": "witá·",
+   "proto_siouan": "wihtą́"
+  },
+  "rudes2000_app4_008": {
+   "lawson_form": "Hooha",
+   "woccon_reconstituted": "húha·",
+   "proto_siouan": "hu"
+  },
+  "rudes2000_app4_009": {
+   "lawson_form": "Auher",
+   "woccon_reconstituted": "a·hé",
+   "proto_siouan": "wihé(-ka)"
+  },
+  "rudes2000_app4_010": {
+   "lawson_form": "Yauta",
+   "woccon_reconstituted": "yá·ta",
+   "proto_siouan": "rúti"
+  }
+ },
+ "review_packet": "data/review/rudes2000_unsure/ (image crops + README; not committed)",
+ "second_reader": {
+  "model": "claude-sonnet-5-5",
+  "date": "2026-12-20",
+  "agreed_forms": "143/153",
+  "disputed": [
+   {
+    "id": "rudes2000_app1_037",
+    "field": "woccon_reconstituted",
+    "question": "acute over nasal vowel / nasal hook presence"
+   },
+   {
+    "id": "rudes2000_app1_037",
+    "field": "catawba_form",
+    "question": "acute over nasal vowel / nasal hook presence"
+   },
+   {
+    "id": "rudes2000_app1_038",
+    "field": "catawba_form",
+    "question": "acute over nasal vowel / nasal hook presence"
+   },
+   {
+    "id": "rudes2000_app1_039",
+    "field": "catawba_form",
+    "question": "acute over nasal vowel / nasal hook presence"
+   },
+   {
+    "id": "rudes2000_app1_020",
+    "field": "woccon_reconstituted",
+    "question": "acute over nasal vowel / nasal hook presence"
+   },
+   {
+    "id": "rudes2000_app1_020",
+    "field": "catawba_form",
+    "question": "acute over nasal vowel / nasal hook presence"
+   },
+   {
+    "id": "rudes2000_app1_058",
+    "field": "woccon_reconstituted",
+    "question": "acute over nasal vowel / nasal hook presence"
+   },
+   {
+    "id": "rudes2000_app1_058",
+    "field": "catawba_form",
+    "question": "acute over nasal vowel / nasal hook presence"
+   },
+   {
+    "id": "rudes2000_app1_048",
+    "field": "woccon_reconstituted",
+    "question": "acute over nasal vowel / nasal hook presence"
+   }
+  ],
+  "third_reader": {
+   "model": "claude-opus-5-5 (clean-context sub-agent, blind)",
+   "agreed_forms": "150/153",
+   "against_us": [
+    {
+     "id": "rudes2000_app1_012",
+     "field": "woccon_reconstituted",
+     "both_readers": "-ra-",
+     "verdict": "keep |-ra·-| (dot visible at max zoom)"
+    },
+    {
+     "id": "rudes2000_app1_037",
+     "field": "woccon_reconstituted",
+     "both_readers": "įtu·",
+     "verdict": "likely įtu (no accent); · is the following colon"
+    },
+    {
+     "id": "rudes2000_app1_037",
+     "field": "catawba_form",
+     "both_readers": "įtu·",
+     "verdict": "likely įtu (no accent)"
+    }
+   ]
+  }
+ }
+}

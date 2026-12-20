@@ -40,9 +40,9 @@
       },
       {
         "process": "denasalization",
-        "description": "Instances of m and n before oral vowels became p and d in Catawba but not in Woccon",
+        "description": "Many instances of m and n before oral vowels became b and d in Catawba but not in Woccon (Rudes 2000:231)",
         "examples": [
-          {"Woccon": "nãpusuʔ", "Catawba": "dãpusuʔ", "gloss": "eight"}
+          {"Woccon": "nápusa·", "Catawba": "dábusa·", "gloss": "eight"}
         ]
       },
       {
@@ -60,11 +60,11 @@
         {"Woccon": "k", "Catawba": "k"},
         {"Woccon": "č", "Catawba": "č"},
         {"Woccon": "s", "Catawba": "s"},
-        {"Woccon": "š", "Catawba": "š"},
+        {"Woccon": "sy", "Catawba": "š", "note": "Tentative. Rudes 2000:231: Lawson gives no evidence of š in Woccon; Catawba š derives in some cases from an underlying |sy| cluster, in others is an archaic retention from Proto-Siouan-Catawban."},
         {"Woccon": "ś", "Catawba": "s"},
         {"Woccon": "h", "Catawba": "s"},
         {"Woccon": "h", "Catawba": "h"},
-        {"Woccon": "m", "Catawba": "m", "note": "In Catawba, m often became p before oral vowels"},
+        {"Woccon": "m", "Catawba": "m", "note": "In Catawba, m often became b before oral vowels (Rudes 2000:231)"},
         {"Woccon": "n", "Catawba": "n", "note": "In Catawba, n often became d before oral vowels"},
         {"Woccon": "n", "Catawba": "r"},
         {"Woccon": "r", "Catawba": "n"},

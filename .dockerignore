@@ -16,3 +16,6 @@ data/hf_cache
 data/ingest_sources
 data/ingest_text_cache
 data/uploads
+# page re-reading working files (journal crops, transcriptions) — local review only
+data/review
+data/page_reread

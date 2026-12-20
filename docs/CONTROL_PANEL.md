@@ -202,7 +202,10 @@ After Central validation, update the Meta app webhook URL to:
 
 (Printed by `relocate-to-central.sh`.) East US 2 remains as rollback until `./scripts/teardown-east-resources.sh --confirm`.
 
-Production URL example: `https://wocconwaker-app-central.<env-id>.centralus.azurecontainerapps.io/panel/login`
+Production URL: [https://woccon.austinserio.com/panel/login](https://woccon.austinserio.com/panel/login)  
+(Azure default hostname still works: `https://wocconwaker-app-central.<env-id>.centralus.azurecontainerapps.io/panel/login`)
+
+Custom domain DNS (Cloudflare, DNS-only / grey-cloud so ACA managed certs renew): CNAME `woccon` → Container App FQDN, TXT `asuid.woccon` → environment `customDomainVerificationId`. Set `PANEL_CUSTOM_DOMAIN=woccon.austinserio.com` in `.env` before `./scripts/sync-azure-container-env.sh` so invite/CORS URLs stay on the custom host.
 
 ## Grammar rule organization
 
@@ -240,6 +243,15 @@ The Google Doc **Documentation of Woccon Words** (`WOCCON_BASE_VOCAB_DRIVE_ID`) 
 - Scripts: `python scripts/import_base_vocab.py`, `python scripts/link_lexicon_to_base.py`
 
 Pronunciations from **English-Woccon** (`WOCCON_PRONUNCIATION_DRIVE_ID`) are merged onto base entries when you sync base vocabulary (exact or fuzzy woccon/english match). The pronunciation doc appears in Library as a pronunciation guide.
+
+**Post-sync curation** (`panel_api/services/base_vocab_curation.py`) re-applies durable headword policy after every base sync so Documentation of Woccon Words cannot resurrect duplicate bases:
+
+| Gloss | Primary | Linked alts / notes |
+|-------|---------|---------------------|
+| wind | `yuh` (Rudes 2000:240) | `Yuncor` (Waccamaw community preference); `Yuh-hor` re-glossed to **wind blowing** |
+| ten | `pea` (Rudes/Carter `[pi ~ wi]`) | `soone noponne` (community teaching form + Lawson/Rudes notes), `Sonne` |
+
+Re-run alone: `python scripts/curate_wind_ten_bases.py`. Tests: `python scripts/test_base_vocab_curation.py`.
 
 **Pre-generated Listen clips (Kokoro):** See **[PRONUNCIATION_AUDIO.md](PRONUNCIATION_AUDIO.md)** for batch generation, speakability rules, CAPS stress, and troubleshooting. Clips live in `data/pronunciation_audio/`; panel shows **Listen** when `pronunciation_audio_url` is set on the base entry.
 

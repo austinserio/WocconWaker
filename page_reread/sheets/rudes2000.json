@@ -1,0 +1,19 @@
+{
+  "id": "rudes2000",
+  "title": "Rudes, Resurrecting Coastal Catawban (2000), appendices",
+  "source_description": "pages of a linguistics journal printed in Americanist phonetic notation",
+  "layout_note": "Numbered comparative entries: gloss, *Woccon reconstruction, W ⟨Lawson spelling⟩, C Catawba form. In this typeface plain italic i prints without a dot, so a mark above an i is an accent. The scan is only ~170 dpi: write [?] rather than guess a faint mark.",
+  "marks": [
+    ["glottal stop (printed like a question mark)", "?"],
+    ["raised dot (length)", "·"],
+    ["hook (ogonek) attached below a vowel (nasal vowel), often with an acute: ą́ į́", "letter + U+0328"],
+    ["acute accent over a vowel", "á"],
+    ["c with a háček", "č"],
+    ["angle brackets around Lawson spellings", "⟨ ⟩"]
+  ],
+  "folds": [["ǝ", "ə"], ["ı", "i"], ["ʔ", "?"], ["ˀ", "?"]],
+  "apostrophe_class": "'’",
+  "legacy_ocr_fixes": [],
+  "calibration": {"min_key_exact": 0.95, "min_double_read_agreement": 0.90, "min_key_entries": 15},
+  "calibration_result": {"date": "2026-12-20", "key_exact": "150/153 (blind Opus vs page reading)", "passed": true}
+}

@@ -64,6 +64,7 @@ def build_language_snapshot(db: Session) -> Tuple[Dict[str, Any], Dict[str, Any]
     community_lexicon = []
     for row in db.query(CanonicalLexicon).all():
         entry = {
+            "id": row.id,
             "woccon": row.woccon,
             "english": row.english,
             "pos": row.pos,

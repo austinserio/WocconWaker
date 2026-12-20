@@ -381,8 +381,23 @@ class PendingCatawbaOut(BaseModel):
     source_page_end: Optional[int] = None
     source_excerpt: Optional[str] = None
     provenance_status: Optional[str] = None
+    catawba_prev: Optional[str] = None
+    verification_status: Optional[str] = None
+    source_image: Optional[dict] = None
     citation: Optional[CitationOut] = None
     created_at: datetime
+
+    @field_validator("source_image", mode="before")
+    @classmethod
+    def _parse_source_image(cls, v):
+        if isinstance(v, str):
+            import json
+
+            try:
+                return json.loads(v)
+            except ValueError:
+                return None
+        return v
 
     class Config:
         from_attributes = True

@@ -19,9 +19,10 @@
 
 name: Deploy to Azure (Foundry)
 
+# Production moved to UIC on Dec 20, 2026 (docs/UIC_MIGRATION.md). Azure is kept only as a
+# rollback until it is shut down, so this no longer runs on push; run it by hand if needed.
 on:
-  push:
-    branches: [main, azure-foundry]
+  workflow_dispatch:
 
 env:
   RESOURCE_GROUP: ${{ vars.AZURE_RESOURCE_GROUP }}
