@@ -347,10 +347,54 @@ def curate_ten(db: Session) -> Dict[str, Any]:
     }
 
 
+# Copying errors in secondary lists, corrected against Lawson's printed page. Each entry:
+# (wrong form, English gloss, correct form, note). Rows with the wrong form and that gloss are
+# corrected after every sync, so re-importing the list that carries the error cannot bring it back.
+FORM_CORRECTIONS = [
+    (
+        "after",
+        "swan",
+        "atter",
+        "Corrected from 'after': Lawson (1709) prints 'A Swan ... Atter' in his Woccon table, "
+        "and English-Woccon has Swan=atter. 'after' in Documentation of Woccon Words and the "
+        "Rudes article extraction is a copying error (t read as f).",
+    ),
+]
+
+
+def curate_form_corrections(db: Session) -> Dict[str, Any]:
+    """Fix known copying errors, then drop variants that only repeat their head's form."""
+    fixed = 0
+    removed = 0
+    for wrong, gloss, right, note in FORM_CORRECTIONS:
+        for row in _rows_for_form(db, wrong):
+            if (row.english or "").strip().lower() != gloss:
+                continue
+            row.woccon = right.capitalize() if (row.woccon or "")[:1].isupper() else right
+            row.woccon_normalized = normalize_woccon(row.woccon)
+            row.base_match_method = CURATION_METHOD
+            if not (row.source_excerpt or "").strip():
+                row.source_excerpt = note
+            fixed += 1
+        db.flush()
+        heads = [r for r in _rows_for_form(db, right) if r.is_base_entry
+                 and (r.english or "").strip().lower() == gloss]
+        for head in heads:
+            for v in db.query(CanonicalLexicon).filter(
+                CanonicalLexicon.base_entry_id == head.id,
+                CanonicalLexicon.is_base_entry.is_(False),
+            ).all():
+                if normalize_woccon(v.woccon) == head.woccon_normalized:
+                    db.delete(v)
+                    removed += 1
+    return {"fixed": fixed, "duplicate_variants_removed": removed}
+
+
 def apply_base_vocab_curation(db: Session) -> Dict[str, Any]:
     """Apply durable headword policy. Safe to run repeatedly after sync."""
     wind = curate_wind(db)
     ten = curate_ten(db)
+    corrections = curate_form_corrections(db)
     db.flush()
-    log.info("Base vocab curation: wind=%s ten=%s", wind, ten)
-    return {"wind": wind, "ten": ten}
+    log.info("Base vocab curation: wind=%s ten=%s corrections=%s", wind, ten, corrections)
+    return {"wind": wind, "ten": ten, "corrections": corrections}
