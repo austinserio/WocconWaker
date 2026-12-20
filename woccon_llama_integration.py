@@ -231,6 +231,14 @@ def filter_vocabulary_list(text: str, documented: set, question: str) -> str:
     return out
 
 
+def strip_internal_markers(text: str) -> str:
+    """Remove retrieval markers the model sometimes repeats ("LEXICON LOOKUP:", "[Community]")."""
+    text = re.sub(r"(?im)^[ \t]*LEXICON LOOKUP(?:\s*\([^)]*\))?\s*:\s*", "", text or "")
+    text = re.sub(r"LEXICON LOOKUP(?:\s*\([^)]*\))?\s*:\s*", "", text)
+    text = re.sub(r"[ \t]*\[Community\]", "", text)
+    return text.strip()
+
+
 def extract_claimed_forms(text: str) -> List[str]:
     """Words a reply presents as Woccon forms, quoted or not."""
     found: List[str] = []
@@ -625,6 +633,7 @@ class WocconAssistant:
             # Only verify for word hallucination if LLM response claims specific Woccon words
             answer = self._verify_word_claims_only(raw, question=text)
             answer = self._enforce_lookup(answer, lookup)
+            answer = strip_internal_markers(answer)
             
             # Check if LLM detected a lesson request anywhere in the response
             import re

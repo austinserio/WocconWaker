@@ -21,6 +21,7 @@ from woccon_llama_integration import (  # noqa: E402
     WocconAssistant,
     extract_claimed_forms,
     extract_meaning_request,
+    strip_internal_markers,
     extract_word_request,
 )
 
@@ -149,6 +150,11 @@ check("D\u00e1pa" not in out and "Tocco" not in out and "left out 2 items" in ou
 r = "Woccon grammar has:\n1. **Suffixes** - added to roots\n2. **Prefixes** - mark person"
 check(WocconAssistant._verify_word_claims_only(A, r, question="tell me about woccon grammar") == r,
       "lists in non-vocabulary answers are left alone")
+
+# -- internal markers never reach users
+r = 'LEXICON LOOKUP: there is NO documented Woccon word for "mother".\n\n1. **Fox**: tauh-he [Community]'
+out = strip_internal_markers(r)
+check("LEXICON" not in out and "[Community]" not in out and "tauh-he" in out, f"markers stripped: {out!r}")
 
 print("all passed" if not failures else f"{failures} failed")
 sys.exit(1 if failures else 0)
