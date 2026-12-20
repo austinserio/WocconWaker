@@ -1,0 +1,61 @@
+# WocconWaker on UIC (WSL, Docker). Replaces the Azure Container App + Azure Postgres.
+# The LLM stays on Azure Foundry (Llama 4 Scout) for now: FOUNDRY_* settings in .env.
+#
+# Lives in /opt/wocconwaker on UIC. See docs/UIC_MIGRATION.md.
+#   docker compose up -d db app            # stage (no public traffic)
+#   docker compose --profile tunnel up -d  # add the Cloudflare tunnel at cutover
+
+name: wocconwaker
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: woccon
+      POSTGRES_USER: woccon
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?set DB_PASSWORD in .env}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./backups:/backups
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U woccon -d woccon"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  app:
+    image: ${WOCCON_IMAGE:?set WOCCON_IMAGE in .env}
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://woccon:${DB_PASSWORD}@db:5432/woccon
+    ports:
+      # Loopback only: the public path is the tunnel. 8030 is free on UIC (8000 is uic-learning).
+      - "127.0.0.1:8030:8000"
+    volumes:
+      - uploads:/app/data/uploads
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request;urllib.request.urlopen('http://127.0.0.1:8000/health',timeout=5)\""]
+      interval: 30s
+      timeout: 10s
+      start_period: 180s
+      retries: 5
+
+  tunnel:
+    profiles: ["tunnel"]
+    image: cloudflare/cloudflared:latest
+    restart: unless-stopped
+    command: tunnel --no-autoupdate --config /etc/cloudflared/config.yml run
+    volumes:
+      - ./cloudflared.yml:/etc/cloudflared/config.yml:ro
+      - ./cloudflared/credentials.json:/etc/cloudflared/credentials.json:ro
+    depends_on:
+      - app
+
+volumes:
+  pgdata:
+  uploads:
