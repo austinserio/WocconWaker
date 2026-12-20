@@ -7,3 +7,7 @@
 kokoro>=0.9.4
 soundfile>=0.12.0
 numpy>=1.24.0
+# torch 2.16 removed torch.jit.script, which curated-transformers (pulled in by misaki's
+# spaCy pipeline) calls at import, breaking CI clip generation (Dec 2026). 2.13.0 is the
+# version the local .venv-tts generator runs.
+torch==2.13.0
