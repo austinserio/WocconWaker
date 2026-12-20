@@ -397,6 +397,23 @@ def list_pending_catawba(
     return [pending_catawba_out(db, r) for r in q.order_by(PendingCatawbaLexicon.created_at.desc()).all()]
 
 
+@router.get("/catawba/{row_id}/source-image")
+def pending_catawba_source_image(row_id: str, db: DbSession, user: RequireWorker, context: int = Query(0, ge=0, le=3)):
+    """PNG of the page-image strip this entry was read from (context widens it; 3 = whole page)."""
+    from fastapi.responses import FileResponse
+
+    from panel_api.services.source_image import SourceImageUnavailable, render_strip
+
+    row = db.get(PendingCatawbaLexicon, row_id)
+    if not row:
+        raise HTTPException(status_code=404, detail="Not found")
+    try:
+        path = render_strip(db, row, context=context)
+    except SourceImageUnavailable as e:
+        raise HTTPException(status_code=404, detail=str(e))
+    return FileResponse(path, media_type="image/png", headers={"Cache-Control": "private, max-age=86400"})
+
+
 @router.get("/catawba/dictionary", response_model=PendingCatawbaListResponse)
 def list_catawba_dictionary(
     db: DbSession,
@@ -505,9 +522,21 @@ def patch_pending_catawba(row_id: str, body: PendingCatawbaPatch, db: DbSession,
     if not row:
         raise HTTPException(status_code=404, detail="Not found")
     data = body.model_dump(exclude_unset=True)
+    old_catawba, old_english = row.catawba, row.english
     for k, v in data.items():
         setattr(row, k, v)
     _maybe_mark_modified(row, data, _CATAWBA_CONTENT_FIELDS)
+    if ("catawba" in data or "english" in data) and (row.catawba, row.english) != (old_catawba, old_english):
+        # Keep staging JSON in step, or the next staging sync undoes the edit (docs/PAGE_REREAD.md).
+        from panel_api.services.staging_sync import write_back_catawba_edit
+
+        if row.catawba != old_catawba and not row.catawba_prev:
+            row.catawba_prev = old_catawba
+        row.verification_status = "reviewed"
+        doc = db.get(SourceDocument, row.source_document_id) if row.source_document_id else None
+        if doc is not None:
+            write_back_catawba_edit(doc, old_catawba, old_english, row.catawba, row.english,
+                                    reviewer=getattr(user, "email", None))
     if any(k in data for k in ("source_page", "source_page_end", "source_excerpt")):
         row.provenance_status = "manual"
     db.commit()

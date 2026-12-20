@@ -156,6 +156,12 @@ macrons, breves, ogoneks/hooks, raised dots for length, glottal stops, barred an
 letters, and superscripts. These sources use Americanist phonetic notation and the diacritics
 carry the phonological information the comparison depends on. Never substitute a plain ASCII
 letter for an accented one, and never normalize or modernize a spelling.
+COPY, DON'T RETYPE: the "catawba" value must be copied character for character from the SOURCE
+TEXT below, so that it appears in it exactly; entries that do not are flagged automatically and
+sent for review. Do not fix, complete or join forms. The "english" value must be the gloss printed
+for that word (in interlinear texts, the English word directly beneath it) — never the gloss of a
+neighbouring word, never taken from a free translation, and never a column of a table other than
+the one the Catawba form is in.
 
 Set "lexicon_entries" to an empty array. It exists only to keep the output shape stable.
 

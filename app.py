@@ -403,9 +403,22 @@ async def process_message(user_id: str, text: str, source: str = 'text'):
         if assistant_ready.is_set():
             from messenger_pronunciation import (
                 format_pronunciation_text,
+                format_variants_followup,
                 parse_pronunciation_query,
+                parse_variant_followup,
+                pronunciation_variant_quick_replies,
                 resolve_pronunciation_response,
             )
+
+            # Follow-up: "variants" / Other spellings quick reply after a pronunciation lookup
+            if parse_variant_followup(text):
+                last = (user_states.get(user_id) or {}).get("last_pronunciation")
+                if last:
+                    if typing_indicator_active:
+                        messenger.send_typing_indicator(user_id, False)
+                        typing_indicator_active = False
+                    messenger.send_message(user_id, format_variants_followup(last))
+                    return
 
             pron_target = parse_pronunciation_query(text)
             if pron_target:
@@ -415,10 +428,18 @@ async def process_message(user_id: str, text: str, source: str = 'text'):
                     if typing_indicator_active:
                         messenger.send_typing_indicator(user_id, False)
                         typing_indicator_active = False
+                    user_states.setdefault(user_id, {})["last_pronunciation"] = pron_result
                     reply_text = format_pronunciation_text(pron_result)
                     # Text first, then audio as a separate message (Facebook mishandles
                     # audio-then-text or bundled sends in the pronunciation flow).
-                    messenger.send_message(user_id, reply_text)
+                    if pron_result.get("variants"):
+                        messenger.send_quick_replies(
+                            user_id,
+                            reply_text,
+                            pronunciation_variant_quick_replies(),
+                        )
+                    else:
+                        messenger.send_message(user_id, reply_text)
                     if pron_result.get("has_audio"):
                         audio_resp = messenger.send_audio_attachment(
                             user_id, pron_result["audio_url"]

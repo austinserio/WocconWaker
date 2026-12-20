@@ -10,6 +10,10 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import dataclass
 from typing import Any, Callable, Dict, List, Optional, Tuple
 
+from page_reread.notation import load_sheet as _load_notation_sheet
+
+_COPY_CHECK_SHEET = _load_notation_sheet("default")
+
 log = logging.getLogger("drive_extract")
 
 
@@ -514,6 +518,20 @@ def extract_from_chunk(
             e["source_chunk_index"] = chunk_index
             e["_chunk_page_start"] = chunk_page_start
             e["_chunk_page_end"] = chunk_page_end
+        # Copy-check (Dec 2026): a Catawba form must appear character for character in the text the
+        # model was given. The old pipeline retyped forms (ə→æ, ǫ→q, n→m, column mix-ups); flag
+        # instead of trusting. See docs/PAGE_REREAD.md.
+        not_verbatim = 0
+        for e in normalized.get("catawba_entries", []):
+            e["source_chunk_index"] = chunk_index
+            e["_chunk_page_start"] = chunk_page_start
+            e["_chunk_page_end"] = chunk_page_end
+            e["verbatim_in_source"] = _COPY_CHECK_SHEET.verbatim_in(e.get("catawba") or "", text_slice)
+            not_verbatim += not e["verbatim_in_source"]
+        validation_audit["catawba_not_verbatim"] = not_verbatim
+        if not_verbatim:
+            log.warning("%d Catawba form(s) from %s chunk %s not found verbatim in the source text",
+                        not_verbatim, file_path, chunk_index)
         for key in ("grammar_notes", "pronunciation_notes", "cultural_notes"):
             for n in normalized.get(key, []):
                 if isinstance(n, dict):
@@ -604,6 +622,9 @@ def extract_one_file(
         file_audit["dropped_missing_fields"].extend(chunk_audit.get("dropped_missing_fields") or [])
         file_audit["dropped_non_dict"] = int(file_audit.get("dropped_non_dict") or 0) + int(
             chunk_audit.get("dropped_non_dict") or 0
+        )
+        file_audit["catawba_not_verbatim"] = int(file_audit.get("catawba_not_verbatim") or 0) + int(
+            chunk_audit.get("catawba_not_verbatim") or 0
         )
 
     def merge_extraction(extracted: Dict[str, Any]) -> None:

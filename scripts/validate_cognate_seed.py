@@ -17,6 +17,9 @@ DEFAULT_SCHEMA = ROOT / "woccon_language/cognate_sets/schema.json"
 EVIDENCE_TIERS = {"certain", "partial", "possible", "ps_only", "loan", "unknown", "blend"}
 DIALECTS = {"esaw", "saraw", "unknown", None}
 ID_PATTERN = re.compile(r"^rudes2000_app[1-7]_[0-9]{3}$")
+# Rows added by panel comparative-link review (apply_link_decisions) for community
+# English-Woccon words; they carry no Rudes appendix/item.
+EW_LINK_ID_PATTERN = re.compile(r"^ew_link_[a-z0-9_]+$")
 
 # Rudes claimed totals; App.1 OCR may be short — warn only
 EXPECTED_COUNTS = {
@@ -30,21 +33,22 @@ EXPECTED_COUNTS = {
 def validate_set(row: Dict[str, Any], index: int) -> List[str]:
     errors: List[str] = []
     prefix = f"sets[{index}]"
+    rid = row.get("id")
+    is_ew_link = bool(rid) and bool(EW_LINK_ID_PATTERN.match(str(rid)))
     required = {
         "id",
         "gloss",
         "evidence_tier",
-        "rudes_appendix",
-        "rudes_item",
         "citation_short",
         "source_path",
     }
+    if not is_ew_link:
+        required |= {"rudes_appendix", "rudes_item"}
     for key in required:
         if key not in row or row[key] in (None, ""):
             errors.append(f"{prefix}: missing required field {key!r}")
 
-    rid = row.get("id")
-    if rid and not ID_PATTERN.match(str(rid)):
+    if rid and not is_ew_link and not ID_PATTERN.match(str(rid)):
         errors.append(f"{prefix}: invalid id {rid!r}")
 
     tier = row.get("evidence_tier")
@@ -78,6 +82,7 @@ def validate_set(row: Dict[str, Any], index: int) -> List[str]:
         "rudes_item",
         "carter_set_ids",
         "carter_catawba_forms",
+        "catawba_aliases",
         "notes",
         "citation_short",
         "source_path",
@@ -88,6 +93,13 @@ def validate_set(row: Dict[str, Any], index: int) -> List[str]:
 
     if not isinstance(row.get("carter_set_ids"), list):
         errors.append(f"{prefix}: carter_set_ids must be a list")
+
+    aliases = row.get("catawba_aliases")
+    if aliases is not None:
+        if not isinstance(aliases, list) or not all(
+            isinstance(a, dict) and a.get("form") for a in aliases
+        ):
+            errors.append(f"{prefix}: catawba_aliases must be a list of objects with 'form'")
 
     return errors
 

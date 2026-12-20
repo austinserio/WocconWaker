@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import {
   api,
   CognateSet,
@@ -7,6 +7,7 @@ import {
   CorrespondenceRuleListResponse,
 } from "../api";
 import { EmptyState, PageHeader, Spinner } from "../components/ui";
+import { useDebouncedValue } from "../utils/useDebouncedValue";
 
 type Tab = "cognates" | "rules";
 
@@ -40,6 +41,8 @@ function StatusBadge({ status }: { status: string }) {
 export default function Comparative() {
   const [tab, setTab] = useState<Tab>("cognates");
   const [search, setSearch] = useState("");
+  const debouncedSearch = useDebouncedValue(search);
+  const requestSeq = useRef(0);
   const [loading, setLoading] = useState(true);
   const [cognates, setCognates] = useState<CognateSet[]>([]);
   const [cognateTotal, setCognateTotal] = useState(0);
@@ -51,27 +54,33 @@ export default function Comparative() {
 
   const load = useCallback(() => {
     setLoading(true);
+    const seq = ++requestSeq.current;
+    const done = () => {
+      if (seq === requestSeq.current) setLoading(false);
+    };
     if (tab === "cognates") {
       const params = new URLSearchParams({ page_size: "100" });
-      if (search.trim()) params.set("gloss", search.trim());
+      if (debouncedSearch.trim()) params.set("gloss", debouncedSearch.trim());
       if (tierFilter) params.set("evidence_tier", tierFilter);
       api<CognateSetListResponse>(`/cognate-sets?${params}`)
         .then((resp) => {
+          if (seq !== requestSeq.current) return;
           setCognates(resp.items);
           setCognateTotal(resp.total);
         })
-        .finally(() => setLoading(false));
+        .finally(done);
     } else {
       const params = new URLSearchParams({ page_size: "100" });
       if (kindFilter) params.set("rule_kind", kindFilter);
       api<CorrespondenceRuleListResponse>(`/correspondence-rules?${params}`)
         .then((resp) => {
+          if (seq !== requestSeq.current) return;
           setRules(resp.items);
           setRuleTotal(resp.total);
         })
-        .finally(() => setLoading(false));
+        .finally(done);
     }
-  }, [tab, search, tierFilter, kindFilter]);
+  }, [tab, debouncedSearch, tierFilter, kindFilter]);
 
   useEffect(() => {
     load();

@@ -73,13 +73,8 @@ def cognate_supports_pair(
     rhs_n = _norm_form(rhs)
     if not lhs_n or not rhs_n or not w or not c:
         return False
-    if lhs_n == rhs_n:
-        # Identity correspondence: shared onset or substring
-        if w == c:
-            return True
-        if w.startswith(lhs_n) and c.startswith(rhs_n):
-            return True
-        return lhs_n in w and rhs_n in c
+    # The segment must actually occur on both sides. (An identical W/C pair used to
+    # count as an example of every identity rule, e.g. "kus"~"kus" for m=m and š=š.)
     return lhs_n in w and rhs_n in c
 
 
@@ -217,20 +212,6 @@ def rows_from_ps_cognates(cognates: List[Dict[str, Any]]) -> List[Dict[str, Any]
 
 # Hand-curated high-confidence rules (Rudes); merged last so overrides win via --from-json
 CURATED_RULES: List[Dict[str, Any]] = [
-    {
-        "id": "rudes_wc_r_n_medial",
-        "rule_kind": "sister_wc",
-        "lhs": "r",
-        "rhs": "n",
-        "environment": "word-medial",
-        "direction": "w_to_c",
-        "correspondence_status": "established",
-        "example_cognate_ids": ["rudes2000_app1_041", "rudes2000_app1_028"],
-        "grammar_lineage": "siouan_comparative",
-        "source": "Rudes 2000; ronoak/bead cognate set",
-        "notes": "Esaw/Saraw regressive nasal assimilation in related forms",
-        "provenance_text": "Woccon r corresponds to Catawba n in ronoak (Rummaen) ~ nú?mą? bead",
-    },
     {
         "id": "rudes_wc_nasal_oral",
         "rule_kind": "sister_wc",

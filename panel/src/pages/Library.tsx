@@ -7,6 +7,7 @@ import { LexiconEntryCard } from "../components/LexiconEntryCard";
 import { EmptyState, PageHeader, Spinner } from "../components/ui";
 import { Taxonomy } from "../taxonomy";
 import { useAuth } from "../context/AuthContext";
+import { useDebouncedValue } from "../utils/useDebouncedValue";
 
 function SourceTypeBadge({ sourceType }: { sourceType: string }) {
   const labels: Record<string, string> = {
@@ -89,18 +90,27 @@ function VocabBaseCard({
   const [items, setItems] = useState<LexiconEntry[]>([]);
   const [loading, setLoading] = useState(false);
   const [search, setSearch] = useState("");
+  const debouncedSearch = useDebouncedValue(search);
   const [syncing, setSyncing] = useState(false);
   const { isAdmin } = useAuth();
 
   useEffect(() => {
     if (!expanded) return;
+    let stale = false;
     setLoading(true);
     const params = new URLSearchParams({ page_size: "500", sort: "order" });
-    if (search.trim()) params.set("q", search.trim());
+    if (debouncedSearch.trim()) params.set("q", debouncedSearch.trim());
     api<LexiconListResponse>(`/lexicon/base?${params}`)
-      .then((r) => setItems(r.items))
-      .finally(() => setLoading(false));
-  }, [expanded, search]);
+      .then((r) => {
+        if (!stale) setItems(r.items);
+      })
+      .finally(() => {
+        if (!stale) setLoading(false);
+      });
+    return () => {
+      stale = true;
+    };
+  }, [expanded, debouncedSearch]);
 
   const filtered = useMemo(() => {
     if (!search.trim()) return items;

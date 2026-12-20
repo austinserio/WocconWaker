@@ -207,8 +207,28 @@ export interface PendingCatawba {
   source_page_end?: number | null;
   source_excerpt?: string | null;
   provenance_status?: string | null;
+  /** Form before the verified page re-reading (docs/PAGE_REREAD.md). */
+  catawba_prev?: string | null;
+  /** verified | variant_review | needs_review_close_match | needs_review_not_found | reviewed */
+  verification_status?: string | null;
+  /** Where on the page image the form was read; served by /pending/catawba/{id}/source-image. */
+  source_image?: SourceImageLocation | null;
   citation?: CitationOut | null;
   created_at: string;
+}
+
+export interface SourceImageLocation {
+  page: number;
+  strip?: number | null;
+  line?: number | null;
+  y0: number;
+  y1: number;
+  x0?: number;
+  x1?: number;
+  /** Same letters printed with different marks on this page; reviewer picks one. */
+  variants?: { form: string; image?: SourceImageLocation | null }[];
+  /** For a close match: the word the page actually has. */
+  suggested?: string;
 }
 
 export interface PendingCatawbaSource {
