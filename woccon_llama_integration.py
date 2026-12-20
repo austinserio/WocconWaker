@@ -14,6 +14,207 @@ logging.basicConfig(level=logging.INFO,
 log = logging.getLogger("woccon_assistant")
 
 
+# Words that say *how* something is asked, not *what*: they appear in nearly every chunk or
+# question and must not decide which entries are retrieved ("what is the Woccon word for fox"
+# should rank the fox entry, not every chunk containing "is", "the" and "woccon").
+_QUERY_STOPWORDS = {
+    "a", "an", "the", "is", "are", "was", "were", "be", "of", "for", "to", "in", "on", "and", "or",
+    "what", "whats", "which", "who", "how", "do", "does", "did", "you", "your", "i", "me", "my",
+    "we", "us", "it", "its", "s", "can", "could", "would", "please", "tell", "say", "said", "saying",
+    "word", "words", "woccon", "language", "english", "translate", "translation", "mean", "means",
+    "meaning", "called", "call", "know", "there", "this", "that", "with", "about", "from", "by",
+    "as", "at", "give", "show", "find", "any", "some", "if", "have", "has", "had",
+}
+_GLOSS_MATCH_BONUS = 10.0
+_COMMUNITY_TIEBREAK = 0.5   # community entries win ties; never makes an unrelated chunk relevant
+_STRONG_MATCH_SCORE = 1.0
+_IDF_CACHE: Dict[int, Tuple[int, Dict[str, float]]] = {}
+
+
+def _words(text: str) -> List[str]:
+    return re.findall(r"[a-z]+", text.lower())
+
+
+def _idf(chunks: List[str]) -> Dict[str, float]:
+    import math
+    key = id(chunks)
+    cached = _IDF_CACHE.get(key)
+    if cached and cached[0] == len(chunks):
+        return cached[1]
+    df: Dict[str, int] = {}
+    for chunk in chunks:
+        for w in set(_words(chunk)):
+            df[w] = df.get(w, 0) + 1
+    n = max(len(chunks), 1)
+    idf = {w: math.log(1 + n / c) for w, c in df.items()}
+    _IDF_CACHE[key] = (len(chunks), idf)
+    return idf
+
+
+def _stem(word: str) -> str:
+    if len(word) > 4 and word.endswith(("xes", "ches", "shes", "sses")):
+        return word[:-2]
+    if len(word) > 3 and word.endswith("s") and not word.endswith("ss"):
+        return word[:-1]
+    return word
+
+
+def _gloss(chunk: str) -> Optional[str]:
+    m = re.search(r"English:\s*([^|]+)", chunk)
+    return m.group(1).strip().lower() if m else None
+
+
+def rank_chunks(query: str, chunks: List[str]) -> List[Tuple[float, str]]:
+    """Score chunks against a question, best first.
+
+    Only content words count (see _QUERY_STOPWORDS), matched as whole words and weighted by
+    rarity, so a rare word like "fox" outweighs common ones. A lexicon entry whose English gloss
+    is exactly the asked-for word(s) gets a large bonus. If the question has no content words
+    ("tell me about Woccon"), all its words are used instead.
+    """
+    tokens = set(_words(query))
+    content = {t for t in tokens if t not in _QUERY_STOPWORDS} or tokens
+    if not content:
+        return [(0.0, c) for c in chunks]
+    idf = _idf(chunks)
+    default_idf = max(idf.values(), default=1.0)
+    scored: List[Tuple[float, str]] = []
+    for chunk in chunks:
+        words = set(_words(chunk))
+        score = 0.0
+        for t in content:
+            weight = idf.get(t, default_idf)
+            if t in words:
+                score += weight
+            elif _stem(t) in {_stem(w) for w in words}:
+                score += 0.5 * weight      # plural form (fox ~ foxes, tree ~ trees)
+        if score > 0:
+            gloss = _gloss(chunk)
+            if gloss is not None:
+                gloss_words = {_stem(w) for w in _words(gloss)} - _QUERY_STOPWORDS
+                asked = {_stem(t) for t in content}
+                overlap = len(gloss_words & asked)
+                if overlap:
+                    # Full bonus when the gloss is exactly what was asked; partial overlap less.
+                    score += _GLOSS_MATCH_BONUS * overlap / max(len(gloss_words), len(asked))
+            if "[Community]" in chunk:
+                score += _COMMUNITY_TIEBREAK
+        scored.append((score, chunk))
+    scored.sort(key=lambda x: x[0], reverse=True)
+    return scored
+
+
+# --- Word lookups answered from the lexicon -------------------------------------------------
+
+_WORD_REQUEST_PATTERNS = [
+    re.compile(r"\b(?:word|term|name)\s+for\s+(.+)$"),
+    re.compile(r"\bhow\s+(?:do|would|can|could|did|does)\s+(?:you|i|we|they|one|someone)\s+say\s+(.+)$"),
+    re.compile(r"\b(?:translate|say)\s+(.+?)\s+(?:in|into|to)\s+woccon$"),
+    re.compile(r"^(?:what(?:'s|s| is| was)\s+)(.+?)\s+in\s+woccon$"),
+]
+# Targets that are about the language rather than a word ("what are the suffixes in Woccon").
+_NOT_A_WORD_TARGET = re.compile(
+    r"\b(grammar|suffix|suffixes|prefix|prefixes|sound|sounds|phonem\w*|morphem\w*|structure|"
+    r"verbs?|nouns?|plurals?|tenses?|sentences?|order|spelling|pronunciation|history|language)\b"
+)
+
+
+def extract_word_request(text: str) -> Optional[str]:
+    """Return the English word or phrase asked about, or None if this isn't a word question."""
+    t = text.lower().strip().strip("?!. ")
+    t = t.replace("’", "'").replace("“", '"').replace("”", '"')
+    for pat in _WORD_REQUEST_PATTERNS:
+        m = pat.search(t)
+        if not m:
+            continue
+        target = m.group(1)
+        target = re.sub(r"\s+in\s+(?:the\s+)?woccon(?:\s+language)?$", "", target)
+        target = re.sub(r"^(?:an?|the)\s+", "", target).strip(" '\"?!.")
+        if not target or len(target.split()) > 4 or _NOT_A_WORD_TARGET.search(target):
+            return None
+        return target
+    return None
+
+
+def _letters(s: str) -> str:
+    return re.sub(r"[^a-z]", "", (s or "").lower())
+
+
+def _is_community(entry: Dict[str, Any]) -> bool:
+    src = (entry.get("source") or "").lower()
+    return bool(entry.get("source_url")) or src in ("community_drive", "vocab_base")
+
+
+def find_lexicon_matches(asked: set, lexicon: List[Dict[str, Any]]) -> Tuple[List[Dict], List[Dict]]:
+    """Entries whose English gloss is exactly the asked word(s), and entries that contain them.
+
+    Community word lists come first (they outrank Lawson); spelling variants of the same form
+    are collapsed.
+    """
+    exact, partial = [], []
+    for e in lexicon:
+        gloss = {_stem(w) for w in _words(e.get("english") or "")} - _QUERY_STOPWORDS
+        if not gloss or not e.get("woccon"):
+            continue
+        if gloss == asked:
+            exact.append(e)
+        elif asked <= gloss:
+            partial.append(e)
+
+    def dedupe(entries):
+        entries = sorted(entries, key=lambda e: (not _is_community(e), len(e.get("english") or "")))
+        seen, out = set(), []
+        for e in entries:
+            k = _letters(e["woccon"])
+            if k and k not in seen:
+                seen.add(k)
+                out.append(e)
+        return out
+
+    return dedupe(exact), dedupe(partial)
+
+
+_FORM = r"[\"'“‘*]*([A-Za-z][A-Za-z\-·'’]*(?:[ ][A-Za-z][A-Za-z\-·'’]*){0,2}?)[\"'”’*]*"
+_FORM_END = r"(?=\s*(?:[.,;:!?)(—]|$|\s(?:in|which|and|from|or|meaning|pronounced|according|but|for)\b))"
+_CLAIM_PATTERNS = [
+    # "the (Woccon) word for 'fox' is Yuh-weet"
+    re.compile(r"\b(?:word|term)\s+for\s+[\"'“‘]?[^\"'”’.,;]{1,40}?[\"'”’]?\s+(?:is|was|would\s+be)\s+" + _FORM + _FORM_END, re.I),
+    # "'fox' in Woccon is tauh-he"
+    re.compile(r"\bin\s+woccon,?\s+(?:is|was)\s+" + _FORM + _FORM_END, re.I),
+    # 'the Woccon word "tauh-he"' / 'Woccon is "tauh-he"'
+    re.compile(r"\bwoccon\s+(?:(?:word|term)\s+|is\s+)[\"'“‘*]+([A-Za-z][A-Za-z\-·'’ ]{1,40}?)[\"'”’*]+", re.I),
+    # "is called tauh-he in Woccon"
+    re.compile(r"\b(?:called|is)\s+" + _FORM + r"\s+in\s+woccon\b", re.I),
+]
+_NOT_A_FORM = {"not", "unknown", "unclear", "uncertain", "undocumented", "missing", "none", "a", "an",
+               "the", "no", "documented", "recorded", "attested", "unavailable", "lost"}
+
+
+def extract_claimed_forms(text: str) -> List[str]:
+    """Words a reply presents as Woccon forms, quoted or not."""
+    found: List[str] = []
+    for pat in _CLAIM_PATTERNS:
+        for m in pat.finditer(text or ""):
+            cand = (m.group(1) or "").strip(" '\"*“”‘’")
+            if not cand or cand.split()[0].lower() in _NOT_A_FORM:
+                continue
+            found.append(cand)
+    return found
+
+
+def format_word_answer(target: str, entries: List[Dict[str, Any]]) -> str:
+    first = entries[0]
+    source = "the community word list" if _is_community(first) else "Lawson's 1709 word list"
+    answer = f"The documented Woccon word for “{target}” is {first['woccon']}"
+    if first.get("pronunciation"):
+        answer += f", pronounced {first['pronunciation']}"
+    answer += f" (from {source})."
+    others = [e["woccon"] for e in entries[1:4]]
+    if others:
+        answer += " Also recorded as: " + ", ".join(others) + "."
+    return answer
+
+
 class WocconAssistant:
     """RAG-powered Woccon assistant. Lessons start only when users explicitly request them."""
 
@@ -324,7 +525,15 @@ class WocconAssistant:
             session["lesson"] = GrammarLessonManager(items, parent=self)
             return "📚 Starting a grammar lesson!\n\n" + session["lesson"].prompt()
 
-        # 3️⃣ Process all other queries with LLM-driven intent detection
+        # 3️⃣ Word lookups ("word for X", "how do you say X") are answered from the lexicon,
+        #     never by the model, so a missing word gets "not documented" instead of an invention.
+        word_answer = self._answer_word_request(text)
+        if word_answer is not None:
+            session["history"].append({"role": "user", "content": text})
+            session["history"].append({"role": "assistant", "content": word_answer})
+            return word_answer
+
+        # 4️⃣ Process all other queries with LLM-driven intent detection
         retrieved, has_strong_match = self._retrieve(text)
         log.info(f"[RAG] Query: '{text}' → Retrieved {len(retrieved)} documents, strong_match: {has_strong_match}")
         
@@ -557,20 +766,13 @@ class WocconAssistant:
         Chunks tagged [Community] get a score boost so they rank higher when overlap is similar.
         """
         tokens = set(re.findall(r"[a-z]+", query.lower()))
-        community_boost = 5  # Prefer community-sourced when token scores are close
-        scored = [
-            (sum(t in chunk.lower() for t in tokens) + (community_boost if "[Community]" in chunk else 0), chunk)
-            for chunk in self.chunks
-        ]
-        scored.sort(key=lambda x: x[0], reverse=True)
-        
+        scored = rank_chunks(query, self.chunks)
+
         # Get documents with any score > 0
         relevant_docs = [chunk for score, chunk in scored[:k] if score > 0]
-        
-        # Check if we have a strong match (score >= 2 or exact word match)
-        has_strong_match = False
-        if scored and scored[0][0] >= 2:
-            has_strong_match = True
+
+        # Strong match: an entry whose English gloss is what was asked, or a whole-word hit
+        has_strong_match = bool(scored) and scored[0][0] >= _STRONG_MATCH_SCORE
         
         # If no strong match from scoring, check for exact English word matches
         if not has_strong_match:
@@ -758,6 +960,33 @@ class WocconAssistant:
             + [{"role": "user", "content": query}]
         )
 
+    def _answer_word_request(self, text: str) -> Optional[str]:
+        """Answer "what is the Woccon word for X" straight from the lexicon.
+
+        Returns None when the message is not a word request, so the normal path handles it.
+        """
+        target = extract_word_request(text)
+        if not target:
+            return None
+        asked = {_stem(w) for w in _words(target)} - _QUERY_STOPWORDS
+        if not asked:
+            return None
+        exact, partial = find_lexicon_matches(asked, self.dictionary.get("lexicon", []))
+        if exact:
+            return format_word_answer(target, exact)
+        if partial:
+            listing = "; ".join(f"{e['english']} = {e['woccon']}" for e in partial[:5])
+            return (
+                f"I don't have a documented Woccon word for “{target}” on its own. "
+                f"These documented entries include it: {listing}."
+            )
+        return (
+            f"I don't have a documented Woccon word for “{target}”. The vocabulary I use comes "
+            f"from Lawson's 1709 list and the community word lists, and that word isn't in them. "
+            f"I won't guess, because an invented word could be taken for a real one. "
+            f"You can ask me about another word, or start a vocabulary lesson."
+        )
+
     def _verify_word_claims_only(self, text: str) -> str:
         """
         Verify only that the response doesn't hallucinate specific Woccon words.
@@ -767,65 +996,24 @@ class WocconAssistant:
         # First check for classification hallucinations
         text = self._verify_classification(text)
         
-        # Then check for word hallucinations
-        # Skip verification for safe response types
-        if any(marker in text.lower() for marker in [
-            "i don't know", 
-            "not in the dictionary",
-            "not enough information",
-            "can't find",
-            "no information",
-            "not documented",
-            "unfortunately",
-            "isn't in",
-            "word list",
-            "lawson's"
-        ]):
-            return text
-            
-        # Look for statements that claim specific words are Woccon
-        woccon_claims = re.finditer(
-            r"(?:woccon (?:word|term) (?:for .+ )?is ['\"]([a-z\-]+)['\"]|woccon is ['\"]([a-z\-]+)['\"]|in woccon,? ['\"]([a-z\-]+)['\"]|the woccon (?:word )?['\"]([a-z\-]+)['\"])", 
-            text, re.I
-        )
-        
-        for match in woccon_claims:
-            # Get the first non-None group
-            candidate = next((g for g in match.groups() if g is not None), "").lower()
-            
-            # Skip very short words that might be particles or common words
-            if len(candidate) <= 2:
+        # Then check for word hallucinations. There is no "safe phrase" bypass: a reply that
+        # says "Lawson's word list" or "unfortunately" can still put an invented form next to it.
+        documented = {_letters(w) for w in self.documented_words if _letters(w)}
+        for candidate in extract_claimed_forms(text):
+            key = _letters(candidate)
+            if len(key) <= 2 or key in documented:
                 continue
-                
-            # Skip common English words that aren't language-specific
-            common_english = {
-                "the", "and", "for", "is", "of", "to", "in", "a", "an", "this", "that",
-                "have", "has", "had", "with", "from", "they", "them", "their", "there",
-                "where", "when", "what", "how", "why", "who", "can", "could", "would",
-                "should", "will", "are", "was", "were", "been", "being", "do", "does", "did"
-            }
-            if candidate in common_english:
+            # Allow slight spelling variations of a documented form (hyphens, a letter or two).
+            if any(abs(len(key) - len(d)) <= 2 and (key in d or d in key) for d in documented):
                 continue
-                
-            # Check if word is in documented vocabulary
-            if candidate not in self.documented_words:
-                # Check for very close matches (within 1-2 characters)
-                close_match = False
-                for documented_word in self.documented_words:
-                    # Allow for slight spelling variations
-                    if (abs(len(candidate) - len(documented_word)) <= 2 and 
-                        (candidate in documented_word or documented_word in candidate)):
-                        close_match = True
-                        break
-                        
-                if not close_match:
-                    return (
-                        f"I don't have information about the word '{candidate}' in the documented Woccon vocabulary. "
-                        f"The documented Woccon language contains 143 attested words from John Lawson's 1709 word list. "
-                        f"I can help you explore what words are actually documented, or provide information about "
-                        f"Woccon grammar patterns and cultural context instead."
-                    )
-        
+            log.warning("[GUARD] Replaced reply claiming undocumented form %r", candidate)
+            return (
+                f"I don't have \u201c{candidate}\u201d in the documented Woccon vocabulary, so I can't "
+                f"give it as a Woccon word. The vocabulary I use comes from Lawson's 1709 list and the "
+                f"community word lists. Ask me for a specific word and I'll tell you whether it's "
+                f"documented."
+            )
+
         return text
 
     def _verify_classification(self, text: str) -> str:
