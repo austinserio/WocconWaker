@@ -217,6 +217,8 @@ def test_resolve_soft_from_manifest_when_lexicon_guide_missing():
     assert result["pronunciation"] == "RUE-so-may"
     assert result["has_audio"] is True
     assert "9fcdea808042beadbd850c1ffbafb30451bb6882" in (result["audio_url"] or "")
+    # Same form / other gloss is not a spelling variant.
+    assert result.get("variants") == []
 
     # Unified dictionary row should also resolve after data + fallback fixes.
     import json
@@ -235,6 +237,65 @@ def test_resolve_soft_from_manifest_when_lexicon_guide_missing():
     assert "community pronunciation guide recorded" not in text.lower()
 
 
+def test_spelling_variants_and_followup():
+    from messenger_pronunciation import (
+        format_variants_followup,
+        parse_variant_followup,
+        pronunciation_variant_quick_replies,
+    )
+
+    assert parse_variant_followup("variants")
+    assert parse_variant_followup("Other spellings")
+    assert parse_variant_followup("PRON_VARIANTS")
+    assert not parse_variant_followup("how do I pronounce water")
+
+    lexicon = [
+        {
+            "id": "base-water",
+            "woccon": "ejau",
+            "english": "water",
+            "pronunciation": "ay-jah-oo",
+            "is_base_entry": True,
+        },
+        {
+            "id": "var-eau",
+            "woccon": "eau",
+            "english": "water",
+            "pronunciation": None,
+            "is_base_entry": False,
+            "base_entry_id": "base-water",
+            "source_excerpt": "Lawson form (Documentation of Woccon Words).",
+        },
+        {
+            "id": "var-ewau",
+            "woccon": "ewau",
+            "english": "water",
+            "pronunciation": None,
+            "is_base_entry": False,
+            "base_entry_id": "base-water",
+        },
+    ]
+    result = resolve_pronunciation_response(lexicon, "water")
+    assert result is not None
+    assert result["woccon"] == "ejau"
+    forms = {v["woccon"] for v in result["variants"]}
+    assert forms == {"eau", "ewau"}
+
+    text = format_pronunciation_text(result)
+    assert "Other spelling variants include" in text
+    assert "eau" in text and "ewau" in text
+    assert 'reply "variants"' in text
+
+    follow = format_variants_followup(result)
+    assert "eau" in follow and "ewau" in follow
+    assert "Lawson form" in follow
+    assert "ejau" in follow
+
+    qrs = pronunciation_variant_quick_replies()
+    assert qrs[0]["payload"] == "PRON_VARIANTS"
+    assert len(qrs[0]["title"]) <= 20
+
+
 def main() -> int:
     test_parse_pronunciation_query()
     test_find_lexicon_entry()
@@ -246,6 +307,7 @@ def main() -> int:
     test_resolve_water_prefers_ejau_over_eau()
     test_resolve_ejau_water_audio()
     test_resolve_soft_from_manifest_when_lexicon_guide_missing()
+    test_spelling_variants_and_followup()
     print("ok")
     return 0
 
