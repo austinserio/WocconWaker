@@ -81,6 +81,16 @@ Steps marked **(approval)** change something outside UIC and wait for Austin's O
    Container App, environment, registry and Postgres server (take a final dump first).
    Leave `woccon-foundry-rg` (the LLM) alone.
 
+**Messenger callback URL (found after cutover):** the Meta app's webhook was registered with the
+Azure app's own address (`wocconwaker-app-central.thankfulwave-1eff59a7.centralus.azurecontainerapps.io`),
+not `woccon.austinserio.com`, so after the DNS switch Messenger still went to Azure. Fix in the
+Meta App Dashboard: Messenger → Webhooks → Callback URL `https://woccon.austinserio.com/webhook`,
+verify token = `VERIFY_TOKEN`. Azure must stay up until this is done and confirmed in UIC's logs.
+
+**First deploy on UIC (Dec 20, 2026):** commit 86f467b (PR #3), built on UIC as `wocconwaker:86f467b`
+with the pronunciation clips copied from the previous image; database backed up first to
+`backups/uic_before_deploy_86f467b.dump`. The previous image name is kept in `.env` for rollback.
+
 Notes from staging:
 - On startup the app re-applies the Messenger page profile (get-started button, menu) with the
   page token. Azure does the same, so a second copy running is harmless, but it is a write to
