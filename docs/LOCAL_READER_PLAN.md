@@ -53,6 +53,34 @@ key and a short top-up training run, not a new model.
 The local models fail mainly by **dropping marks**, not by misreading layout or letters. That is
 a narrow, learnable gap, which is why fine-tuning is promising.
 
+## API pilot (Dec 20, 2026)
+
+The API runner (`page_reread/api_reader.py`, `scripts/page_reread_api.py`) ran on UIC with a
+dedicated key (`/opt/wocconwaker/secrets/anthropic-reader.env`). Every strip was read twice by
+independent calls. Total spent: **$4.16** of a $5 cap.
+
+| Run | Cost / double-read page | Readers agree (marked words) | Lines identical | Answer key (Speck) |
+| --- | --- | --- | --- | --- |
+| Speck 10 pp, Opus 5.5 medium effort | $0.108 | 643/697 (92%) | 382/471 (81%) | 9/11 and 8/11 |
+| Speck 10 pp, high effort | $0.162 | 624/699 (89%) | 403/487 (83%) | 9/11 and 9/11 |
+| Gatschet 1900 10 pp (pp. 4-13), medium | $0.118 | 578/665 (87%) | 396/530 (75%) | no key yet |
+| Speck pp. 66, 69 at 2x zoom, half-width strips | $0.28 for 24 reads | | | 1 of the 2 misses fixed |
+
+For comparison, this session's clean-context Opus readers scored 20/20 on the Speck key.
+
+What it shows:
+- **Cost is not the constraint:** about $0.11 per double-read page, so $100 covers ~900 pages.
+- **The misses are systematic.** Both readers wrote a plain tick for Speck's stress tick stacked
+  over a length dot (`'·`) in `kərį'·hawe` and `sənų'tcwi'·həre`; high effort did not help, 2x
+  zoom fixed one. The scan's native resolution is the limit (the mark is a few pixels).
+- **Double-read agreement cannot catch an error both readers share**, so agreement alone must not
+  admit training data. Admission needs the answer-key gate per source, plus a targeted check of
+  the marks a source is known to blur.
+
+Next: a verification pass that crops every word carrying a raised mark at high zoom and asks only
+"plain tick, or tick over a dot?" (small images, cheap), then re-grade; a 15+ entry answer key for
+Gatschet; no training export until a source passes the gate.
+
 ## Phases
 
 ### Phase 0: save training pairs as we read (do first)
