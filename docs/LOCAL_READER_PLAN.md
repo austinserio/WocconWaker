@@ -77,7 +77,13 @@ What it shows:
   admit training data. Admission needs the answer-key gate per source, plus a targeted check of
   the marks a source is known to blur.
 
-Next: a verification pass that crops every word carrying a raised mark at high zoom and asks only
+Follow-up test ($0.07): a zoomed single-word crop of the 11 key words, located with the PDF text
+layer. 5/11 right. The text layer's word boxes often point at the wrong word, and the one crop that
+was certainly the right word (`sənų'tcwi'·həre`, p. 69) still came back with a plain tick. Word
+crops do not fix the stacked mark, and judging that mark at the scan's resolution needs a person
+(crop in `data/review/speck_stacked_mark_2026-12-20/`). Pilot total: $4.23.
+
+Superseded idea: a verification pass that crops every word carrying a raised mark at high zoom and asks only
 "plain tick, or tick over a dot?" (small images, cheap), then re-grade; a 15+ entry answer key for
 Gatschet; no training export until a source passes the gate.
 
