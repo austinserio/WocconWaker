@@ -83,6 +83,27 @@ was certainly the right word (`sənų'tcwi'·həre`, p. 69) still came back with
 crops do not fix the stacked mark, and judging that mark at the scan's resolution needs a person
 (crop in `data/review/speck_stacked_mark_2026-12-20/`). Pilot total: $4.23.
 
+**Local mark detector (prototype, free, Dec 20, 2026):** `page_reread/marks.py`,
+`scripts/mark_detector_proto.py`. Classical image processing at the scan's native 600 dpi (the
+pilot strips were cut at 300 dpi, throwing away half the detail): split strips into lines, find
+the small raised shapes above the letters, group a tick with its dot, measure them.
+
+- Across 92 Speck pages it pairs 2,195 marks with the verified readings; plain ticks, double ticks
+  and length dots separate cleanly by shape.
+- The stacked tick-over-dot (`'·`) is a tall raised mark whose dot sits ~0.4 x-height into the
+  letters, where length dots sit (i-dots sit ~0.2 *above* the letters). 97% of length dots follow
+  an i, so the stacked mark is mostly on long i, but it also follows a (`wasa'·pʿ`, `ya'·s`).
+- **This session's verified readings miss it too:** of 225 stacked-shape marks in cleanly paired
+  lines, the readings wrote 193 as plain ticks. The 20-entry answer key held few of them.
+- A shape rule (`is_stacked`) flags 24 stacked marks on the API pilot pages; the API readers wrote
+  20 as plain ticks. On a review sheet 19/20 are clearly "!"
+  (`data/review/speck_stacked_mark_2026-12-20/flagged_stacked_marks_api_pilot.png`).
+- Open question for someone who knows Speck's notation: after i, the i itself looks dotless, so
+  the dot could be the length dot (its height says so) or the i's own dot set under the tick.
+
+Next: run the detector over all Speck readings as a correction pass (reader wrote `'`, shape says
+`'·`), human-check a sample, then re-match the staged Speck entries.
+
 Superseded idea: a verification pass that crops every word carrying a raised mark at high zoom and asks only
 "plain tick, or tick over a dot?" (small images, cheap), then re-grade; a 15+ entry answer key for
 Gatschet; no training export until a source passes the gate.
