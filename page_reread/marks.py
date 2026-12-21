@@ -26,7 +26,7 @@ import numpy as np
 # Mark tokens as readers write them (Speck sheet); order matters for the regex.
 MARK_RE = re.compile(r"·'|'·|''|'|ʾ|ʿ|·")
 MARK_CLASS = {"·'": "stack", "'·": "stack", "''": "dtick", "'": "tick", "ʾ": "rcomma", "ʿ": "lcomma", "·": "dot"}
-FEATURES = ("rel_top", "rel_bottom", "rel_h", "rel_w", "fill", "pieces", "rel_area", "lower_piece")
+FEATURES = ("rel_top", "rel_bottom", "rel_h", "rel_w", "fill", "pieces", "rel_area", "lower_piece", "mass_y", "mass_x", "top_half", "lean", "bulge")
 
 
 def text_marks(line: str) -> List[str]:
@@ -151,14 +151,42 @@ def line_marks(ink_line: np.ndarray) -> Tuple[List[Group], Optional[float]]:
         x0, x1 = min(c[0] for c in g), max(c[1] for c in g)
         top, bottom = min(c[2] for c in g), max(c[3] for c in g)
         area = sum(c[4] for c in g)
+        piece_leans = []
+        if len(g) > 1:
+            from scipy import ndimage
+            gx0, gx1 = min(c[0] for c in g), max(c[1] for c in g)
+            gy0, gy1 = min(c[2] for c in g), max(c[3] for c in g)
+            sub_lab, _ = ndimage.label(ink_line[gy0:gy1, gx0:gx1], structure=np.ones((3, 3), dtype=int))
+            for k in range(1, sub_lab.max() + 1):
+                qy, qx = np.nonzero(sub_lab == k)  # this piece's own pixels only
+                if len(qx) >= 6:
+                    piece_leans.append(float(np.corrcoef(qx, qy)[0, 1]) if qx.std() > 0 and qy.std() > 0 else 0.0)
         lower = 0.0
         if len(g) > 1:
             g2 = sorted(g, key=lambda c: c[2])
             lower = 1.0 if g2[-1][2] >= g2[0][3] - 0.05 * xh else 0.0
         w, h = x1 - x0, bottom - top
+        patch = ink_line[top:bottom, x0:x1].astype(float)
+        mass = patch.sum() or 1.0
+        ys, xs = np.mgrid[0:max(1, h), 0:max(1, w)]
+        mass_y = float((patch * ys).sum() / mass / max(1, h - 1))   # 0 = weight at top, 1 = at bottom
+        mass_x = float((patch * xs).sum() / mass / max(1, w - 1))   # 0 = left, 1 = right
+        top_half = float(patch[: max(1, h // 2)].sum() / mass)
+        # Lean: correlation of x with y over the ink. Negative = top leans right (like / or a 9-comma
+        # whose tail runs down-left); positive = top leans left (a mirrored 6-comma).
+        t3 = max(1, h // 3)
+        def _cx(sl):
+            m = patch[sl].sum()
+            return float((patch[sl] * xs[sl]).sum() / m / max(1, w - 1)) if m else 0.5
+        # Which side the middle of the shape bulges to: ")" (ʾ) > 0, "(" (ʿ) < 0.
+        bulge = _cx(slice(t3, h - t3)) - (_cx(slice(0, t3)) + _cx(slice(h - t3, h))) / 2 if h >= 6 else 0.0
+        yy, xx = ys[patch > 0].astype(float), xs[patch > 0].astype(float)
+        lean = float(np.corrcoef(xx, yy)[0, 1]) if len(xx) > 3 and xx.std() > 0 and yy.std() > 0 else 0.0
         feats = {
             "rel_top": (top - xtop) / xh, "rel_bottom": (bottom - xtop) / xh, "rel_h": h / xh, "rel_w": w / xh,
             "fill": area / max(1, w * h), "pieces": float(len(g)), "rel_area": area / (xh * xh), "lower_piece": lower,
+            "mass_y": mass_y, "mass_x": mass_x, "top_half": top_half, "lean": lean, "bulge": bulge,
+            "max_piece_lean": max(piece_leans) if piece_leans else lean,
         }
         if len(g) == 1 and feats["rel_bottom"] < -0.1 and feats["rel_h"] < 0.38 and 0.6 <= w / max(1, h) <= 1.7:
             continue  # a round dot well above the letters: an i-dot (italic i's join their neighbours)
@@ -173,6 +201,21 @@ def is_stacked(feats: Dict[str, float]) -> bool:
     the dot under a stacked tick ~0.4 into them. Readers' labels are unreliable for this mark
     (they wrote 193 of 225 as plain ticks), so this is a rule, not a learned class."""
     return feats["rel_bottom"] > 0.3 and feats["rel_h"] > 0.75 and feats["rel_top"] < -0.2
+
+
+def classify_shape(f: Dict[str, float]) -> str:
+    """Speck raised marks by shape alone (rules measured on 92 pages, Dec 2026):
+    stacked tick over dot; length dot (round, solid, at letter-top height); tick (thin, leaning);
+    double tick (two leaning pieces side by side); ʾ ")" and ʿ "(" (upright curves, by bulge)."""
+    if is_stacked(f):
+        return "stack"
+    if f["fill"] > 0.68 and f["rel_h"] < 0.42 and f["pieces"] == 1:
+        return "dot"
+    if f["pieces"] == 2 and f.get("max_piece_lean", f["lean"]) < -0.45:
+        return "dtick"  # judged piece by piece: two leaning strokes
+    if f["lean"] < -0.45:
+        return "tick"
+    return "rcomma" if f["bulge"] > 0 else "lcomma"
 
 
 def strip_ink(pix) -> np.ndarray:

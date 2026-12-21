@@ -101,6 +101,25 @@ the small raised shapes above the letters, group a tick with its dot, measure th
 - Open question for someone who knows Speck's notation: after i, the i itself looks dotless, so
   the dot could be the length dot (its height says so) or the i's own dot set under the tick.
 
+**All mark types, checked against shape (Dec 20, 2026, free).** Six readings of the 10 pilot pages
+(session readers + four API readers) compared word by word, and each mark's shape compared with
+what readers wrote:
+
+| Mark | Verdict |
+| --- | --- |
+| plain tick, double tick, length dot | reliable: readers match the shape 92-100% (session and API high effort) |
+| nasal hook | readers agree with each other (2-6% of words differ); not yet checked against shape (it sits below the line) |
+| stress on a long vowel: tick over a dot (`'·`, "!") or dot then tick side by side (`·'`) | **the systematic error**: on the pilot pages the API readers wrote a plain tick for ~88%, session readers for ~27% |
+| raised commas ʾ / ʿ | readers tell the two apart correctly when they write one (231/237 by bulge direction); whether commas get *dropped or written as ticks* is unsettled: readers disagree with each other on 17-57% of ʾ words, and the detector's comma rule is not good enough yet to judge |
+
+Two of my own intermediate claims were wrong and are retracted: that the "!" dot might be the i's
+dot (it sits at length-dot height, and the mark also follows a), and that readers' double ticks
+were tick + comma (a measurement bug: overlapping piece boxes; measured on each piece's own
+pixels, 93% are two leaning ticks).
+
+Grading gap: the Speck sheet's `apostrophe_class` includes ʾ, so `ʾ` against `'` never counts as an
+error. Grade ʾ separately for sources where it is a distinct mark.
+
 Next: run the detector over all Speck readings as a correction pass (reader wrote `'`, shape says
 `'·`), human-check a sample, then re-match the staged Speck entries.
 
