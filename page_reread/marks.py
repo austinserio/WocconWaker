@@ -260,8 +260,11 @@ def classify_shape(f: Dict) -> str:
     dtick = two leaning ticks; tick; dot; rcomma ʾ ")"; lcomma ʿ "("; tick_rcomma = tick then ʾ;
     unknown = anything else (never forced into a class)."""
     kinds = [k for k in str(f.get("piece_kinds", "")).split("+") if k]
-    if is_stacked(f) and (len(kinds) == 1 or "dot" in kinds):
+    if is_stacked(f) and "dot" in kinds:
         return "stack"
+    if is_stacked(f) and len(kinds) == 1:
+        # a merged "!" slants like a tick; an upright tall mark is a footnote figure, "?" or "!"
+        return "stack" if f.get("lean", 0.0) < -0.3 else "unknown"
     if len(kinds) == 1:
         return kinds[0] if kinds[0] != "other" else "unknown"
     if len(kinds) == 2:
@@ -350,6 +353,21 @@ def strip_ink(pix) -> np.ndarray:
     a = np.frombuffer(pix.samples, dtype=np.uint8).reshape(pix.height, pix.width, pix.n)
     gray = a[..., :3].mean(axis=2) if pix.n >= 3 else a[..., 0]
     return gray < 140
+
+
+def align_line_indices(ink: np.ndarray, text: str) -> List[Tuple[Tuple[int, int], int]]:
+    """Like align_lines, but returns the index of each paired line in ``text.splitlines()``."""
+    raw = text.splitlines()
+    idx = [i for i, ln in enumerate(raw) if ln.strip()]
+    pairs = align_lines(ink, text)
+    out, j = [], 0
+    for band, ln in pairs:
+        while j < len(idx) and raw[idx[j]] != ln:
+            j += 1
+        if j < len(idx):
+            out.append((band, idx[j]))
+            j += 1
+    return out
 
 
 def align_lines(ink: np.ndarray, text: str) -> List[Tuple[Tuple[int, int], str]]:
