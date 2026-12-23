@@ -24,9 +24,20 @@ from typing import Dict, List, Optional, Sequence, Tuple
 import numpy as np
 
 # Mark tokens as readers write them (Speck sheet); order matters for the regex.
-MARK_RE = re.compile(r"·'|'·|''|'|ʾ|ʿ|·")
-MARK_CLASS = {"·'": "stack", "'·": "stack", "''": "dtick", "'": "tick", "ʾ": "rcomma", "ʿ": "lcomma", "·": "dot"}
-FEATURES = ("rel_top", "rel_bottom", "rel_h", "rel_w", "fill", "pieces", "rel_area", "lower_piece", "mass_y", "mass_x", "top_half", "lean", "bulge")
+MARK_RE = re.compile(r"·'|'·|''|'ʾ|'ʼ|'|ʾ|ʼ|ʿ|·")
+MARK_CLASS = {"·'": "stack", "'·": "stack", "''": "dtick", "'ʾ": "tick_rcomma", "'ʼ": "tick_rcomma", "'": "tick",
+              "ʾ": "rcomma", "ʼ": "rcomma", "ʿ": "lcomma", "·": "dot"}
+_ENGLISH = set("the a an of to and i is not he she it my we you they his her was be do did have has had in on at "
+               "for with that this what when then there go come came went said say man men woman one two".split())
+
+
+def is_english_line(line: str) -> bool:
+    """A gloss / translation line: plain ASCII, and any apostrophes are English contractions
+    (Speck's Catawba lines almost always carry ticks or non-ASCII letters)."""
+    if any(ord(c) > 127 for c in line):
+        return False
+    rest = re.sub(r"(?i)\b[a-z]+n't\b|\b[a-z]+'(s|ll|re|ve|d|m)\b|\bo'clock\b", "", line)
+    return "'" not in rest and bool(re.search(r"[A-Za-z]{2,}", line))
 
 
 def text_marks(line: str) -> List[str]:
@@ -151,16 +162,8 @@ def line_marks(ink_line: np.ndarray) -> Tuple[List[Group], Optional[float]]:
         x0, x1 = min(c[0] for c in g), max(c[1] for c in g)
         top, bottom = min(c[2] for c in g), max(c[3] for c in g)
         area = sum(c[4] for c in g)
-        piece_leans = []
-        if len(g) > 1:
-            from scipy import ndimage
-            gx0, gx1 = min(c[0] for c in g), max(c[1] for c in g)
-            gy0, gy1 = min(c[2] for c in g), max(c[3] for c in g)
-            sub_lab, _ = ndimage.label(ink_line[gy0:gy1, gx0:gx1], structure=np.ones((3, 3), dtype=int))
-            for k in range(1, sub_lab.max() + 1):
-                qy, qx = np.nonzero(sub_lab == k)  # this piece's own pixels only
-                if len(qx) >= 6:
-                    piece_leans.append(float(np.corrcoef(qx, qy)[0, 1]) if qx.std() > 0 and qy.std() > 0 else 0.0)
+        pieces_desc = piece_shapes(ink_line, g, xtop, xh)
+        piece_leans = [pd["lean"] for pd in pieces_desc]
         lower = 0.0
         if len(g) > 1:
             g2 = sorted(g, key=lambda c: c[2])
@@ -190,8 +193,56 @@ def line_marks(ink_line: np.ndarray) -> Tuple[List[Group], Optional[float]]:
         }
         if len(g) == 1 and feats["rel_bottom"] < -0.1 and feats["rel_h"] < 0.38 and 0.6 <= w / max(1, h) <= 1.7:
             continue  # a round dot well above the letters: an i-dot (italic i's join their neighbours)
+        feats["piece_kinds"] = "+".join(piece_kind(pd) for pd in pieces_desc)
+        feats["pieces_desc"] = pieces_desc
         out.append(Group(x0, x1, top, bottom, area, len(g), lower, feats))
     return out, xh
+
+
+def piece_shapes(ink_line: np.ndarray, comps: List[Tuple], xtop: float, xh: float) -> List[Dict[str, float]]:
+    """Shape of each piece of a mark group, measured on that piece's own pixels, left to right."""
+    from scipy import ndimage
+
+    gx0, gx1 = min(c[0] for c in comps), max(c[1] for c in comps)
+    gy0, gy1 = min(c[2] for c in comps), max(c[3] for c in comps)
+    lab, _ = ndimage.label(ink_line[gy0:gy1, gx0:gx1], structure=np.ones((3, 3), dtype=int))
+    out = []
+    for k, sl in enumerate(ndimage.find_objects(lab), 1):
+        if sl is None:
+            continue
+        q = (lab[sl] == k).astype(float)
+        if q.sum() < 6:
+            continue
+        h, w = q.shape
+        ys, xs = np.mgrid[0:h, 0:w]
+        qy, qx = ys[q > 0].astype(float), xs[q > 0].astype(float)
+        lean = float(np.corrcoef(qx, qy)[0, 1]) if qx.std() > 0 and qy.std() > 0 else 0.0
+        t3 = max(1, h // 3)
+
+        def cx(r):
+            m = q[r].sum()
+            return float((q[r] * xs[r]).sum() / m / max(1, w - 1)) if m else 0.5
+        bulge = cx(slice(t3, h - t3)) - (cx(slice(0, t3)) + cx(slice(h - t3, h))) / 2 if h >= 6 else 0.0
+        top = gy0 + sl[0].start
+        out.append({"x": gx0 + sl[1].start, "lean": lean, "bulge": bulge, "fill": float(q.sum() / (h * w)),
+                    "rel_area": float(q.sum()) / (xh * xh), "thick": float(q.sum()) / max(1, h) / xh,
+                    "aspect": h / max(1, w), "rel_h": h / xh, "rel_top": (top - xtop) / xh,
+                    "rel_bottom": (top + h - xtop) / xh})
+    return sorted(out, key=lambda d: d["x"])
+
+
+def piece_kind(p: Dict[str, float]) -> str:
+    """tick (thin, leaning), dot (small, round, solid), ʾ ")" / ʿ "(" (upright curves), or other."""
+    if p["rel_h"] < 0.45 and 0.55 <= p["aspect"] <= 1.8 and p["fill"] > 0.55:
+        return "dot"
+    if p["lean"] < -0.4 and p["aspect"] > 1.2:
+        return "tick"
+    if abs(p["lean"]) < 0.4 and p["aspect"] > 1.1:
+        if p["bulge"] > 0.08:
+            return "rcomma"
+        if p["bulge"] < -0.08:
+            return "lcomma"
+    return "other"
 
 
 def is_stacked(feats: Dict[str, float]) -> bool:
@@ -203,19 +254,95 @@ def is_stacked(feats: Dict[str, float]) -> bool:
     return feats["rel_bottom"] > 0.3 and feats["rel_h"] > 0.75 and feats["rel_top"] < -0.2
 
 
-def classify_shape(f: Dict[str, float]) -> str:
-    """Speck raised marks by shape alone (rules measured on 92 pages, Dec 2026):
-    stacked tick over dot; length dot (round, solid, at letter-top height); tick (thin, leaning);
-    double tick (two leaning pieces side by side); ʾ ")" and ʿ "(" (upright curves, by bulge)."""
-    if is_stacked(f):
+def classify_shape(f: Dict) -> str:
+    """Speck raised mark by shape alone, from its pieces (Dec 2026 rules, checked by eye):
+    stack = stress on a long vowel (tick over a dot, merged "!" or dot and tick side by side);
+    dtick = two leaning ticks; tick; dot; rcomma ʾ ")"; lcomma ʿ "("; tick_rcomma = tick then ʾ;
+    unknown = anything else (never forced into a class)."""
+    kinds = [k for k in str(f.get("piece_kinds", "")).split("+") if k]
+    if is_stacked(f) and (len(kinds) == 1 or "dot" in kinds):
         return "stack"
-    if f["fill"] > 0.68 and f["rel_h"] < 0.42 and f["pieces"] == 1:
-        return "dot"
-    if f["pieces"] == 2 and f.get("max_piece_lean", f["lean"]) < -0.45:
-        return "dtick"  # judged piece by piece: two leaning strokes
-    if f["lean"] < -0.45:
-        return "tick"
-    return "rcomma" if f["bulge"] > 0 else "lcomma"
+    if len(kinds) == 1:
+        return kinds[0] if kinds[0] != "other" else "unknown"
+    if len(kinds) == 2:
+        a, b = kinds
+        if a == b == "tick":
+            return "dtick"
+        if {a, b} == {"tick", "dot"}:
+            return "stack"
+        if (a, b) == ("tick", "rcomma"):
+            return "tick_rcomma"
+    if "tick" in kinds and "dot" in kinds:
+        return "stack"
+    return "unknown"
+
+
+def count_hooked_vowels(line: str) -> int:
+    """Letters carrying a nasal hook (ogonek, U+0328) on a transcribed line."""
+    import unicodedata
+
+    t = unicodedata.normalize("NFD", line)
+    # readers sometimes write the hook as a combining cedilla (U+0327), which looks the same
+    return t.count("\u0328") + len(re.findall("[aeiouəɔ]\u0327", t, flags=re.I))
+
+
+def line_hooks(ink_line: np.ndarray) -> List[Dict[str, float]]:
+    """Shallow dips below the baseline that hang from a letter: nasal hooks (ogonek).
+
+    For every component that reaches up into the letters, the ink below the baseline is split
+    into separate dips; a dip 0.15-0.55 x-height deep and narrow is a hook, a deeper one is a
+    descender (p, y, g, q, j). Commas and full stops are separate blobs that do not reach up into
+    the letters, so they are skipped.
+    """
+    from scipy import ndimage
+
+    comps = [c for c in _components(ink_line) if c[4] >= 4]
+    if len(comps) < 3:
+        return []
+    areas = np.array([c[4] for c in comps])
+    big = [c for c in comps if c[4] >= np.percentile(areas, 45)]
+    baseline = float(np.median([c[3] for c in big]))
+    hs = np.array([c[3] - c[2] for c in big])
+    body = [c for c in big if abs(c[3] - baseline) <= 0.2 * np.median(hs) and (c[3] - c[2]) <= np.percentile(hs, 60)]
+    if not body:
+        return []
+    xtop = float(np.median([c[2] for c in body]))
+    xh = max(4.0, baseline - xtop)
+    cut = int(round(baseline + 0.08 * xh))
+    out = []
+    lab_all, _ = ndimage.label(ink_line, structure=np.ones((3, 3), dtype=int))
+    for x0, x1, t, b, a in comps:
+        if b <= cut or t > xtop + 0.5 * xh:
+            continue  # nothing below the line, or a blob that doesn't reach up into the letters
+        below = ink_line[cut:b, x0:x1].copy()
+        # keep only this component's pixels
+        ids = lab_all[t:b, x0:x1]
+        cid = np.bincount(ids[ids > 0]).argmax() if (ids > 0).any() else 0
+        below &= (lab_all[cut:b, x0:x1] == cid)
+        sub, n = ndimage.label(below, structure=np.ones((3, 3), dtype=int))
+        for k, sl in enumerate(ndimage.find_objects(sub), 1):
+            if sl is None:
+                continue
+            q = sub[sl] == k
+            if q.sum() < 6:
+                continue
+            depth = (cut + sl[0].stop - baseline) / xh
+            width = (sl[1].stop - sl[1].start) / xh
+            hh, ww = q.shape
+            ys, xs = np.mgrid[0:hh, 0:ww]
+            qy, qx = ys[q].astype(float), xs[q].astype(float)
+            lean = float(np.corrcoef(qx, qy)[0, 1]) if qx.std() > 0 and qy.std() > 0 else 0.0
+            t3 = max(1, hh // 3)
+            top_x = float(qx[qy < t3].mean()) if (qy < t3).any() else ww / 2
+            bot_x = float(qx[qy >= hh - t3].mean()) if (qy >= hh - t3).any() else ww / 2
+            # where the dip hangs from: its left edge relative to the component it belongs to
+            rel_pos = (sl[1].start) / max(1, x1 - x0)
+            shape = {"lean": lean, "fill": float(q.sum() / (hh * ww)), "curl": (bot_x - top_x) / xh,
+                     "rel_pos": rel_pos, "rel_area": float(q.sum()) / (xh * xh)}
+            out.append({"x": x0 + sl[1].start, "depth": depth, "width": width, **shape,
+                        "kind": "hook" if 0.15 <= depth <= 0.55 and width <= 0.6 else
+                                ("descender" if depth > 0.55 else "other")})
+    return sorted(out, key=lambda d: d["x"])
 
 
 def strip_ink(pix) -> np.ndarray:
@@ -226,22 +353,44 @@ def strip_ink(pix) -> np.ndarray:
 
 
 def align_lines(ink: np.ndarray, text: str) -> List[Tuple[Tuple[int, int], str]]:
-    """Pair image line bands with transcribed lines. Exact count, or off by one cut-off edge line."""
+    """Pair image line bands with transcribed lines.
+
+    Tries dropping up to one band and/or one line at either edge (strips cut lines at the top and
+    bottom) and keeps the pairing where the most lines agree: a Catawba line's raised-mark count
+    equals the reading's, and an English line has no raised marks.
+    """
     lines = [ln for ln in text.splitlines() if ln.strip()]
     bands = line_bands(ink)
-    if len(bands) == len(lines):
-        return list(zip(bands, lines))
-    if len(bands) == len(lines) + 1:  # an edge line the reader skipped
-        h = ink.shape[0]
-        drop_first = bands[0][1] - bands[0][0] < bands[-1][1] - bands[-1][0] or bands[0][0] == 0
-        b2 = bands[1:] if drop_first else bands[:-1]
-        return list(zip(b2, lines))
-    if len(lines) == len(bands) + 1:  # a cut line the image band lost
-        if "[cut]" in lines[0]:
-            return list(zip(bands, lines[1:]))
-        if "[cut]" in lines[-1]:
-            return list(zip(bands, lines[:-1]))
-    return []
+    if not lines or not bands:
+        return []
+    marks_per_band = [len(line_marks(ink[a:b])[0]) for a, b in bands]
+
+    def score(bidx, lidx):
+        sc = 0
+        for bi, li in zip(bidx, lidx):
+            ln = lines[li]
+            if is_english_line(ln):
+                sc += 1 if marks_per_band[bi] <= 1 else 0
+            else:
+                want = len(text_marks(ln))
+                sc += 2 if want and marks_per_band[bi] == want else (1 if abs(marks_per_band[bi] - want) <= 1 else 0)
+        return sc
+
+    best, best_sc = None, -1
+    for bs in (0, 1):
+        for be in (0, 1):
+            for ls in (0, 1):
+                for le in (0, 1):
+                    bidx = list(range(bs, len(bands) - be))
+                    lidx = list(range(ls, len(lines) - le))
+                    if not bidx or len(bidx) != len(lidx):
+                        continue
+                    sc = score(bidx, lidx) - 0.5 * (bs + be + ls + le)  # prefer dropping nothing
+                    if sc > best_sc:
+                        best, best_sc = (bidx, lidx), sc
+    if best is None:
+        return []
+    return [(bands[bi], lines[li]) for bi, li in zip(*best)]
 
 
 def pair_strip(ink: np.ndarray, text: str) -> List[Dict]:
@@ -249,6 +398,8 @@ def pair_strip(ink: np.ndarray, text: str) -> List[Dict]:
     pairs = align_lines(ink, text)
     rows = []
     for (y0, y1), ln in pairs:
+        if is_english_line(ln):
+            continue
         groups, xh = line_marks(ink[y0:y1])
         want = text_marks(ln)
         if not want or len(groups) != len(want):

@@ -120,6 +120,28 @@ pixels, 93% are two leaning ticks).
 Grading gap: the Speck sheet's `apostrophe_class` includes ʾ, so `ʾ` against `'` never counts as an
 error. Grade ʾ separately for sources where it is a distinct mark.
 
+**Comma and nasal-hook checks (Dec 22, 2026, free).** `scripts/mark_audit.py` scores readings
+against shape and writes review sheets (`data/review/mark_audit_session/`); marks are now judged
+piece by piece and English gloss lines are skipped.
+
+- **Stress on a long vowel is confirmed by direct measurement**, not inference: on one line, every i
+  keeps its own dot above the letters (-0.6 to -0.15 x-height), and the "!" in `pa'kpi'` has a second
+  dot at +0.1 to +0.35, the height of the length dot in `ki·`. The readers' plain tick drops it.
+- **Raised commas:** when readers write a comma they pick the right one (ʾ 90%, ʿ 97% agree with
+  shape). A few ʾ are written as plain ticks (12 of 117).
+- **The double tick `''` is probably a tick plus a raised comma.** Its left piece is a plain tick;
+  its right piece is curved (bulge +0.20 vs +0.03 for ticks), thicker and squatter, though it leans
+  like a tick. The answer key writes these as `'ʼ` (`kaya'ʼra`, `tuka'ʼehę'ʼ`), i.e. stress plus
+  (most likely) a glottal stop; every reader writes `''`. Which symbol Speck meant is in his key to
+  symbols (the book's front matter, not in our PDF). Settle that before correcting ~790 of these.
+- **Nasal hooks: readers are reliable.** Readers disagree on 2-6% of hooked words, and on review
+  sheets the remaining count mismatches are the detector's own errors (bracket bottoms, g/p
+  descenders). A hook classifier from 2,951 dips labelled by letter order scores 95% on held-out
+  pages, not yet enough to audit hooks automatically.
+- **Encoding error found and fixed:** API readers sometimes write the nasal hook as a combining
+  cedilla (U+0327), which looks identical. The Speck and default sheets now fold vowel + cedilla into
+  the ogonek.
+
 Next: run the detector over all Speck readings as a correction pass (reader wrote `'`, shape says
 `'·`), human-check a sample, then re-match the staged Speck entries.
 

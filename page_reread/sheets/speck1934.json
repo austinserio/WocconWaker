@@ -18,7 +18,7 @@
     ["acute / grave accent over a vowel", "á à"],
     ["superscript letters", "Unicode superscripts where they exist (ⁿ ʷ ʸ ʰ ᵏ), otherwise ^ + letter"]
   ],
-  "folds": [["ǝ", "ə"], ["ɑ", "a"], ["ı", "i"], ["·'", "'·"], ["·ʼ", "ʼ·"]],
+  "folds": [["ǝ", "ə"], ["ɑ", "a"], ["ı", "i"], ["·'", "'·"], ["·ʼ", "ʼ·"], ["ȩ", "ę"], ["a̧", "ą"], ["i̧", "į"], ["o̧", "ǫ"], ["u̧", "ų"]],
   "apostrophe_class": "'ʼʾ’′´`‘",
   "legacy_ocr_fixes": [["æ", "ə"], ["q", "ǫ"]],
   "calibration": {"min_key_exact": 0.95, "min_double_read_agreement": 0.90, "min_key_entries": 15},
