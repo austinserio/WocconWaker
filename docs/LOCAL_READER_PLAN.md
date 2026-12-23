@@ -142,6 +142,22 @@ piece by piece and English gloss lines are skipped.
   cedilla (U+0327), which looks identical. The Speck and default sheets now fold vowel + cedilla into
   the ogonek.
 
+**Speck's key to symbols (Dec 23, 2026)** — front matter pp. xvi-xviii, from the HathiTrust copy
+(mdp.39015030696150; local copy `data/review/speck_front_matter/`), now in the sheet's
+`symbol_key`:
+
+- `'` stress accent; `ʾ` glottal stop ("So frequent is the sound that I may have overlooked it");
+  `ʿ` breath release / aspiration; `·` closed or long vowel; ą ę į ǫ ų nasal vowels.
+- "The symbol ['·] indicates a long, accented vowel": the "!" is one symbol, confirmed.
+- There is **no doubled stress mark**. The examples `-səre'ʾ = -sre'ʾ`, `senu'ʾ = snu'ʾ` show the
+  "double tick" is stress + glottal stop. Every `''` in the Speck readings is wrong: 788 in the
+  session readings, 195 staged entries (146 marked verified). Glottal stops are consonants, so this
+  matters for correspondences more than the length marks.
+- The Speck sheet now describes these marks correctly, folds `ʼ` into `ʾ`, and no longer grades the
+  glottal stop as an apostrophe style. The old sheet is archived
+  (`page_reread/sheets/archive/speck1934_2026-12-20.json`) so the Dec 20 run still reproduces.
+  The Dec 20 calibration (20/20) is superseded.
+
 Next: run the detector over all Speck readings as a correction pass (reader wrote `'`, shape says
 `'·`), human-check a sample, then re-match the staged Speck entries.
 
