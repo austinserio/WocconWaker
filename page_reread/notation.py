@@ -73,7 +73,13 @@ def load_sheet(sheet_id: str = "default") -> Sheet:
     path = SHEETS_DIR / f"{sheet_id}.json"
     if not path.is_file():
         raise FileNotFoundError(f"No notation sheet {path}. Available: {available_sheets()}")
-    raw = json.loads(path.read_text(encoding="utf-8"))
+    return load_sheet_file(path)
+
+
+def load_sheet_file(path: Path) -> Sheet:
+    """Load a sheet from any path, e.g. an archived version kept to reproduce an earlier run
+    (``page_reread/sheets/archive/<id>_<date>.json``)."""
+    raw = json.loads(Path(path).read_text(encoding="utf-8"))
     return Sheet(
         id=raw["id"],
         title=raw.get("title", raw["id"]),

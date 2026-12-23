@@ -94,7 +94,7 @@ This catches retyping; it cannot catch marks the OCR itself dropped — that is 
 | Source | Entries | Re-read | Notes |
 |---|---|---|---|
 | Rudes 2000 appendices (cognate seed) | 81 sets | by hand + blind Opus check | applied; 12 faint/disputed readings in `data/review/rudes2000_unsure/` |
-| Speck 1934 | 1,557 | yes, calibrated | applied: 835 verified, 722 pending review in the panel |
+| Speck 1934 | 1,557 | yes, **calibration superseded (Dec 23)** | applied: 835 verified, 722 pending review. Speck's own symbol key (pp. xvi-xviii) shows two systematic reader errors: `''` is stress + glottal stop (`'ʾ`, 195 staged entries, 146 "verified"), and the tick-over-dot "!" is a long accented vowel (`'·`, mostly read as a plain tick). The sheet is fixed; corrections not yet applied. See docs/LOCAL_READER_PLAN.md. |
 | Gatschet 1900, Lieber 1858, Matthews 1967, Gallatin 1836, Siebert 1945, Grimm 1987, Mills 1826, Aubin 2004 | 2,333 | not yet | spot-check error patterns in `data/review/catawba_spotcheck_2026-12-19/`; Dutta & Kaufman 2020 has a text layer — use it instead of re-reading |
 
 Not yet done anywhere: checking English glosses against the gloss lines in the readings.

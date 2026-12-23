@@ -36,7 +36,10 @@ def test_notation() -> None:
     check(s.clean("i·'pa") == "i'·pa", "tick/dot order is normalized")
     check(s.letters("sənų'tcwi'·həre") == s.letters("sənu'tcwi'həre"), "letters() ignores marks")
     check(s.letters("ka'tʿhere") == s.letters("ka't'here"), "ʿ is a mark, not a letter")
-    check(s.markclass("tuka'ʼehę'ʼ") == s.markclass("tuka''ehę''"), "raised marks compare as one class")
+    check(s.markclass("ya’p") == s.markclass("ya'p"), "apostrophe styles of the stress tick compare as one class")
+    # Speck's key (p. xvi-xvii): ʾ is the glottal stop, never a second stress tick
+    check(s.markclass("tuka'ʼehę'ʼ") != s.markclass("tuka''ehę''"), "glottal stop is not a second stress tick")
+    check(s.clean("tuka'ʼehę'ʼ") == "tuka'ʾehę'ʾ", "ʼ folds to the glottal-stop sign ʾ")
     check(s.verbatim_in("nú·ne·ʔ", "C nú·ne·ʔ 'blanket'"), "verbatim_in finds an exact copy")
     check(not s.verbatim_in("nu ne ?", "C nú·ne·ʔ 'blanket'"), "verbatim_in rejects a retyped form")
     check(s.same_apart_from_apostrophe_style("wi’ya", "wi'ya"), "curly vs straight apostrophe is style only")
@@ -136,7 +139,8 @@ def test_grade() -> None:
                                   {"page": 13, "printed": "mosa'pəde"}, {"page": 13, "printed": "absent"}]))
         key = load_key(kp)
         g = grade_key(r, key)
-        check(len(key) == 3 and g["exact_markclass"] == 2 and g["letters"] == 2, f"key grading ({g['exact_markclass']}/{g['n']})")
+        # kaya''ra (key) vs kaya'ʼra (reading): a double tick is not stress + glottal stop
+        check(len(key) == 3 and g["exact_markclass"] == 1 and g["letters"] == 2, f"key grading ({g['exact_markclass']}/{g['n']})")
     a = _readings({5: "yą'tci·we  ka'tʿhere"})
     b = _readings({5: "yą'tci·we  ka'there"})
     d = grade_double_read(a, b)
@@ -232,8 +236,11 @@ def test_speck_regression() -> None:
     if not (run.is_dir() and before.is_file()):
         print("SKIP  Speck regression (run data not on this machine)")
         return
+    from page_reread.notation import load_sheet_file
     from page_reread.readings import load_readings
-    matches = match_entries(load_readings(run, load_sheet("speck1934")), json.loads(before.read_text())["catawba_entries"])
+    # The Dec 20 run used the sheet as it was then (before Speck's symbol key was read).
+    sheet = load_sheet_file(ROOT / "page_reread/sheets/archive/speck1934_2026-12-20.json")
+    matches = match_entries(load_readings(run, sheet), json.loads(before.read_text())["catawba_entries"])
     cur = json.loads(applied.read_text())["catawba_entries"]
     same = sum(cur[m["index"]]["catawba"] == decide(m)[0] and cur[m["index"]]["verification"]["status"] == decide(m)[3] for m in matches)
     check(same == len(matches) == 1557, f"Speck regression: {same}/{len(matches)} entries reproduced")
